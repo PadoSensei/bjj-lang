@@ -30,7 +30,7 @@ Button, Card, ProgressBar, BeltBadge, LessonNode, Flashcard, AudioControl, Answe
 - **ModeTile:** one of the four modes on the belt hub (Ler, Praticar, Aventura, Revisar), with completion and due count.
 - **StoryPage** and **TappableToken** (`src/features/reader/components/`, #42): story text where each word with an item ID is a button (`accessibilityRole="button"`, label "{word}, toque para ver o significado", minimum 48×48 touch target, which covers 44pt iOS and 48dp Android). Punctuation attaches to the word before it.
 - **GlossSheet** (#42): the tap-to-understand sheet: English word, Portuguese translation, Portuguese explanation from `getPortugueseHelp` (never the English context), example sentence. A word with no Portuguese explanation shows none.
-- **SentenceTiles:** tap tiles to build a sentence; tiles can be removed before checking.
+- **SentenceTiles** (#43): tap tiles from the bank to place them in the tray; tap a placed tile to return it to the bank. Tiles can be removed and re-placed until "Verificar" is pressed. After submission, the correct sentence is shown when the learner was wrong; "Próxima" advances to the next exercise. Correct answers record encounters (`source: 'game'`).
 - **ChoiceCard:** an adventure choice with feedback shown before continuing.
 - **DeckToggle:** switch between the "Português → English" and "English → Português" flashcard decks.
 
