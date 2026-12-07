@@ -62,6 +62,12 @@ export default function RootLayout() {
             title: pt.nav.history,
           }}
         />
+        <Stack.Screen
+          name="read/[storyId]"
+          options={{
+            title: pt.nav.reader,
+          }}
+        />
       </Stack>
     </CourseProvider>
   );

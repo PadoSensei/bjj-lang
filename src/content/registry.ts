@@ -104,6 +104,16 @@ export function toVocabularyItem(item: LexicalItem): VocabularyItem {
 export const getExercise = (id: string): Exercise | undefined => exercises.get(id);
 export const getLesson = (id: string): ContentLesson | undefined => lessons.get(id);
 export const getStory = (id: string): Story | undefined => stories.get(id);
+
+/**
+ * The Portuguese explanation of a word for White Belt learners (ADR-009):
+ * its own `support.pt` annotation if it has one, otherwise its Portuguese context.
+ * Undefined when the item is unknown or has no Portuguese explanation.
+ */
+export function getPortugueseHelp(itemId: string): string | undefined {
+  const item = lexicalItems.get(itemId);
+  return item?.support?.pt ?? item?.context?.pt;
+}
 export const getScenario = (id: string): Scenario | undefined => scenarios.get(id);
 
 export const listLexicalItems = (): LexicalItem[] => [...lexicalItems.values()];

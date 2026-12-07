@@ -7,6 +7,9 @@ import { reviewStorage, DEFAULT_REVIEWS } from '../services/storage/reviewStorag
 import { historyStorage, DEFAULT_HISTORY } from '../services/storage/historyStorage';
 import { preferencesStorage } from '../services/storage/preferencesStorage';
 import { encounterStorage, DEFAULT_ENCOUNTERS } from '../services/storage/encounterStorage';
+import { readerProgressStorage, DEFAULT_READER_PROGRESS } from '../services/storage/readerProgressStorage';
+import { markStoryRead, notePageRead } from '../domain/reader/progress';
+import type { ReaderProgressMap } from '../types/reader';
 import { getLexicalItem } from '../content/registry';
 import { addRecords, noteEncounter, planEnqueue } from '../domain/review/enqueue';
 import type { EncounterMap, EncounterSource } from '../types/encounter';
@@ -55,6 +58,14 @@ export interface CourseContextType {
    * time gets a card in both flashcard decks. Returns false for unknown IDs.
    */
   recordEncounter: (itemId: string, source: EncounterSource, contentId?: string) => Promise<boolean>;
+
+  // Reader mode (#42)
+  /** How far the learner has read each story, keyed by story ID. */
+  readerProgress: ReaderProgressMap;
+  /** Remember the page the learner is on, so the story reopens there. */
+  saveReaderPage: (storyId: string, pageIndex: number) => Promise<boolean>;
+  /** Mark a story finished. It stays finished if the learner reads it again. */
+  markStoryComplete: (storyId: string, lastPageIndex: number) => Promise<boolean>;
 }
 
 const CourseContext = createContext<CourseContextType | undefined>(undefined);
@@ -98,6 +109,7 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
     initialHistoryRecords || DEFAULT_HISTORY
   );
   const [encounters, setEncounters] = useState<EncounterMap>(DEFAULT_ENCOUNTERS);
+  const [readerProgress, setReaderProgress] = useState<ReaderProgressMap>(DEFAULT_READER_PROGRESS);
   const [isLoadingProgress, setIsLoadingProgress] = useState<boolean>(!initialCompletedLessons);
 
   // Latest committed state, read by writes instead of render-time closures,
@@ -106,6 +118,7 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
   const reviewMapRef = useRef(reviewMap);
   const historyMapRef = useRef(historyMap);
   const encountersRef = useRef(encounters);
+  const readerProgressRef = useRef(readerProgress);
 
   const commitCompletedMap = useCallback((next: DirectionProgressMap) => {
     completedMapRef.current = next;
@@ -122,6 +135,10 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
   const commitEncounters = useCallback((next: EncounterMap) => {
     encountersRef.current = next;
     setEncounters(next);
+  }, []);
+  const commitReaderProgress = useCallback((next: ReaderProgressMap) => {
+    readerProgressRef.current = next;
+    setReaderProgress(next);
   }, []);
 
   // All writes run one at a time. With no injected state the queue stays closed
@@ -149,13 +166,14 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
     let isMounted = true;
     async function loadStoredData() {
       try {
-        const [storedProgress, storedReviews, storedHistory, storedPreferences, storedEncounters] =
+        const [storedProgress, storedReviews, storedHistory, storedPreferences, storedEncounters, storedReader] =
           await Promise.all([
             progressStorage.loadCompletedLessons(),
             reviewStorage.loadReviewRecords(),
             historyStorage.loadHistoryRecords(),
             preferencesStorage.loadPreferences(),
             encounterStorage.loadEncounters(),
+            readerProgressStorage.loadReaderProgress(),
           ]);
 
         if (isMounted) {
@@ -163,6 +181,7 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
           commitReviewMap(storedReviews);
           commitHistoryMap(storedHistory);
           commitEncounters(storedEncounters);
+          commitReaderProgress(storedReader);
 
           const savedDirection = storedPreferences.lastDirection;
           if (!initialDirection && savedDirection && !hasChosenDirectionRef.current) {
@@ -192,6 +211,7 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
     commitReviewMap,
     commitHistoryMap,
     commitEncounters,
+    commitReaderProgress,
     writeQueue,
   ]);
 
@@ -303,6 +323,26 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
       return writeQueue.enqueue(() => applyEncounters([itemId], source, contentId));
     },
     [writeQueue, applyEncounters]
+  );
+
+  const saveReaderPage = useCallback(
+    (storyId: string, pageIndex: number): Promise<boolean> =>
+      writeQueue.enqueue(async () => {
+        const next = notePageRead(readerProgressRef.current, storyId, pageIndex, Date.now());
+        commitReaderProgress(next);
+        return readerProgressStorage.saveReaderProgress(next);
+      }),
+    [writeQueue, commitReaderProgress]
+  );
+
+  const markStoryComplete = useCallback(
+    (storyId: string, lastPageIndex: number): Promise<boolean> =>
+      writeQueue.enqueue(async () => {
+        const next = markStoryRead(readerProgressRef.current, storyId, lastPageIndex, Date.now());
+        commitReaderProgress(next);
+        return readerProgressStorage.saveReaderProgress(next);
+      }),
+    [writeQueue, commitReaderProgress]
   );
 
   const markLessonComplete = useCallback(
@@ -492,6 +532,9 @@ export const CourseProvider: React.FC<CourseProviderProps> = ({
         recordHistoryEntry,
         encounters,
         recordEncounter,
+        readerProgress,
+        saveReaderPage,
+        markStoryComplete,
       }}
     >
       {children}

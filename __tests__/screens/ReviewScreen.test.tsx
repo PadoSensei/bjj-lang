@@ -265,11 +265,9 @@ describe('ReviewScreen', () => {
     });
 
     test('an item\'s own Portuguese explanation (support.pt) is preferred', async () => {
-      const real = registry.getLexicalItem('vocab-1-1-1')!;
-      const spy = jest.spyOn(registry, 'getLexicalItem');
-      spy.mockImplementation((id) =>
-        id === 'vocab-1-1-1' ? { ...real, support: { pt: 'Cumprimento de respeito.' } } : registry.listLexicalItems().find((i) => i.id === id)
-      );
+      const realHelp = registry.getPortugueseHelp;
+      const spy = jest.spyOn(registry, 'getPortugueseHelp');
+      spy.mockImplementation((id) => (id === 'vocab-1-1-1' ? 'Cumprimento de respeito.' : realHelp(id)));
       const { getByTestId } = renderInjected();
       await act(async () => {
         fireEvent.press(getByTestId('review-show-answer-btn'));

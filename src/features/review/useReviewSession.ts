@@ -1,7 +1,7 @@
 import { useState, useMemo, useEffect, useCallback, useRef } from 'react';
 import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
 import { useCourse } from '../../context/CourseContext';
-import { getLexicalItem, toVocabularyItem } from '../../content/registry';
+import { getLexicalItem, getPortugueseHelp, toVocabularyItem } from '../../content/registry';
 import { VocabularyItem } from '../../types/lesson';
 import { ReviewOutcome, ReviewRecord } from '../../types/review';
 import {
@@ -78,9 +78,9 @@ export function useReviewSession(
       return null;
     }
     const formatted = formatVocabForReview(lookup.vocab, currentRecord.lessonId, direction);
-    // Help text is always Portuguese: the learner's own explanation if the item has one,
-    // otherwise the lesson's Portuguese context (ADR-009).
-    const helpTextPt = getLexicalItem(currentRecord.vocabId)?.support?.pt ?? lookup.vocab.context?.pt;
+    // Help text is always Portuguese (ADR-009); fall back to the lesson's own context
+    // for a lesson word the registry does not know.
+    const helpTextPt = getPortugueseHelp(currentRecord.vocabId) ?? lookup.vocab.context?.pt;
     return { ...formatted, helpTextPt, source: currentRecord.source };
   }, [currentRecord, direction]);
 
