@@ -18,6 +18,7 @@ export const pt = {
     lesson: 'Aula',
     review: 'Revisão',
     history: 'Histórico',
+    reader: 'Leitura',
   },
 
   common: {
@@ -122,6 +123,36 @@ export const pt = {
         lessonId
           ? `A aula "${lessonId}" não foi encontrada ou não está disponível.`
           : 'Esta aula não foi encontrada ou não está disponível.',
+    },
+  },
+
+  reader: {
+    loading: 'Carregando a história…',
+    page: (current: number, total: number) => `Página ${current} de ${total}`,
+    tapHint: 'Toque nas palavras sublinhadas para ver o significado.',
+    tokenA11y: (word: string) => `${word}, toque para ver o significado`,
+    showTranslation: 'Ver tradução',
+    hideTranslation: 'Esconder tradução',
+    previous: 'Anterior',
+    next: 'Próxima',
+    finish: 'Concluir leitura',
+    gloss: {
+      meaningLabel: 'Significado:',
+      close: 'Fechar',
+      closeA11y: 'Fechar o significado',
+    },
+    complete: {
+      badge: 'Leitura concluída!',
+      body: 'Muito bem! As palavras que você tocou agora estão nos seus cartões de revisão.',
+      readAgain: 'Ler de novo',
+    },
+    notFound: {
+      badge: 'História não encontrada',
+      title: 'História desconhecida',
+      body: (storyId?: string) =>
+        storyId
+          ? `A história "${storyId}" não foi encontrada ou não está disponível.`
+          : 'Esta história não foi encontrada ou não está disponível.',
     },
   },
 

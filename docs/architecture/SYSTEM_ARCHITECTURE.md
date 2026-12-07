@@ -21,7 +21,7 @@ Dependencies point inward. Domain logic must not import React Native, Expo, Supa
 - Zod validates everything read from storage.
 
 ### Persistence (local only)
-- AsyncStorage keys, one per store, all `_v1`: `bjj_lang_completed_lessons_v1`, `bjj_lang_review_records_v1`, `bjj_lang_review_history_v1`, `bjj_lang_preferences_v1` (selected direction, #35), `bjj_lang_vocab_encounters_v1` (every word met and where, #39).
+- AsyncStorage keys, one per store, all `_v1`: `bjj_lang_completed_lessons_v1`, `bjj_lang_review_records_v1`, `bjj_lang_review_history_v1`, `bjj_lang_preferences_v1` (selected direction, #35), `bjj_lang_vocab_encounters_v1` (every word met and where, #39), `bjj_lang_reader_progress_v1` (last page read and finished stories, #42).
 - **Encounters:** `useCourse().recordEncounter(itemId, source, contentId?)` records a word met in any mode and, the first time a reviewable word is met, adds a card to both decks (pure policy in `src/domain/review/enqueue.ts`). Lesson completion uses the same path.
 - Stored progress is loaded once on launch. Until it has loaded, `isLoadingProgress` is true and screens show a loading state.
 - **Single write path:** every learner-state write runs through `src/services/learner/writeQueue.ts`. Writes run one at a time, start from the latest state (not a render-time snapshot), and wait until stored progress has loaded.
@@ -36,6 +36,7 @@ Dependencies point inward. Domain logic must not import React Native, Expo, Supa
 - Each mode keeps its own progress under its own storage key (for example `bjj_lang_reader_progress_v1`), written through the write queue.
 - **Flashcards** reuse `useReviewSession` and `app/review.tsx`. Two isolated decks per word (ADR-009).
 - Routes: `app/read/[storyId].tsx`, `app/play/[exerciseSetId].tsx`, `app/adventure/[scenarioId].tsx`, `app/review.tsx`.
+- **Reader (built, #42):** `app/read/[storyId].tsx` with `useStoryReader` and `src/features/reader/components/`. Page and completion rules are pure (`src/domain/reader/progress.ts`); the course context saves them through the write queue (`saveReaderPage`, `markStoryComplete`). A tap opens the gloss and calls `recordEncounter(itemId, 'reader', storyId)`. Portuguese explanations come from `getPortugueseHelp` in `src/content/registry.ts`.
 - Interface text: every learner screen takes its labels from `src/i18n/pt.ts` (Portuguese, ADR-009).
 
 ### Domain code

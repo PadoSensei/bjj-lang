@@ -11,6 +11,7 @@ import {
   listStories,
   listScenarios,
   listAllContentIds,
+  getPortugueseHelp,
 } from '../../src/content/registry';
 import { BELT_DEFAULT_CEFR, Belt } from '../../src/domain/content/types';
 import { BeltType } from '../../src/theme/tokens';
@@ -128,6 +129,24 @@ describe('content registry (issue #37, ADR-008)', () => {
       expect(new Set(ids).size).toBe(ids.length);
       // 46 + 4 words, 22 + 4 exercises, 7 lessons, 1 story, 1 adventure
       expect(ids.length).toBe(50 + 26 + 7 + 1 + 1);
+    });
+  });
+
+  describe('getPortugueseHelp (#42, ADR-009)', () => {
+    it("prefers the item's own Portuguese annotation", () => {
+      const oss = getLexicalItem('vocab-1-1-1');
+      expect(oss?.support?.pt).toBeTruthy();
+      expect(getPortugueseHelp('vocab-1-1-1')).toBe(oss?.support?.pt);
+    });
+
+    it("falls back to the lesson's Portuguese context, never the English one", () => {
+      const plain = listLexicalItems().find((item) => !item.support?.pt && item.context?.pt);
+      expect(plain).toBeDefined();
+      expect(getPortugueseHelp(plain!.id)).toBe(plain!.context!.pt);
+    });
+
+    it('is undefined for an unknown item', () => {
+      expect(getPortugueseHelp('vocab-does-not-exist')).toBeUndefined();
     });
   });
 });

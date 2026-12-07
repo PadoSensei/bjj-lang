@@ -28,8 +28,8 @@ Button, Card, ProgressBar, BeltBadge, LessonNode, Flashcard, AudioControl, Answe
 
 ### Pivot components (P1–P3)
 - **ModeTile:** one of the four modes on the belt hub (Ler, Praticar, Aventura, Revisar), with completion and due count.
-- **StoryPage** and **TappableToken:** story text where each reviewable word is a button (`accessibilityRole="button"`, label such as "{word}, toque para ver o significado", minimum 44pt / 48dp touch target).
-- **GlossSheet:** the tap-to-understand sheet; Portuguese explanation for White Belt.
+- **StoryPage** and **TappableToken** (`src/features/reader/components/`, #42): story text where each word with an item ID is a button (`accessibilityRole="button"`, label "{word}, toque para ver o significado", minimum 48×48 touch target, which covers 44pt iOS and 48dp Android). Punctuation attaches to the word before it.
+- **GlossSheet** (#42): the tap-to-understand sheet: English word, Portuguese translation, Portuguese explanation from `getPortugueseHelp` (never the English context), example sentence. A word with no Portuguese explanation shows none.
 - **SentenceTiles:** tap tiles to build a sentence; tiles can be removed before checking.
 - **ChoiceCard:** an adventure choice with feedback shown before continuing.
 - **DeckToggle:** switch between the "Português → English" and "English → Português" flashcard decks.

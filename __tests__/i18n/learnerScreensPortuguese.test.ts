@@ -33,6 +33,11 @@ const LEARNER_FILES = [
   'src/features/review/components/ReviewHistoryView.tsx',
   'src/features/review/components/ReviewLoadingView.tsx',
   'src/features/vocabulary/components/ContextualVocabularyView.tsx',
+  'app/read/[storyId].tsx',
+  'src/features/reader/useStoryReader.ts',
+  'src/features/reader/components/TappableToken.tsx',
+  'src/features/reader/components/StoryPage.tsx',
+  'src/features/reader/components/GlossSheet.tsx',
 ];
 
 /**
@@ -101,6 +106,12 @@ const ENGLISH_LABELS = [
   'Select your learning goal',
   'Learn Portuguese academy',
   'course direction',
+  'tap to see',
+  "'Next'",
+  "'Previous'",
+  'Show translation',
+  "'Close'",
+  'Story not found',
 ];
 
 describe('learner screens are in Portuguese (P2-9)', () => {
