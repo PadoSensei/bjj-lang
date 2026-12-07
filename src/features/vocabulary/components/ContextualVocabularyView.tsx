@@ -5,6 +5,7 @@ import { CourseDirection } from '../../../components/ui/CourseDirectionSelector'
 import { VocabularyItem } from '../../../types/lesson';
 import { colors, spacing, typography } from '../../../theme/tokens';
 import { pt } from '../../../i18n/pt';
+import { getPortugueseHelp } from '../../../content/registry';
 
 export interface ContextualVocabularyViewProps {
   vocab: VocabularyItem;
@@ -12,7 +13,11 @@ export interface ContextualVocabularyViewProps {
   showTermHeader?: boolean;
   showContextExplanation?: boolean;
   showExamples?: boolean;
-  /** Show this explanation instead of the one chosen by direction (for example Portuguese help text). */
+  /**
+   * The explanation to show. Defaults to the word's Portuguese help (its `support.pt`,
+   * else its Portuguese context), in both decks: learners are Portuguese speakers (ADR-009).
+   * The English context is never shown.
+   */
   explanation?: string;
   /** Label for the explanation section. Defaults to the Portuguese "BJJ context" label. */
   explanationLabel?: string;
@@ -34,12 +39,8 @@ export const ContextualVocabularyView: React.FC<ContextualVocabularyViewProps> =
   const primaryTerm = isEnToPt ? vocab.termEn : vocab.termPt;
   const secondaryTerm = isEnToPt ? vocab.termPt : vocab.termEn;
 
-  let contextExplanation: string | undefined = explanation;
-  if (contextExplanation === undefined && vocab.context) {
-    contextExplanation = isEnToPt
-      ? vocab.context.pt || vocab.context.en
-      : vocab.context.en || vocab.context.pt;
-  }
+  const contextExplanation: string | undefined =
+    explanation ?? (getPortugueseHelp(vocab.id) || vocab.context?.pt || undefined);
 
   const hasPhonetic = Boolean(vocab.phonetic);
   const hasContext = Boolean(showContextExplanation && contextExplanation);

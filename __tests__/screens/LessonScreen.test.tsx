@@ -6,6 +6,8 @@ import { progressStorage } from '../../src/services/storage/progressStorage';
 import { reviewStorage } from '../../src/services/storage/reviewStorage';
 import LessonScreen from '../../app/lesson/[id]';
 import { CourseProvider } from '../../src/context/CourseContext';
+import { getPortugueseHelp } from '../../src/content/registry';
+import { MOCK_LESSONS } from '../../src/data/mockLessons';
 
 const mockPush = jest.fn();
 const mockBack = jest.fn();
@@ -115,5 +117,23 @@ describe('LessonScreen Integration', () => {
     // Test Close Header Button
     fireEvent.press(getByTestId('lesson-close-btn'));
     expect(mockBack).toHaveBeenCalled();
+  });
+
+  describe('explanations are Portuguese in both decks (P2-10)', () => {
+    const lesson = MOCK_LESSONS['lesson-1-1'];
+
+    it.each(['pt-BR->en', 'en->pt-BR'] as const)('%s: every vocabulary card explains in Portuguese', (direction) => {
+      const { getByTestId } = render(
+        <CourseProvider initialDirection={direction} initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+          <LessonScreen />
+        </CourseProvider>
+      );
+      lesson.vocabulary.forEach((item, idx) => {
+        const expected = getPortugueseHelp(item.id);
+        expect(expected).toBeTruthy();
+        expect(getByTestId(`vocab-card-${idx}-context-text`).props.children).toBe(expected);
+        expect(getByTestId(`vocab-card-${idx}-context-text`).props.children).not.toBe(item.context?.en);
+      });
+    });
   });
 });
