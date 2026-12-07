@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Card } from '../../../components/ui/Card';
 import { Button } from '../../../components/ui/Button';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface ReviewCompletionViewProps {
   totalItemsReviewed: number;
@@ -18,14 +19,12 @@ export const ReviewCompletionView: React.FC<ReviewCompletionViewProps> = ({
       <Card style={styles.card}>
         <Text style={styles.icon}>🥋</Text>
         <Text style={styles.title} testID="review-completion-title">
-          Session Complete!
+          {pt.review.complete.title}
         </Text>
-        <Text style={styles.description}>
-          Great work! You reviewed {totalItemsReviewed} vocabulary item{totalItemsReviewed === 1 ? '' : 's'}. Keeping your recall sharp is the key to mastering Jiu-Jitsu terminology.
-        </Text>
+        <Text style={styles.description}>{pt.review.complete.body(totalItemsReviewed)}</Text>
 
         <Button
-          title="Return to Course"
+          title={pt.common.returnToCourse}
           variant="primary"
           onPress={onReturnToCourse}
           testID="review-completion-return-btn"

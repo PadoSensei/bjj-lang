@@ -7,6 +7,7 @@ import { LessonHeader } from '../../src/features/lesson/components/LessonHeader'
 import { ReviewHistoryView } from '../../src/features/review/components/ReviewHistoryView';
 import { DeckToggle } from '../../src/features/review/components/DeckToggle';
 import { spacing } from '../../src/theme/tokens';
+import { pt } from '../../src/i18n/pt';
 
 export default function ReviewHistoryScreen() {
   const router = useRouter();
@@ -27,17 +28,12 @@ export default function ReviewHistoryScreen() {
     }
   };
 
-  const isEnToPt = direction === 'en->pt-BR';
-  const headerTitle = isEnToPt
-    ? 'Review History (Portuguese)'
-    : 'Review History (English)';
-
   return (
     <ScreenContainer testID="review-history-screen">
       <View style={styles.container}>
         <LessonHeader
-          title={headerTitle}
-          progressText={`${activeHistory.length} Total Attempts`}
+          title={pt.history.title}
+          progressText={pt.history.attempts(activeHistory.length)}
           progressValue={1}
           onClose={handleReturnToCourse}
         />
@@ -46,7 +42,7 @@ export default function ReviewHistoryScreen() {
           selected={direction}
           dueCounts={historyCounts}
           onSelect={setDirection}
-          countLabel="tentativas"
+          countLabel={pt.decks.attemptsCountLabel}
         />
 
         <View style={styles.content}>

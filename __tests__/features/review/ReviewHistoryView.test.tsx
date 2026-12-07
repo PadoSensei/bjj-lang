@@ -46,7 +46,7 @@ describe('ReviewHistoryView Component', () => {
     );
 
     expect(getByTestId('history-empty-state')).toBeTruthy();
-    expect(getByText('No Review History')).toBeTruthy();
+    expect(getByText('Nenhuma revisão ainda')).toBeTruthy();
 
     fireEvent.press(getByTestId('history-empty-return-btn'));
     expect(onReturnToCourseMock).toHaveBeenCalledTimes(1);
@@ -73,7 +73,7 @@ describe('ReviewHistoryView Component', () => {
 
     expect(getByTestId('history-item-h1')).toBeTruthy();
     expect(getByTestId('outcome-badge-h1')).toBeTruthy();
-    expect(getByText('Remembered')).toBeTruthy();
+    expect(getByText('Lembrei')).toBeTruthy();
   });
 
   it('renders fallback label and missing reference badge when vocabId is not found', () => {
@@ -95,9 +95,9 @@ describe('ReviewHistoryView Component', () => {
       />
     );
 
-    expect(getByText('Unknown term')).toBeTruthy();
+    expect(getByText('Termo desconhecido')).toBeTruthy();
     expect(getByTestId('missing-vocab-badge-h2')).toBeTruthy();
-    expect(getByText('Reference Missing')).toBeTruthy();
-    expect(getByText('Needs Practice')).toBeTruthy();
+    expect(getByText('Palavra não encontrada')).toBeTruthy();
+    expect(getByText('Preciso praticar')).toBeTruthy();
   });
 });

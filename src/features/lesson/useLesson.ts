@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
 import { MOCK_LESSONS } from '../../data/mockLessons';
+import { pt } from '../../i18n/pt';
 import {
   Exercise,
   ExerciseResult,
@@ -285,10 +286,10 @@ export function useLesson(
   const totalExercises = lesson ? lesson.exercises.length : 0;
   const progressText =
     step === 'exercise' && totalExercises > 0
-      ? `Exercise ${currentExerciseIndex + 1} of ${totalExercises}`
+      ? pt.lesson.progressExercise(currentExerciseIndex + 1, totalExercises)
       : step === 'vocabulary'
-      ? 'Vocabulary Review'
-      : 'Lesson Complete';
+      ? pt.lesson.progressVocabulary
+      : pt.lesson.progressComplete;
 
   const progressValue = useMemo(() => {
     if (step === 'vocabulary') return 0;

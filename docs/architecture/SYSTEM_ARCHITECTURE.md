@@ -36,6 +36,7 @@ Dependencies point inward. Domain logic must not import React Native, Expo, Supa
 - Each mode keeps its own progress under its own storage key (for example `bjj_lang_reader_progress_v1`), written through the write queue.
 - **Flashcards** reuse `useReviewSession` and `app/review.tsx`. Two isolated decks per word (ADR-009).
 - Routes: `app/read/[storyId].tsx`, `app/play/[exerciseSetId].tsx`, `app/adventure/[scenarioId].tsx`, `app/review.tsx`.
+- Interface text: every learner screen takes its labels from `src/i18n/pt.ts` (Portuguese, ADR-009).
 
 ### Domain code
 - Today: scheduling and statistics in `src/features/review/` (pure functions).

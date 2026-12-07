@@ -19,7 +19,7 @@ Current scope (POC, free intro tier):
 - **White Belt** = Pre-A1 to A1 English: the vertical slice being built now.
 - **Blue Belt** = about A2 English: a small demonstration after White Belt.
 - Purple, Brown and Black Belt are out of scope. Belts are language milestones, never martial-arts rank.
-- The interface is Portuguese for White Belt.
+- The interface is Portuguese for White Belt. All learner UI text comes from `src/i18n/pt.ts`; never hard-code labels in screens (see `docs/design/DESIGN_SYSTEM.md`).
 - The two review directions are two isolated flashcard decks for the same learner: `pt-BR->en` "Português → English" (produce) and `en->pt-BR` "English → Português" (recognise). See ADR-009.
 - Paid tiers and the Portuguese course for English speakers are parked (ADR-006). Do not build or imply them.
 

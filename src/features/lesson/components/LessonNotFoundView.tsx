@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Card } from '../../../components/ui/Card';
 import { Button } from '../../../components/ui/Button';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface LessonNotFoundViewProps {
   lessonId?: string;
@@ -17,16 +18,14 @@ export const LessonNotFoundView: React.FC<LessonNotFoundViewProps> = ({
     <View style={styles.container} testID="lesson-not-found-view">
       <Card style={styles.card} testID="lesson-not-found-card">
         <View style={styles.badge}>
-          <Text style={styles.badgeText}>Lesson Not Found</Text>
+          <Text style={styles.badgeText}>{pt.lesson.notFound.badge}</Text>
         </View>
         <Text style={styles.title} testID="not-found-title">
-          Unknown Lesson ID
+          {pt.lesson.notFound.title}
         </Text>
-        <Text style={styles.description}>
-          The requested lesson {lessonId ? `"${lessonId}"` : ''} could not be found or is not available in the curriculum.
-        </Text>
+        <Text style={styles.description}>{pt.lesson.notFound.body(lessonId)}</Text>
         <Button
-          title="Return to Learning Path"
+          title={pt.common.returnToCourse}
           variant="primary"
           onPress={onReturnToCourse}
           testID="not-found-back-btn"

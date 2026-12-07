@@ -2,6 +2,7 @@ import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { CourseProvider } from '../src/context/CourseContext';
 import { colors } from '../src/theme/tokens';
+import { pt } from '../src/i18n/pt';
 
 export default function RootLayout() {
   return (
@@ -39,26 +40,26 @@ export default function RootLayout() {
         <Stack.Screen
           name="select-direction"
           options={{
-            title: 'Select Course Direction',
+            title: pt.nav.selectDirection,
             presentation: 'modal',
           }}
         />
         <Stack.Screen
           name="lesson/[id]"
           options={{
-            title: 'Lesson',
+            title: pt.nav.lesson,
           }}
         />
         <Stack.Screen
           name="review"
           options={{
-            title: 'Vocabulary Review',
+            title: pt.nav.review,
           }}
         />
         <Stack.Screen
           name="review/history"
           options={{
-            title: 'Review History',
+            title: pt.nav.history,
           }}
         />
       </Stack>

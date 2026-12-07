@@ -2,6 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, View, Pressable } from 'react-native';
 import { ProgressBar } from '../../../components/ui/ProgressBar';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface LessonHeaderProps {
   title: string;
@@ -23,7 +24,7 @@ export const LessonHeader: React.FC<LessonHeaderProps> = ({
           onPress={onClose}
           style={({ pressed }) => [styles.closeButton, pressed && styles.pressed]}
           accessibilityRole="button"
-          accessibilityLabel="Close lesson and return to learning path"
+          accessibilityLabel={pt.common.closeA11y}
           testID="lesson-close-btn"
         >
           <Text style={styles.closeText}>✕</Text>

@@ -6,6 +6,7 @@ import { ScreenContainer } from '../src/components/ui/ScreenContainer';
 import { Card } from '../src/components/ui/Card';
 import { Button } from '../src/components/ui/Button';
 import { colors, spacing, typography } from '../src/theme/tokens';
+import { pt } from '../src/i18n/pt';
 
 export default function SelectDirectionScreen() {
   const router = useRouter();
@@ -19,11 +20,8 @@ export default function SelectDirectionScreen() {
   return (
     <ScreenContainer testID="select-direction-screen">
       <View style={styles.content}>
-        <Text style={styles.title}>Choose Course Direction</Text>
-        <Text style={styles.description}>
-          Select your learning goal. BJJ_Lang supports both Portuguese-to-English and
-          English-to-Portuguese BJJ language courses.
-        </Text>
+        <Text style={styles.title}>{pt.selectDirection.title}</Text>
+        <Text style={styles.description}>{pt.selectDirection.description}</Text>
 
         <Card
           style={[
@@ -32,23 +30,21 @@ export default function SelectDirectionScreen() {
           ]}
           onPress={() => handleSelect('pt-BR->en')}
           testID="select-pt-BR->en-card"
-          accessibilityLabel="Português to English course direction"
+          accessibilityLabel={pt.selectDirection.ptToEnA11y}
         >
           <View style={styles.optionHeader}>
             <Text style={styles.flags}>🇧🇷 ➔ 🇺🇸</Text>
-            <Text style={styles.optionTitle}>Português ➔ English</Text>
+            <Text style={styles.optionTitle}>{pt.selectDirection.ptToEnTitle}</Text>
           </View>
-          <Text style={styles.optionDescription}>
-            Aprenda termos e expressões de Jiu-Jitsu em inglês para treinar fora do Brasil.
-          </Text>
+          <Text style={styles.optionDescription}>{pt.selectDirection.ptToEnDescription}</Text>
           <Button
-            title={direction === 'pt-BR->en' ? 'Active Course' : 'Select'}
+            title={direction === 'pt-BR->en' ? pt.selectDirection.active : pt.selectDirection.select}
             variant={direction === 'pt-BR->en' ? 'primary' : 'outline'}
             size="sm"
             onPress={() => handleSelect('pt-BR->en')}
             style={styles.selectBtn}
             testID="select-pt-BR->en-btn"
-            accessibilityLabel="Select Português to English course direction"
+            accessibilityLabel={pt.selectDirection.selectA11y(pt.selectDirection.ptToEnA11y)}
           />
         </Card>
 
@@ -59,23 +55,21 @@ export default function SelectDirectionScreen() {
           ]}
           onPress={() => handleSelect('en->pt-BR')}
           testID="select-en->pt-BR-card"
-          accessibilityLabel="English to Português course direction"
+          accessibilityLabel={pt.selectDirection.enToPtA11y}
         >
           <View style={styles.optionHeader}>
             <Text style={styles.flags}>🇺🇸 ➔ 🇧🇷</Text>
-            <Text style={styles.optionTitle}>English ➔ Português</Text>
+            <Text style={styles.optionTitle}>{pt.selectDirection.enToPtTitle}</Text>
           </View>
-          <Text style={styles.optionDescription}>
-            Learn Portuguese academy commands, position names, and mat culture.
-          </Text>
+          <Text style={styles.optionDescription}>{pt.selectDirection.enToPtDescription}</Text>
           <Button
-            title={direction === 'en->pt-BR' ? 'Active Course' : 'Select'}
+            title={direction === 'en->pt-BR' ? pt.selectDirection.active : pt.selectDirection.select}
             variant={direction === 'en->pt-BR' ? 'primary' : 'outline'}
             size="sm"
             onPress={() => handleSelect('en->pt-BR')}
             style={styles.selectBtn}
             testID="select-en->pt-BR-btn"
-            accessibilityLabel="Select English to Português course direction"
+            accessibilityLabel={pt.selectDirection.selectA11y(pt.selectDirection.enToPtA11y)}
           />
         </Card>
       </View>

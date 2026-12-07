@@ -36,7 +36,7 @@ describe('ReviewScreen', () => {
     );
 
     expect(getByTestId('review-empty-view')).toBeTruthy();
-    expect(getByText('All Caught Up!')).toBeTruthy();
+    expect(getByText('Tudo em dia!')).toBeTruthy();
   });
 
   test('renders prompt card and allows full reveal, answer, and completion flow', async () => {
@@ -85,7 +85,7 @@ describe('ReviewScreen', () => {
       fireEvent.press(getByTestId('review-remembered-btn'));
     });
 
-    expect(getByTestId('review-feedback-text').props.children).toContain('Recorded: Remembered');
+    expect(getByTestId('review-feedback-text').props.children).toContain('Registrado: Lembrei');
 
     // Click Continue
     await act(async () => {
@@ -94,7 +94,7 @@ describe('ReviewScreen', () => {
 
     // Session complete view
     expect(getByTestId('review-completion-view')).toBeTruthy();
-    expect(getByText('Session Complete!')).toBeTruthy();
+    expect(getByText('Sessão concluída!')).toBeTruthy();
   });
 
   describe('when opened before stored progress has loaded (reload or deep link)', () => {
@@ -207,7 +207,7 @@ describe('ReviewScreen', () => {
     test('switching decks shows only that deck\'s cards', async () => {
       const { getByTestId } = renderInjected();
       expect(getByTestId('review-prompt-text').props.children).toBe('OSS');
-      expect(getByTestId('lesson-step-text').props.children).toBe('Item 1 of 1');
+      expect(getByTestId('lesson-step-text').props.children).toBe('Cartão 1 de 1');
 
       await act(async () => {
         fireEvent.press(getByTestId('deck-toggle-en-pt'));
@@ -215,7 +215,7 @@ describe('ReviewScreen', () => {
       // en->pt-BR prompts the English term (recognition deck).
       expect(getByTestId('review-prompt-text').props.children).toBe('Yes');
       expect(getByTestId('deck-toggle-en-pt').props.accessibilityState).toMatchObject({ selected: true });
-      expect(getByTestId('lesson-step-text').props.children).toBe('Item 1 of 2');
+      expect(getByTestId('lesson-step-text').props.children).toBe('Cartão 1 de 2');
 
       await act(async () => {
         fireEvent.press(getByTestId('deck-toggle-pt-en'));

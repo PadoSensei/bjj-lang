@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Card } from '../../../components/ui/Card';
 import { Button } from '../../../components/ui/Button';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface ReviewEmptyViewProps {
   nextReviewTimestamp: number | null;
@@ -11,31 +12,31 @@ export interface ReviewEmptyViewProps {
 
 export function formatNextReviewTime(nextTimestamp: number | null, now: number = Date.now()): string {
   if (!nextTimestamp) {
-    return 'No upcoming reviews scheduled yet. Complete more lessons to unlock review items!';
+    return pt.review.empty.noneScheduled;
   }
 
   const diffMs = nextTimestamp - now;
   if (diffMs <= 0) {
-    return 'Your next review is ready now!';
+    return pt.review.empty.readyNow;
   }
 
   const diffMinutes = Math.ceil(diffMs / (60 * 1000));
   if (diffMinutes < 60) {
-    return `Next review available in ~${diffMinutes} minute${diffMinutes === 1 ? '' : 's'}.`;
+    return pt.review.empty.inMinutes(diffMinutes);
   }
 
   const diffHours = Math.ceil(diffMs / (60 * 60 * 1000));
   if (diffHours < 24) {
-    return `Next review available in ~${diffHours} hour${diffHours === 1 ? '' : 's'}.`;
+    return pt.review.empty.inHours(diffHours);
   }
 
-  const dateStr = new Date(nextTimestamp).toLocaleDateString(undefined, {
+  const dateStr = new Date(nextTimestamp).toLocaleDateString('pt-BR', {
     month: 'short',
     day: 'numeric',
     hour: '2-digit',
     minute: '2-digit',
   });
-  return `Next review scheduled for ${dateStr}.`;
+  return pt.review.empty.onDate(dateStr);
 }
 
 export const ReviewEmptyView: React.FC<ReviewEmptyViewProps> = ({
@@ -49,11 +50,9 @@ export const ReviewEmptyView: React.FC<ReviewEmptyViewProps> = ({
       <Card style={styles.card}>
         <Text style={styles.icon}>🎉</Text>
         <Text style={styles.title} testID="review-empty-title">
-          All Caught Up!
+          {pt.review.empty.title}
         </Text>
-        <Text style={styles.description}>
-          You have reviewed all available vocabulary items due for this learning direction.
-        </Text>
+        <Text style={styles.description}>{pt.review.empty.body}</Text>
 
         <View style={styles.nextInfoBox} testID="next-review-info-box">
           <Text style={styles.nextInfoText} testID="next-review-info-text">
@@ -62,7 +61,7 @@ export const ReviewEmptyView: React.FC<ReviewEmptyViewProps> = ({
         </View>
 
         <Button
-          title="Return to Course"
+          title={pt.common.returnToCourse}
           variant="primary"
           onPress={onReturnToCourse}
           testID="review-empty-return-btn"

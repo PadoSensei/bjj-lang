@@ -37,6 +37,10 @@ Button, Card, ProgressBar, BeltBadge, LessonNode, Flashcard, AudioControl, Answe
 ## Language
 The White Belt interface is Portuguese (ADR-009). Explanations for beginners are never in English above the learner's level.
 
+All learner interface text (labels, buttons, messages, accessibility labels) lives in `src/i18n/pt.ts`, a plain typed object: screens and components import `pt` and never hard-code UI text. Counted or interpolated text is a function in that file (for example `pt.review.progress(1, 3)` gives "Cartão 1 de 3"), so plurals are handled in one place. Learning content (the English being practised) stays in the curriculum JSON, not in `pt.ts`. The `/curriculum` editor page is not a learner screen and stays English. `__tests__/i18n/learnerScreensPortuguese.test.ts` fails if a known English label returns to a learner screen; add new learner screens to its file list.
+
+Wording conventions: Brazilian Portuguese, informal "você"; buttons are short verbs ("Continuar", "Mostrar resposta"); self-ratings are first person ("Lembrei", "Preciso praticar", "Acertei"); a flashcard is a "cartão" and a deck a "baralho".
+
 ## Core screens
 POC: belt hub (home), story reader, game set, adventure, flashcards with deck toggle, review history, lesson session and completion.
 Later: onboarding, progress, profile/settings, purchase/restore, privacy/account deletion.

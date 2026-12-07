@@ -1,0 +1,148 @@
+/**
+ * Learner interface text in Brazilian Portuguese (ADR-009: the White Belt UI is Portuguese).
+ *
+ * Every visible label and accessibility label on a learner screen comes from here,
+ * so wording is reviewed in one place and a missing key is a type error.
+ * Learning content (the English words and prompts being practised) does not belong here:
+ * it lives in the curriculum JSON. The `/curriculum` editor page stays English.
+ */
+
+import type { EncounterSource } from '../types/encounter';
+
+const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
+
+export const pt = {
+  /** Navigation header titles (app/_layout.tsx). */
+  nav: {
+    selectDirection: 'Escolher baralho',
+    lesson: 'Aula',
+    review: 'Revisão',
+    history: 'Histórico',
+  },
+
+  common: {
+    continue: 'Continuar',
+    showAnswer: 'Mostrar resposta',
+    returnToCourse: 'Voltar ao curso',
+    needsPractice: 'Preciso praticar',
+    recallHint: 'Tente lembrar a tradução de cabeça ou em voz alta.',
+    closeA11y: 'Fechar e voltar ao curso',
+  },
+
+  decks: {
+    dueCountLabel: 'para revisar',
+    attemptsCountLabel: 'tentativas',
+  },
+
+  review: {
+    title: 'Revisão de vocabulário',
+    progress: (current: number, total: number) => `Cartão ${current} de ${total}`,
+    queue: 'Fila de revisão',
+    loading: 'Carregando sua revisão…',
+    badge: 'Vocabulário',
+    answerLabel: 'Tradução',
+    pronunciation: 'Pronúncia:',
+    explanation: 'Explicação:',
+    didYouRemember: 'Você lembrou?',
+    remembered: 'Lembrei',
+    recordedRemembered: '✓ Registrado: Lembrei (próxima revisão amanhã)',
+    recordedNeedsPractice: '⚡ Registrado: Preciso praticar (volta para a fila)',
+    sources: {
+      reader: 'Leitura',
+      game: 'Jogo',
+      adventure: 'Aventura',
+      lesson: 'Aula',
+    } satisfies Record<EncounterSource, string>,
+    complete: {
+      title: 'Sessão concluída!',
+      body: (n: number) =>
+        `Muito bem! Você revisou ${n} ${plural(n, 'cartão', 'cartões')}. Revisar sempre é o segredo para dominar o vocabulário do Jiu-Jitsu.`,
+    },
+    empty: {
+      title: 'Tudo em dia!',
+      body: 'Você já revisou todos os cartões deste baralho por enquanto.',
+      noneScheduled: 'Ainda não há revisões agendadas. Complete mais aulas para liberar cartões!',
+      readyNow: 'Sua próxima revisão já está pronta!',
+      inMinutes: (n: number) => `Próxima revisão em ~${n} ${plural(n, 'minuto', 'minutos')}.`,
+      inHours: (n: number) => `Próxima revisão em ~${n} ${plural(n, 'hora', 'horas')}.`,
+      onDate: (date: string) => `Próxima revisão agendada para ${date}.`,
+    },
+  },
+
+  history: {
+    title: 'Histórico de revisões',
+    attempts: (n: number) => `${n} ${plural(n, 'tentativa', 'tentativas')}`,
+    loading: 'Carregando histórico…',
+    errorTitle: 'Erro ao carregar',
+    errorBody: 'Não foi possível carregar o histórico agora.',
+    emptyTitle: 'Nenhuma revisão ainda',
+    emptyBody: 'Suas revisões deste baralho vão aparecer aqui.',
+    unknownTerm: 'Termo desconhecido',
+    missingReference: 'Palavra não encontrada',
+    remembered: 'Lembrei',
+  },
+
+  lesson: {
+    progressExercise: (current: number, total: number) => `Exercício ${current} de ${total}`,
+    progressVocabulary: 'Vocabulário',
+    progressComplete: 'Aula concluída',
+    objective: 'Objetivo da aula',
+    keyVocabulary: (n: number) => `Vocabulário-chave (${n})`,
+    startExercises: 'Começar exercícios',
+    multipleChoice: {
+      badge: 'Múltipla escolha',
+      optionA11y: (n: number, text: string) => `Opção ${n}: ${text}`,
+      optionCorrect: '✓ Correta',
+      optionIncorrect: '✕ Incorreta',
+      feedbackCorrect: '✓ Correto!',
+      feedbackIncorrect: '✕ Incorreto',
+      correctAnswer: (answer: string) => `Resposta correta: ${answer}`,
+      check: 'Verificar resposta',
+    },
+    recall: {
+      badge: 'Lembrar a tradução',
+      answerLabel: 'Tradução:',
+      howWasIt: 'Você lembrou bem?',
+      gotIt: 'Acertei',
+      recordedGotIt: 'Registrado: ✓ Acertei',
+      recordedNeedsPractice: 'Registrado: ⚡ Preciso praticar',
+    },
+    complete: {
+      badge: 'Aula concluída!',
+      subtitle: 'Muito bem! Você terminou esta aula de vocabulário de BJJ.',
+      fraction: (correct: number, total: number) => `${correct} / ${total} ${plural(correct, 'correta', 'corretas')}`,
+      gradedLabel: 'Múltipla escolha (corrigida):',
+      recallLabel: 'Tradução (autoavaliação):',
+      retry: 'Repetir aula',
+    },
+    notFound: {
+      badge: 'Aula não encontrada',
+      title: 'Aula desconhecida',
+      body: (lessonId?: string) =>
+        lessonId
+          ? `A aula "${lessonId}" não foi encontrada ou não está disponível.`
+          : 'Esta aula não foi encontrada ou não está disponível.',
+    },
+  },
+
+  vocabulary: {
+    contextLabel: 'Contexto no BJJ:',
+    exampleLabel: 'Exemplo:',
+  },
+
+  selectDirection: {
+    title: 'Escolha o baralho',
+    description: 'Escolha como você quer praticar: do português para o inglês ou do inglês para o português.',
+    ptToEnTitle: 'Português ➔ English',
+    ptToEnDescription: 'Aprenda termos e expressões de Jiu-Jitsu em inglês para treinar fora do Brasil.',
+    ptToEnA11y: 'Português para inglês',
+    enToPtTitle: 'English ➔ Português',
+    enToPtDescription: 'Veja o termo em inglês e lembre o significado em português.',
+    enToPtA11y: 'Inglês para português',
+    active: 'Ativo',
+    select: 'Selecionar',
+    selectA11y: (option: string) => `Selecionar ${option}`,
+  },
+} as const;
+
+export type PtStrings = typeof pt;
