@@ -2,6 +2,7 @@ import React from 'react';
 import { render } from '@testing-library/react-native';
 import { ContextualVocabularyView } from '../../../src/features/vocabulary/components/ContextualVocabularyView';
 import { VocabularyItem } from '../../../src/types/lesson';
+import { getLexicalItem, getPortugueseHelp, toVocabularyItem } from '../../../src/content/registry';
 
 describe('ContextualVocabularyView Component', () => {
   const fullVocab: VocabularyItem = {
@@ -40,7 +41,8 @@ describe('ContextualVocabularyView Component', () => {
     expect(getByText('• Closed Guard')).toBeTruthy();
     expect(getByText('[GWAR-dah feh-SHAH-dah]')).toBeTruthy();
     expect(getByTestId('contextual-vocab-view-context-section')).toBeTruthy();
-    expect(getByTestId('contextual-vocab-view-context-text').props.children).toContain('Position where bottom athlete');
+    // Explanations are Portuguese in both decks (ADR-009, P2-10), never the English context.
+    expect(getByTestId('contextual-vocab-view-context-text').props.children).toContain('Posição onde o atleta');
     expect(getByTestId('contextual-vocab-view-examples-section')).toBeTruthy();
     expect(getByTestId('contextual-vocab-view-example-pt').props.children).toBe('"Mantenha a guarda fechada para controlar a postura."');
     expect(getByTestId('contextual-vocab-view-example-en').props.children).toBe('(Keep closed guard to control posture.)');
@@ -86,5 +88,33 @@ describe('ContextualVocabularyView Component', () => {
 
     expect(getByTestId('contextual-vocab-view-primary-term').props.children).toBe('Closed Guard');
     expect(getByTestId('contextual-vocab-view-context-text').props.children).toContain('Posição onde o atleta');
+  });
+
+  describe('Portuguese explanations (P2-10)', () => {
+    const englishOnly: VocabularyItem = {
+      id: 'vocab-test-en-only',
+      termPt: 'Base',
+      termEn: 'Base',
+      context: { pt: '', en: 'Stable posture.' },
+    };
+
+    test('a word with only an English explanation shows no explanation', () => {
+      const { queryByTestId } = render(<ContextualVocabularyView vocab={englishOnly} direction="pt-BR->en" />);
+      expect(queryByTestId('contextual-vocab-view-context-section')).toBeNull();
+    });
+
+    test("a registry word shows its own Portuguese annotation (support.pt)", () => {
+      const oss = toVocabularyItem(getLexicalItem('vocab-1-1-1')!);
+      const { getByTestId } = render(<ContextualVocabularyView vocab={oss} direction="pt-BR->en" />);
+      expect(getByTestId('contextual-vocab-view-context-text').props.children).toBe(getPortugueseHelp('vocab-1-1-1'));
+      expect(getPortugueseHelp('vocab-1-1-1')).not.toBe(oss.context?.pt);
+    });
+
+    test('an explicit explanation still wins', () => {
+      const { getByTestId } = render(
+        <ContextualVocabularyView vocab={fullVocab} direction="pt-BR->en" explanation="Outra explicação." />
+      );
+      expect(getByTestId('contextual-vocab-view-context-text').props.children).toBe('Outra explicação.');
+    });
   });
 });
