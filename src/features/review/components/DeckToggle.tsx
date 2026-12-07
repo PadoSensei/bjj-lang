@@ -2,6 +2,7 @@ import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { CourseDirection } from '../../../domain/direction';
 import { colors, radii, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 /** The two flashcard decks, named as the learner sees them (ADR-009). */
 export const DECK_OPTIONS: { direction: CourseDirection; label: string; testID: string }[] = [
@@ -22,7 +23,7 @@ export const DeckToggle: React.FC<DeckToggleProps> = ({
   selected,
   dueCounts,
   onSelect,
-  countLabel = 'para revisar',
+  countLabel = pt.decks.dueCountLabel,
 }) => (
   <View style={styles.row} accessibilityRole="tablist" testID="deck-toggle">
     {DECK_OPTIONS.map(({ direction, label, testID }) => {

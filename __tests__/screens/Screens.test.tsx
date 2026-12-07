@@ -33,7 +33,7 @@ describe('Screen Navigation & Integration Tests', () => {
         </CourseProvider>
       );
 
-      expect(getByText('Choose Course Direction')).toBeTruthy();
+      expect(getByText('Escolha o baralho')).toBeTruthy();
       expect(getByTestId('select-pt-BR->en-card')).toBeTruthy();
       expect(getByTestId('select-en->pt-BR-card')).toBeTruthy();
 
@@ -56,7 +56,7 @@ describe('Screen Navigation & Integration Tests', () => {
       );
 
       expect(getByTestId('lesson-screen')).toBeTruthy();
-      expect(getByText('Vocabulary Review')).toBeTruthy();
+      expect(getByText('Vocabulário')).toBeTruthy();
 
       fireEvent.press(getByTestId('lesson-close-btn'));
       expect(mockBack).toHaveBeenCalledTimes(1);

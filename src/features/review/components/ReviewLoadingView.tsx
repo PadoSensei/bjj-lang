@@ -1,20 +1,21 @@
 import React from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 /**
  * Shown while stored progress is loading, so a reload or deep link to the
- * review screen never flashes the "All Caught Up!" empty state by mistake.
+ * review screen never flashes the empty ("Tudo em dia!") state by mistake.
  */
 export const ReviewLoadingView: React.FC = () => (
   <View
     style={styles.container}
     testID="review-loading"
     accessibilityRole="progressbar"
-    accessibilityLabel="Loading your review"
+    accessibilityLabel={pt.review.loading}
   >
     <ActivityIndicator size="large" color={colors.primary} />
-    <Text style={styles.text}>Loading your review…</Text>
+    <Text style={styles.text}>{pt.review.loading}</Text>
   </View>
 );
 

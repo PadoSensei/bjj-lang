@@ -137,7 +137,7 @@ describe('Answer Visibility Safeguards Integration Tests', () => {
       );
 
       expect(getByTestId('mc-feedback-card')).toBeTruthy();
-      expect(getByTestId('mc-feedback-title').props.children).toBe('✓ Correct!');
+      expect(getByTestId('mc-feedback-title').props.children).toBe('✓ Correto!');
       expect(getByTestId('mc-contextual-vocab')).toBeTruthy();
       expect(getByText('"Com licença, posso entrar no tatame?"')).toBeTruthy();
     });

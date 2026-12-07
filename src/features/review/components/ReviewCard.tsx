@@ -5,16 +5,12 @@ import { Button } from '../../../components/ui/Button';
 import { FormattedReviewItem } from '../reviewScheduler';
 import { ReviewOutcome } from '../../../types/review';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 import { ContextualVocabularyView } from '../../vocabulary/components/ContextualVocabularyView';
 import type { EncounterSource } from '../../../types/encounter';
 
 /** Where the word was met, in the learner's language. */
-const SOURCE_LABELS: Record<EncounterSource, string> = {
-  reader: 'Leitura',
-  game: 'Jogo',
-  adventure: 'Aventura',
-  lesson: 'Aula',
-};
+const SOURCE_LABELS: Record<EncounterSource, string> = pt.review.sources;
 
 export interface ReviewCardProps {
   formattedItem: FormattedReviewItem;
@@ -43,7 +39,7 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
     >
       <Card style={styles.promptCard} testID="review-prompt-card">
         <View style={styles.badgeRow}>
-          <Text style={styles.badgeText}>Vocabulary Prompt</Text>
+          <Text style={styles.badgeText}>{pt.review.badge}</Text>
           {formattedItem.source ? (
             <Text style={styles.sourceLabel} testID="review-source-label">
               {SOURCE_LABELS[formattedItem.source]}
@@ -53,26 +49,26 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
         <Text style={styles.promptText} testID="review-prompt-text">
           {formattedItem.promptTerm}
         </Text>
-        <Text style={styles.subtext}>Try to recall the translation in your head or aloud.</Text>
+        <Text style={styles.subtext}>{pt.common.recallHint}</Text>
       </Card>
 
       {!isAnswerRevealed ? (
         <Button
-          title="Show Answer"
+          title={pt.common.showAnswer}
           variant="secondary"
           onPress={onRevealAnswer}
           testID="review-show-answer-btn"
         />
       ) : (
         <Card style={styles.revealedCard} testID="review-revealed-card">
-          <Text style={styles.revealedLabel}>Target Translation</Text>
+          <Text style={styles.revealedLabel}>{pt.review.answerLabel}</Text>
           <Text style={styles.targetTermText} testID="review-target-term-text">
             {formattedItem.targetTerm}
           </Text>
 
           {formattedItem.phonetic ? (
             <View style={styles.metaRow}>
-              <Text style={styles.metaLabel}>Pronunciation:</Text>
+              <Text style={styles.metaLabel}>{pt.review.pronunciation}</Text>
               <Text style={styles.metaValue} testID="review-phonetic-text">
                 [{formattedItem.phonetic}]
               </Text>
@@ -84,7 +80,7 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
               vocab={formattedItem.rawVocab}
               showTermHeader={false}
               explanation={formattedItem.helpTextPt}
-              explanationLabel="Explicação:"
+              explanationLabel={pt.review.explanation}
               testID="review-contextual-vocab"
             />
           ) : formattedItem.contextText || formattedItem.examplePt ? (
@@ -101,23 +97,23 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
               }}
               showTermHeader={false}
               explanation={formattedItem.helpTextPt}
-              explanationLabel="Explicação:"
+              explanationLabel={pt.review.explanation}
               testID="review-contextual-vocab"
             />
           ) : null}
 
           {!isSubmitted ? (
             <View style={styles.actionSection}>
-              <Text style={styles.actionPrompt}>Did you remember this item?</Text>
+              <Text style={styles.actionPrompt}>{pt.review.didYouRemember}</Text>
               <View style={styles.buttonRow}>
                 <Button
-                  title="Needs Practice"
+                  title={pt.common.needsPractice}
                   variant="outline"
                   onPress={() => onSubmitOutcome('needs-practice')}
                   testID="review-needs-practice-btn"
                 />
                 <Button
-                  title="Remembered"
+                  title={pt.review.remembered}
                   variant="primary"
                   onPress={() => onSubmitOutcome('remembered')}
                   testID="review-remembered-btn"
@@ -128,11 +124,11 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({
             <View style={styles.feedbackSection}>
               <Text style={styles.feedbackText} testID="review-feedback-text">
                 {lastOutcome === 'remembered'
-                  ? '✓ Recorded: Remembered (Scheduled for tomorrow)'
-                  : '⚡ Recorded: Needs Practice (Re-queued for review)'}
+                  ? pt.review.recordedRemembered
+                  : pt.review.recordedNeedsPractice}
               </Text>
               <Button
-                title="Continue"
+                title={pt.common.continue}
                 variant="primary"
                 onPress={onNext}
                 testID="review-continue-btn"

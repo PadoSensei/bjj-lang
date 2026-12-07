@@ -40,7 +40,7 @@ describe('LessonScreen Integration', () => {
     );
 
     expect(getByTestId('lesson-not-found-view')).toBeTruthy();
-    expect(getByText('Unknown Lesson ID')).toBeTruthy();
+    expect(getByText('Aula desconhecida')).toBeTruthy();
 
     fireEvent.press(getByTestId('not-found-back-btn'));
     expect(mockBack).toHaveBeenCalledTimes(1);
@@ -58,26 +58,26 @@ describe('LessonScreen Integration', () => {
 
     // 1. Vocabulary View
     expect(getByTestId('vocabulary-view')).toBeTruthy();
-    expect(getByText('Vocabulary Review')).toBeTruthy();
+    expect(getByText('Vocabulário')).toBeTruthy();
 
     fireEvent.press(getByTestId('start-exercises-btn'));
 
     // 2. Exercise 1: Multiple Choice
     expect(getByTestId('multiple-choice-view')).toBeTruthy();
-    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercise 1 of 3');
+    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercício 1 de 3');
 
     // Select Option A and Check Answer
     fireEvent.press(getByTestId('mc-option-0'));
     fireEvent.press(getByTestId('mc-check-btn'));
 
     expect(getByTestId('mc-feedback-card')).toBeTruthy();
-    expect(getByText('✓ Correct!')).toBeTruthy();
+    expect(getByText('✓ Correto!')).toBeTruthy();
 
     fireEvent.press(getByTestId('mc-continue-btn'));
 
     // 3. Exercise 2: Translation Recall
     expect(getByTestId('translation-recall-view')).toBeTruthy();
-    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercise 2 of 3');
+    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercício 2 de 3');
 
     // Reveal answer and rate as I Got It Right
     fireEvent.press(getByTestId('show-answer-btn'));
@@ -90,7 +90,7 @@ describe('LessonScreen Integration', () => {
 
     // 4. Exercise 3: Multiple Choice
     expect(getByTestId('multiple-choice-view')).toBeTruthy();
-    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercise 3 of 3');
+    expect(getByTestId('lesson-step-text').children.join('')).toContain('Exercício 3 de 3');
 
     fireEvent.press(getByTestId('mc-option-1'));
     fireEvent.press(getByTestId('mc-check-btn'));

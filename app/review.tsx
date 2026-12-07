@@ -14,6 +14,7 @@ import {
 } from '../src/features/review/components';
 import { getDueItems } from '../src/features/review/reviewScheduler';
 import { spacing } from '../src/theme/tokens';
+import { pt } from '../src/i18n/pt';
 
 export default function ReviewScreen() {
   const router = useRouter();
@@ -36,14 +37,9 @@ export default function ReviewScreen() {
     }
   };
 
-  const isEnToPt = direction === 'en->pt-BR';
-  const headerTitle = isEnToPt
-    ? 'Vocabulary Review (Portuguese)'
-    : 'Vocabulary Review (English)';
-
   const progressText = session.totalSessionItems > 0
-    ? `Item ${session.currentStepNumber} of ${session.totalSessionItems}`
-    : 'Review Queue';
+    ? pt.review.progress(session.currentStepNumber, session.totalSessionItems)
+    : pt.review.queue;
 
   const progressValue = session.totalSessionItems > 0
     ? (session.currentIndex + (session.isSubmitted ? 1 : 0.5)) / session.totalSessionItems
@@ -53,7 +49,7 @@ export default function ReviewScreen() {
     <ScreenContainer testID="review-screen">
       <View style={styles.container}>
         <LessonHeader
-          title={headerTitle}
+          title={pt.review.title}
           progressText={progressText}
           progressValue={progressValue}
           onClose={handleReturnToCourse}

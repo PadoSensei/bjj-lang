@@ -5,6 +5,7 @@ import { Button } from '../../../components/ui/Button';
 import { BeltBadge } from '../../../components/ui/BeltBadge';
 import { LessonScore } from '../../../types/lesson';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface LessonCompletionViewProps {
   lessonTitle: string;
@@ -26,24 +27,24 @@ export const LessonCompletionView: React.FC<LessonCompletionViewProps> = ({
       showsVerticalScrollIndicator={false}
     >
       <Card style={styles.card} testID="completion-card">
-        <BeltBadge belt="white" label="Lesson Completed!" testID="completion-badge" />
+        <BeltBadge belt="white" label={pt.lesson.complete.badge} testID="completion-badge" />
 
         <Text style={styles.title}>{lessonTitle}</Text>
-        <Text style={styles.subtitle}>Great job finishing this BJJ vocabulary lesson!</Text>
+        <Text style={styles.subtitle}>{pt.lesson.complete.subtitle}</Text>
 
         <View style={styles.scoreContainer}>
           <Text style={styles.scorePercentage} testID="score-percentage">
             {score.percentage}%
           </Text>
           <Text style={styles.scoreFraction} testID="score-fraction">
-            {score.totalCorrect} / {score.totalExercises} Correct
+            {pt.lesson.complete.fraction(score.totalCorrect, score.totalExercises)}
           </Text>
         </View>
 
         <View style={styles.breakdownContainer}>
           {score.gradedTotal > 0 ? (
             <View style={styles.breakdownRow}>
-              <Text style={styles.breakdownLabel}>Multiple Choice (Graded):</Text>
+              <Text style={styles.breakdownLabel}>{pt.lesson.complete.gradedLabel}</Text>
               <Text style={styles.breakdownValue}>
                 {score.gradedCorrect} / {score.gradedTotal}
               </Text>
@@ -52,7 +53,7 @@ export const LessonCompletionView: React.FC<LessonCompletionViewProps> = ({
 
           {score.recallTotal > 0 ? (
             <View style={styles.breakdownRow}>
-              <Text style={styles.breakdownLabel}>Translation Recall (Self-Rated):</Text>
+              <Text style={styles.breakdownLabel}>{pt.lesson.complete.recallLabel}</Text>
               <Text style={styles.breakdownValue}>
                 {score.recallCorrect} / {score.recallTotal}
               </Text>
@@ -62,13 +63,13 @@ export const LessonCompletionView: React.FC<LessonCompletionViewProps> = ({
 
         <View style={styles.actionsContainer}>
           <Button
-            title="Retry Lesson"
+            title={pt.lesson.complete.retry}
             variant="secondary"
             onPress={onRetry}
             testID="retry-lesson-btn"
           />
           <Button
-            title="Back to Learning Path"
+            title={pt.common.returnToCourse}
             variant="primary"
             onPress={onReturnToCourse}
             testID="completion-back-btn"

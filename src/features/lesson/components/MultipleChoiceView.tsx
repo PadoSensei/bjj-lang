@@ -5,6 +5,7 @@ import { Button } from '../../../components/ui/Button';
 import { FormattedExerciseData } from '../useLesson';
 import { MultipleChoiceExercise } from '../../../types/lesson';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 import { ContextualVocabularyView } from '../../vocabulary/components/ContextualVocabularyView';
 
 export interface MultipleChoiceViewProps {
@@ -37,7 +38,7 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
       showsVerticalScrollIndicator={false}
     >
       <Card style={styles.promptCard} testID="mc-prompt-card">
-        <Text style={styles.badgeText}>Multiple Choice</Text>
+        <Text style={styles.badgeText}>{pt.lesson.multipleChoice.badge}</Text>
         <Text style={styles.promptText} testID="mc-prompt-text">
           {formatted.promptText}
         </Text>
@@ -67,7 +68,7 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
               disabled={isSubmitted}
               accessibilityRole="radio"
               accessibilityState={{ selected: isSelected, disabled: isSubmitted }}
-              accessibilityLabel={`Option ${idx + 1}: ${optionText}`}
+              accessibilityLabel={pt.lesson.multipleChoice.optionA11y(idx + 1, optionText)}
               testID={`mc-option-${idx}`}
               style={({ pressed }) => [
                 ...cardStyles,
@@ -77,9 +78,9 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
               <Text style={styles.optionIndex}>{String.fromCharCode(65 + idx)}</Text>
               <Text style={styles.optionText}>{optionText}</Text>
               {isSubmitted && idx === exercise.correctIndex ? (
-                <Text style={styles.feedbackBadgeText}>✓ Correct</Text>
+                <Text style={styles.feedbackBadgeText}>{pt.lesson.multipleChoice.optionCorrect}</Text>
               ) : isSubmitted && isSelected ? (
-                <Text style={styles.feedbackBadgeTextErr}>✕ Incorrect</Text>
+                <Text style={styles.feedbackBadgeTextErr}>{pt.lesson.multipleChoice.optionIncorrect}</Text>
               ) : null}
             </Pressable>
           );
@@ -95,11 +96,11 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
             style={[styles.feedbackTitle, isCorrect ? styles.feedbackTitleSuccess : styles.feedbackTitleError]}
             testID="mc-feedback-title"
           >
-            {isCorrect ? '✓ Correct!' : '✕ Incorrect'}
+            {isCorrect ? pt.lesson.multipleChoice.feedbackCorrect : pt.lesson.multipleChoice.feedbackIncorrect}
           </Text>
           {!isCorrect ? (
             <Text style={styles.correctAnswerDisclosure}>
-              Correct answer: {options[exercise.correctIndex]}
+              {pt.lesson.multipleChoice.correctAnswer(options[exercise.correctIndex])}
             </Text>
           ) : null}
           {formatted.explanationText ? (
@@ -113,7 +114,7 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
             />
           ) : null}
           <Button
-            title="Continue"
+            title={pt.common.continue}
             variant="primary"
             onPress={onNext}
             testID="mc-continue-btn"
@@ -121,7 +122,7 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
         </Card>
       ) : (
         <Button
-          title="Check Answer"
+          title={pt.lesson.multipleChoice.check}
           variant="primary"
           disabled={selectedOptionIndex === null}
           onPress={onSubmitAnswer}

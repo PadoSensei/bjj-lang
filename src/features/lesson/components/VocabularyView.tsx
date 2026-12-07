@@ -5,6 +5,7 @@ import { Button } from '../../../components/ui/Button';
 import { CourseDirection } from '../../../components/ui/CourseDirectionSelector';
 import { VocabularyItem } from '../../../types/lesson';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 import { ContextualVocabularyView } from '../../vocabulary/components/ContextualVocabularyView';
 
 export interface VocabularyViewProps {
@@ -27,12 +28,12 @@ export const VocabularyView: React.FC<VocabularyViewProps> = ({
       showsVerticalScrollIndicator={false}
     >
       <Card style={styles.introCard} testID="vocabulary-intro-card">
-        <Text style={styles.badgeText}>Lesson Objective</Text>
+        <Text style={styles.badgeText}>{pt.lesson.objective}</Text>
         <Text style={styles.objectiveText}>{objective}</Text>
       </Card>
 
       <Text style={styles.sectionHeader}>
-        Key Vocabulary ({vocabulary.length})
+        {pt.lesson.keyVocabulary(vocabulary.length)}
       </Text>
 
       {vocabulary.map((item, idx) => (
@@ -46,7 +47,7 @@ export const VocabularyView: React.FC<VocabularyViewProps> = ({
 
       <View style={styles.actionContainer}>
         <Button
-          title="Start Exercises"
+          title={pt.lesson.startExercises}
           variant="primary"
           onPress={onStartExercises}
           testID="start-exercises-btn"

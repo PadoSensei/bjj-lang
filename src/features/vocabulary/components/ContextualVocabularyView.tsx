@@ -4,6 +4,7 @@ import { Card } from '../../../components/ui/Card';
 import { CourseDirection } from '../../../components/ui/CourseDirectionSelector';
 import { VocabularyItem } from '../../../types/lesson';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface ContextualVocabularyViewProps {
   vocab: VocabularyItem;
@@ -13,7 +14,7 @@ export interface ContextualVocabularyViewProps {
   showExamples?: boolean;
   /** Show this explanation instead of the one chosen by direction (for example Portuguese help text). */
   explanation?: string;
-  /** Label for the explanation section. Defaults to "BJJ Context:". */
+  /** Label for the explanation section. Defaults to the Portuguese "BJJ context" label. */
   explanationLabel?: string;
   testID?: string;
 }
@@ -25,7 +26,7 @@ export const ContextualVocabularyView: React.FC<ContextualVocabularyViewProps> =
   showContextExplanation = true,
   showExamples = true,
   explanation,
-  explanationLabel = 'BJJ Context:',
+  explanationLabel = pt.vocabulary.contextLabel,
   testID = 'contextual-vocab-view',
 }) => {
   const isEnToPt = direction === 'en->pt-BR';
@@ -78,7 +79,7 @@ export const ContextualVocabularyView: React.FC<ContextualVocabularyViewProps> =
 
       {hasExamplesSection ? (
         <View style={styles.sectionContainer} testID={`${testID}-examples-section`}>
-          <Text style={styles.sectionLabel}>Example:</Text>
+          <Text style={styles.sectionLabel}>{pt.vocabulary.exampleLabel}</Text>
           {hasExamplePt ? (
             <Text style={styles.examplePtText} testID={`${testID}-example-pt`}>
               {`"${vocab.examplePt}"`}

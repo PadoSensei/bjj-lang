@@ -6,6 +6,7 @@ import { Button } from '../../../components/ui/Button';
 import { findVocabItemById } from '../useReviewSession';
 import { ReviewHistoryEntry } from '../../../types/history';
 import { colors, spacing, typography } from '../../../theme/tokens';
+import { pt } from '../../../i18n/pt';
 
 export interface ReviewHistoryViewProps {
   historyEntries: ReviewHistoryEntry[];
@@ -17,7 +18,7 @@ export interface ReviewHistoryViewProps {
 
 export function formatDate(timestamp: number): string {
   const date = new Date(timestamp);
-  return date.toLocaleDateString(undefined, {
+  return date.toLocaleDateString('pt-BR', {
     month: 'short',
     day: 'numeric',
     hour: '2-digit',
@@ -35,7 +36,7 @@ export function ReviewHistoryItemRow({
   const lookup = findVocabItemById(entry.vocabId);
   const isEnToPt = direction === 'en->pt-BR';
 
-  let promptTerm = 'Unknown term';
+  let promptTerm: string = pt.history.unknownTerm;
   let targetTerm = '';
   let isMissingVocab = false;
 
@@ -62,7 +63,7 @@ export function ReviewHistoryItemRow({
           ) : null}
           {isMissingVocab && (
             <View style={styles.missingBadge} testID={`missing-vocab-badge-${entry.id}`}>
-              <Text style={styles.missingBadgeText}>Reference Missing</Text>
+              <Text style={styles.missingBadgeText}>{pt.history.missingReference}</Text>
             </View>
           )}
         </View>
@@ -80,7 +81,7 @@ export function ReviewHistoryItemRow({
               isRemembered ? styles.outcomeBadgeTextRemembered : styles.outcomeBadgeTextNeedsPractice,
             ]}
           >
-            {isRemembered ? 'Remembered' : 'Needs Practice'}
+            {isRemembered ? pt.history.remembered : pt.common.needsPractice}
           </Text>
         </View>
       </View>
@@ -102,7 +103,7 @@ export const ReviewHistoryView: React.FC<ReviewHistoryViewProps> = ({
   if (isLoading) {
     return (
       <View style={styles.centerContainer} testID="history-loading-state">
-        <Text style={styles.loadingText}>Loading history...</Text>
+        <Text style={styles.loadingText}>{pt.history.loading}</Text>
       </View>
     );
   }
@@ -110,9 +111,9 @@ export const ReviewHistoryView: React.FC<ReviewHistoryViewProps> = ({
   if (hasError) {
     return (
       <View style={styles.centerContainer} testID="history-error-state">
-        <Text style={styles.errorTitle}>Storage Error</Text>
-        <Text style={styles.errorText}>Unable to load review history right now.</Text>
-        <Button title="Return to Course Overview" variant="primary" onPress={onReturnToCourse} />
+        <Text style={styles.errorTitle}>{pt.history.errorTitle}</Text>
+        <Text style={styles.errorText}>{pt.history.errorBody}</Text>
+        <Button title={pt.common.returnToCourse} variant="primary" onPress={onReturnToCourse} />
       </View>
     );
   }
@@ -120,12 +121,10 @@ export const ReviewHistoryView: React.FC<ReviewHistoryViewProps> = ({
   if (historyEntries.length === 0) {
     return (
       <View style={styles.centerContainer} testID="history-empty-state">
-        <Text style={styles.emptyTitle}>No Review History</Text>
-        <Text style={styles.emptyText}>
-          Completed vocabulary review attempts for this direction will appear here.
-        </Text>
+        <Text style={styles.emptyTitle}>{pt.history.emptyTitle}</Text>
+        <Text style={styles.emptyText}>{pt.history.emptyBody}</Text>
         <Button
-          title="Return to Course Overview"
+          title={pt.common.returnToCourse}
           variant="primary"
           onPress={onReturnToCourse}
           testID="history-empty-return-btn"
