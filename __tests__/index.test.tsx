@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, fireEvent, act } from '@testing-library/react-native';
+import { render, fireEvent } from '@testing-library/react-native';
 import HomeScreen from '../app/index';
 import { CourseProvider } from '../src/context/CourseContext';
 
@@ -11,62 +11,110 @@ jest.mock('expo-router', () => ({
   }),
 }));
 
-describe('HomeScreen Component', () => {
+describe('HomeScreen — White Belt hub (#45)', () => {
   beforeEach(() => {
     jest.clearAllMocks();
   });
 
-  it('renders title, course header, and empty state (0 of 7 completed)', () => {
-    const { getByTestId, getByText, getAllByText } = render(
+  it('renders app title and belt badge', () => {
+    const { getByTestId } = render(
       <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
         <HomeScreen />
       </CourseProvider>
     );
 
-    expect(getByTestId('app-title')).toBeTruthy();
     expect(getByTestId('app-title').props.children).toBe('BJJ_Lang');
-    expect(getByText('Aprenda Inglês para Jiu-Jitsu')).toBeTruthy();
-
-    expect(getByTestId('overall-course-progress-text').props.children).toBe(
-      '0 of 7 complete (0%)'
-    );
-    expect(getByTestId('unit-progress-text-unit-1-en').props.children).toBe(
-      '0 of 3 complete'
-    );
-    expect(getAllByText('Start').length).toBeGreaterThan(0);
+    expect(getByTestId('hub-belt-badge')).toBeTruthy();
   });
 
-  it('renders review insights card with empty state and navigates to review history', () => {
-    const { getByTestId, getByText } = render(
-      <CourseProvider
-        initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
-        initialHistoryRecords={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
-      >
+  it('renders four mode tiles', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
         <HomeScreen />
       </CourseProvider>
     );
 
-    expect(getByTestId('review-insights-card')).toBeTruthy();
-    expect(getByText('No review attempts recorded yet')).toBeTruthy();
-
-    const viewHistoryBtn = getByTestId('view-review-history-btn');
-    fireEvent.press(viewHistoryBtn);
-
-    expect(mockPush).toHaveBeenCalledWith('/review/history');
+    expect(getByTestId('hub-tile-reader')).toBeTruthy();
+    expect(getByTestId('hub-tile-games')).toBeTruthy();
+    expect(getByTestId('hub-tile-adventure')).toBeTruthy();
+    expect(getByTestId('hub-tile-review')).toBeTruthy();
   });
 
-  it('renders review insights stats when history records exist', () => {
-    const { getByTestId, getByText } = render(
+  it('shows Portuguese tile labels', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    expect(getByTestId('hub-tile-reader-label').props.children).toBe('Ler');
+    expect(getByTestId('hub-tile-games-label').props.children).toBe('Praticar');
+    expect(getByTestId('hub-tile-adventure-label').props.children).toBe('Aventura');
+    expect(getByTestId('hub-tile-review-label').props.children).toBe('Revisar');
+  });
+
+  it('tapping reader tile navigates to reader', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    fireEvent.press(getByTestId('hub-tile-reader'));
+    expect(mockPush).toHaveBeenCalledWith('/read/story-white-first-class');
+  });
+
+  it('tapping games tile navigates to play screen', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    fireEvent.press(getByTestId('hub-tile-games'));
+    expect(mockPush).toHaveBeenCalledWith('/play/games-white-belt-1');
+  });
+
+  it('tapping adventure tile navigates to adventure screen', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    fireEvent.press(getByTestId('hub-tile-adventure'));
+    expect(mockPush).toHaveBeenCalledWith('/adventure/scn-white-first-class');
+  });
+
+  it('tapping review tile navigates to /review', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    fireEvent.press(getByTestId('hub-tile-review'));
+    expect(mockPush).toHaveBeenCalledWith('/review');
+  });
+
+  it('shows due-count badge on review tile when items are due', () => {
+    const { getByTestId } = render(
       <CourseProvider
+        initialDirection="pt-BR->en"
         initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
-        initialHistoryRecords={{
+        initialReviewRecords={{
           'pt-BR->en': [
             {
-              id: 'h1',
-              vocabId: 'v1',
+              id: 'r1',
+              vocabId: 'vocab-1-1-1',
+              lessonId: 'lesson-1-1',
               direction: 'pt-BR->en',
-              outcome: 'remembered',
-              completedAt: 1000,
+              addedAt: 1000,
+              lastReviewedAt: null,
+              dueAt: 1000,
+              reviewCount: 0,
+              rememberedCount: 0,
+              needsPracticeCount: 0,
             },
           ],
           'en->pt-BR': [],
@@ -76,14 +124,48 @@ describe('HomeScreen Component', () => {
       </CourseProvider>
     );
 
-    expect(getByTestId('review-insights-card')).toBeTruthy();
-    expect(
-      getByText('1 total attempts • 100% accuracy • 1 terms reviewed')
-    ).toBeTruthy();
+    expect(getByTestId('hub-tile-review-badge')).toBeTruthy();
   });
 
-  it('renders partially completed state correctly', () => {
-    const { getByTestId, getByText } = render(
+  it('no due-count badge on review tile when nothing is due', () => {
+    const { queryByTestId } = render(
+      <CourseProvider
+        initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
+        initialReviewRecords={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
+      >
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    expect(queryByTestId('hub-tile-review-badge')).toBeNull();
+  });
+
+  it('renders only white-belt units (purple units are hidden)', () => {
+    const { queryByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    // White unit visible
+    expect(queryByTestId('unit-card-unit-1-en')).toBeTruthy();
+    // Purple unit hidden
+    expect(queryByTestId('unit-card-unit-3-en')).toBeNull();
+  });
+
+  it('lesson button says "Começar" before completion', () => {
+    const { getByTestId } = render(
+      <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    // "Começar" button is the title prop of the Button
+    expect(getByTestId('start-lesson-btn-lesson-1-1').props.accessibilityLabel).toContain('Começar');
+  });
+
+  it('lesson button says "Revisar" after completion', () => {
+    const { getByTestId } = render(
       <CourseProvider
         initialCompletedLessons={{ 'pt-BR->en': ['lesson-1-1'], 'en->pt-BR': [] }}
       >
@@ -91,55 +173,29 @@ describe('HomeScreen Component', () => {
       </CourseProvider>
     );
 
-    expect(getByTestId('overall-course-progress-text').props.children).toBe(
-      '1 of 7 complete (14%)'
-    );
-    expect(getByTestId('unit-progress-text-unit-1-en').props.children).toBe(
-      '1 of 3 complete'
-    );
-
-    // Completed lesson button should say "Review"
-    expect(getByText('Review')).toBeTruthy();
+    expect(getByTestId('start-lesson-btn-lesson-1-1').props.accessibilityLabel).toContain('Revisar');
   });
 
-  it('switches learning direction and updates course progress & state', async () => {
-    const { getByTestId, getByText } = render(
-      <CourseProvider
-        initialDirection="pt-BR->en"
-        initialCompletedLessons={{
-          'pt-BR->en': ['lesson-1-1'],
-          'en->pt-BR': ['lesson-1-1-pt', 'lesson-1-2-pt'],
-        }}
-      >
-        <HomeScreen />
-      </CourseProvider>
-    );
-
-    expect(getByTestId('overall-course-progress-text').props.children).toBe(
-      '1 of 7 complete (14%)'
-    );
-
-    // Click direction switch option
-    await act(async () => {
-      fireEvent.press(getByTestId('home-direction-selector-option-en->pt-BR'));
-    });
-
-    expect(getByText('Learn Brazilian Portuguese for BJJ')).toBeTruthy();
-    expect(getByTestId('overall-course-progress-text').props.children).toBe(
-      '2 of 7 complete (29%)'
-    );
-  });
-
-  it('navigates to lesson when start button is pressed', () => {
+  it('tapping lesson start button navigates to lesson screen', () => {
     const { getByTestId } = render(
       <CourseProvider initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
         <HomeScreen />
       </CourseProvider>
     );
 
-    const startBtn = getByTestId('start-lesson-btn-lesson-1-1');
-    fireEvent.press(startBtn);
-
+    fireEvent.press(getByTestId('start-lesson-btn-lesson-1-1'));
     expect(mockPush).toHaveBeenCalledWith('/lesson/lesson-1-1');
+  });
+
+  it('progress persists across the lesson section (unit-progress-text)', () => {
+    const { getByTestId } = render(
+      <CourseProvider
+        initialCompletedLessons={{ 'pt-BR->en': ['lesson-1-1'], 'en->pt-BR': [] }}
+      >
+        <HomeScreen />
+      </CourseProvider>
+    );
+
+    expect(getByTestId('unit-progress-text-unit-1-en').props.children).toContain('1 de 3');
   });
 });
