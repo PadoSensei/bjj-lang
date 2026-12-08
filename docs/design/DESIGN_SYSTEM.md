@@ -31,7 +31,7 @@ Button, Card, ProgressBar, BeltBadge, LessonNode, Flashcard, AudioControl, Answe
 - **StoryPage** and **TappableToken** (`src/features/reader/components/`, #42): story text where each word with an item ID is a button (`accessibilityRole="button"`, label "{word}, toque para ver o significado", minimum 48×48 touch target, which covers 44pt iOS and 48dp Android). Punctuation attaches to the word before it.
 - **GlossSheet** (#42): the tap-to-understand sheet: English word, Portuguese translation, Portuguese explanation from `getPortugueseHelp` (never the English context), example sentence. A word with no Portuguese explanation shows none.
 - **SentenceTiles** (#43): tap tiles from the bank to place them in the tray; tap a placed tile to return it to the bank. Tiles can be removed and re-placed until "Verificar" is pressed. After submission, the correct sentence is shown when the learner was wrong; "Próxima" advances to the next exercise. Correct answers record encounters (`source: 'game'`).
-- **ChoiceCard:** an adventure choice with feedback shown before continuing.
+- **ChoiceCard** (#44): shows the available choices for the current scenario node. After the learner taps a choice, all buttons are hidden and Portuguese feedback appears with a "Continuar" button. Tapping "Continuar" advances to the next node. On a terminal node (`ending: 'good' | 'retry'`), the screen shows an ending view; a retry ending offers "Recomeçar".
 - **DeckToggle:** switch between the "Português → English" and "English → Português" flashcard decks.
 
 ## Language
