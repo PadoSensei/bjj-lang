@@ -9,7 +9,12 @@
  */
 import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import { useCourse } from '../../context/CourseContext';
-import type { ExerciseSet, SentenceBuilderExercise, SentenceBuilderResult } from '../../types/games';
+import type {
+  ExerciseSet,
+  SentenceBuilderExercise,
+  SentenceBuilderResult,
+  MatchingPairsResult,
+} from '../../types/games';
 import { evaluateSentenceOrder } from '../../domain/games/evaluateSentenceOrder';
 
 export type ExerciseSetStep = 'exercise' | 'completion';
@@ -18,6 +23,7 @@ export interface UseExerciseSetReturn {
   exerciseSet: ExerciseSet | null;
   step: ExerciseSetStep;
   currentExercise: SentenceBuilderExercise | null;
+  currentExerciseRaw: ExerciseSet['exercises'][number] | null;
   currentIndex: number;
   totalExercises: number;
   /** Tiles available to place, in the shuffled bank. Placed tiles are absent. */
@@ -27,13 +33,15 @@ export interface UseExerciseSetReturn {
   isSubmitted: boolean;
   isCorrect: boolean | null;
   correctSentence: string;
-  results: SentenceBuilderResult[];
+  results: (SentenceBuilderResult | MatchingPairsResult)[];
   /** 0–100; only meaningful at the completion step. */
   score: number;
   progressText: string;
   placeTile: (tile: string) => void;
   removeTile: (index: number) => void;
   submit: () => void;
+  /** Call when a MatchingPairsView reports all pairs matched. */
+  completeMatchingPairs: (result: MatchingPairsResult) => void;
   next: () => void;
   retry: () => void;
 }
@@ -62,25 +70,38 @@ export function useExerciseSet(exerciseSet: ExerciseSet | null): UseExerciseSetR
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null);
   const [correctSentence, setCorrectSentence] = useState('');
-  const [results, setResults] = useState<SentenceBuilderResult[]>([]);
+  const [results, setResults] = useState<(SentenceBuilderResult | MatchingPairsResult)[]>([]);
 
-  const currentExercise = useMemo(
+  const currentExerciseRaw = useMemo(
     () => exerciseSet?.exercises[currentIndex] ?? null,
     [exerciseSet, currentIndex]
+  );
+
+  // Narrowed to SentenceBuilderExercise for hooks that need it; null for other types.
+  const currentExercise = useMemo(
+    () =>
+      currentExerciseRaw?.type === 'sentence-builder'
+        ? (currentExerciseRaw as SentenceBuilderExercise)
+        : null,
+    [currentExerciseRaw]
   );
 
   // Reset tile state whenever the exercise changes
   const prevExerciseIdRef = useRef<string | null>(null);
   useEffect(() => {
-    if (!currentExercise) return;
-    if (prevExerciseIdRef.current === currentExercise.id) return;
-    prevExerciseIdRef.current = currentExercise.id;
-    setBankTiles(makeBankTiles(currentExercise));
+    if (!currentExerciseRaw) return;
+    if (prevExerciseIdRef.current === currentExerciseRaw.id) return;
+    prevExerciseIdRef.current = currentExerciseRaw.id;
+    if (currentExercise) {
+      setBankTiles(makeBankTiles(currentExercise));
+    } else {
+      setBankTiles([]);
+    }
     setPlacedTiles([]);
     setIsSubmitted(false);
     setIsCorrect(null);
     setCorrectSentence('');
-  }, [currentExercise]);
+  }, [currentExerciseRaw, currentExercise]);
 
   const totalExercises = exerciseSet?.exercises.length ?? 0;
 
@@ -142,6 +163,35 @@ export function useExerciseSet(exerciseSet: ExerciseSet | null): UseExerciseSetR
     }
   }, [currentExercise, isSubmitted, placedTiles, exerciseSet, recordEncounter]);
 
+  /**
+   * Called by MatchingPairsView when all pairs are matched.
+   * Records encounters then advances to the next exercise.
+   */
+  const completeMatchingPairs = useCallback(
+    (result: MatchingPairsResult) => {
+      setResults((prev) => [
+        ...prev.filter((r) => r.exerciseId !== result.exerciseId),
+        result,
+      ]);
+      // Record encounters
+      if (currentExerciseRaw?.type === 'matching-pairs' && currentExerciseRaw.itemIds?.length) {
+        currentExerciseRaw.itemIds.forEach((itemId) => {
+          recordEncounter(itemId, 'game', exerciseSet?.id).catch((e) =>
+            console.warn('Failed to record encounter:', e)
+          );
+        });
+      }
+      // Advance
+      if (!exerciseSet) return;
+      if (currentIndex < exerciseSet.exercises.length - 1) {
+        setCurrentIndex((i) => i + 1);
+      } else {
+        setStep('completion');
+      }
+    },
+    [currentExerciseRaw, currentIndex, exerciseSet, recordEncounter]
+  );
+
   const next = useCallback(() => {
     if (!exerciseSet) return;
     if (currentIndex < exerciseSet.exercises.length - 1) {
@@ -178,6 +228,7 @@ export function useExerciseSet(exerciseSet: ExerciseSet | null): UseExerciseSetR
     exerciseSet,
     step,
     currentExercise,
+    currentExerciseRaw,
     currentIndex,
     totalExercises,
     bankTiles,
@@ -191,6 +242,7 @@ export function useExerciseSet(exerciseSet: ExerciseSet | null): UseExerciseSetR
     placeTile,
     removeTile,
     submit,
+    completeMatchingPairs,
     next,
     retry,
   };

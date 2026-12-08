@@ -10,6 +10,7 @@ import { Button } from '../../src/components/ui/Button';
 import { Card } from '../../src/components/ui/Card';
 import { LessonHeader } from '../../src/features/lesson/components';
 import { SentenceBuilderView } from '../../src/features/games/components/SentenceBuilderView';
+import { MatchingPairsView } from '../../src/features/games/components/MatchingPairsView';
 import { useExerciseSet } from '../../src/features/games/useExerciseSet';
 import { EXERCISE_SETS } from '../../src/data/exerciseSets';
 import { colors, spacing, typography } from '../../src/theme/tokens';
@@ -87,7 +88,12 @@ export default function PlayScreen() {
         }
         onClose={handleReturn}
       />
-      {game.currentExercise ? (
+      {game.currentExerciseRaw?.type === 'matching-pairs' ? (
+        <MatchingPairsView
+          exercise={game.currentExerciseRaw}
+          onComplete={game.completeMatchingPairs}
+        />
+      ) : game.currentExercise ? (
         <SentenceBuilderView
           exercise={game.currentExercise}
           bankTiles={game.bankTiles}
