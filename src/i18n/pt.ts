@@ -161,6 +161,27 @@ export const pt = {
     exampleLabel: 'Exemplo:',
   },
 
+  hub: {
+    title: 'BJJ_Lang',
+    beltLabel: 'Faixa Branca',
+    modesTitle: 'Modos',
+    lessonsTitle: 'Aulas',
+    tiles: {
+      reader: { label: 'Ler', description: 'Leia histórias do tatame' },
+      games: { label: 'Praticar', description: 'Construa frases do BJJ' },
+      adventure: { label: 'Aventura', description: 'Escolha seu caminho' },
+      review: { label: 'Revisar', description: 'Revise seu vocabulário' },
+    },
+    tileA11y: (label: string, status: string) => `${label}: ${status}`,
+    lessonStart: 'Começar',
+    lessonReview: 'Revisar',
+    lessonCompleted: 'Concluída',
+    lessonNotCompleted: 'Não concluída',
+    lessonMeta: (minutes: number, concepts: number) =>
+      `${minutes} min · ${concepts} termos`,
+    lessonsCount: (n: number) => `${n} aula${n === 1 ? '' : 's'}`,
+  },
+
   selectDirection: {
     title: 'Escolha o baralho',
     description: 'Escolha como você quer praticar: do português para o inglês ou do inglês para o português.',

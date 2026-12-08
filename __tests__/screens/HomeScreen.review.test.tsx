@@ -1,3 +1,9 @@
+/**
+ * HomeScreen review-queue integration — adapted for P2-5 hub.
+ *
+ * The review queue card was removed from Home in #45. The review tile
+ * now shows a badge (count) when items are due, and navigates to /review.
+ */
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react-native';
 import HomeScreen from '../../app/index';
@@ -14,14 +20,14 @@ jest.mock('expo-router', () => ({
   }),
 }));
 
-describe('HomeScreen Review Queue Integration', () => {
+describe('HomeScreen review tile integration (#45)', () => {
   beforeEach(async () => {
     await AsyncStorage.clear();
     jest.clearAllMocks();
   });
 
-  test('displays review queue card with 0 items due when no items are scheduled', () => {
-    const { getByTestId, getByText } = render(
+  test('review tile shows no badge when nothing is due', () => {
+    const { getByTestId, queryByTestId } = render(
       <CourseProvider
         initialDirection="pt-BR->en"
         initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}
@@ -31,12 +37,11 @@ describe('HomeScreen Review Queue Integration', () => {
       </CourseProvider>
     );
 
-    expect(getByTestId('review-queue-card')).toBeTruthy();
-    expect(getByTestId('review-card-due-text').props.children).toBe('No reviews currently due');
-    expect(getByText('View Queue')).toBeTruthy();
+    expect(getByTestId('hub-tile-review')).toBeTruthy();
+    expect(queryByTestId('hub-tile-review-badge')).toBeNull();
   });
 
-  test('displays due count when items are scheduled and navigates to /review on button press', () => {
+  test('review tile shows badge count and navigates to /review when items are due', () => {
     const initialReviews: DirectionReviewMap = {
       'pt-BR->en': [
         {
@@ -55,7 +60,7 @@ describe('HomeScreen Review Queue Integration', () => {
       'en->pt-BR': [],
     };
 
-    const { getByTestId, getByText } = render(
+    const { getByTestId } = render(
       <CourseProvider
         initialDirection="pt-BR->en"
         initialCompletedLessons={{ 'pt-BR->en': ['lesson-1-1'], 'en->pt-BR': [] }}
@@ -65,10 +70,9 @@ describe('HomeScreen Review Queue Integration', () => {
       </CourseProvider>
     );
 
-    expect(getByTestId('review-card-due-text').props.children).toBe('1 item due for review');
-    expect(getByText('Start Review')).toBeTruthy();
+    expect(getByTestId('hub-tile-review-badge')).toBeTruthy();
 
-    fireEvent.press(getByTestId('start-review-queue-btn'));
+    fireEvent.press(getByTestId('hub-tile-review'));
     expect(mockPush).toHaveBeenCalledWith('/review');
   });
 });
