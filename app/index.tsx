@@ -8,6 +8,7 @@ import { BeltBadge } from '../src/components/ui/BeltBadge';
 import { ProgressBar } from '../src/components/ui/ProgressBar';
 import { Button } from '../src/components/ui/Button';
 import { colors, spacing, typography, radii } from '../src/theme/tokens';
+import { col } from '../src/theme/responsive';
 import { pt } from '../src/i18n/pt';
 
 /** Hard-coded destinations for the White Belt hub tiles (P2-5). */
@@ -234,8 +235,8 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   tile: {
-    // Two columns: account for one gap between them.
-    width: '48%',
+    // Two columns: col(1, 2, spacing.sm) = 1-of-2 columns with 8dp gap.
+    width: col(1, 2, spacing.sm),
     gap: spacing.xs,
   },
   tileIconRow: {
