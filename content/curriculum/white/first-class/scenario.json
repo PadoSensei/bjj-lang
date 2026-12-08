@@ -123,6 +123,7 @@
     }
   },
   "review": {
-    "status": "draft"
+    "status": "reviewed",
+    "reviewer": "PadoSensei"
   }
 }

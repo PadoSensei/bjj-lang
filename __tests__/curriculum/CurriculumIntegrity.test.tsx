@@ -428,6 +428,156 @@ describe('Curriculum-Wide Integrity Suite (M2.4)', () => {
     });
   });
 
+  // =========================================================================
+  // 10. White Belt "My first class" Content Pack (issue #41)
+  // =========================================================================
+  describe('10. White Belt "My first class" Content Pack (issue #41)', () => {
+    const WHITE_LEXICAL_IDS = [
+      'vocab-white-teacher',
+      'vocab-white-partner',
+      'vocab-white-my-name-is',
+      'vocab-white-again',
+    ] as const;
+
+    const WHITE_EXERCISE_IDS = [
+      'ex-white-first-class-c1',
+      'ex-white-first-class-c2',
+      'ex-white-first-class-v1',
+      'ex-white-first-class-v2',
+    ] as const;
+
+    const STORY_ID = 'story-white-first-class';
+    const SCENARIO_ID = 'scn-white-first-class';
+
+    it('all 4 new White Belt lexical items exist in the registry with belt "white"', () => {
+      const { lexicalItems } = getContentSet();
+      const itemMap = new Map(lexicalItems.map((i) => [i.id, i]));
+
+      WHITE_LEXICAL_IDS.forEach((id) => {
+        const item = itemMap.get(id);
+        expect(item).toBeDefined();
+        if (!item) throw new Error(`[Missing] Lexical item "${id}" not found in registry.`);
+        expect(item.belt).toBe('white');
+        expect(item.termEn.trim().length).toBeGreaterThan(0);
+        expect(item.termPt.trim().length).toBeGreaterThan(0);
+      });
+    });
+
+    it('story-white-first-class exists in the registry with exactly 5 pages', () => {
+      const { stories } = getContentSet();
+      const story = stories.find((s) => s.id === STORY_ID);
+      expect(story).toBeDefined();
+      if (!story) throw new Error(`[Missing] Story "${STORY_ID}" not found in registry.`);
+      expect(story.belt).toBe('white');
+      expect(story.pages).toHaveLength(5);
+      story.pages.forEach((page) => {
+        expect(page.id.trim().length).toBeGreaterThan(0);
+        expect(page.pt.trim().length).toBeGreaterThan(0);
+        expect(page.tokens.length).toBeGreaterThan(0);
+      });
+    });
+
+    it('scn-white-first-class exists with the expected nodes and two endings', () => {
+      const { scenarios } = getContentSet();
+      const scenario = scenarios.find((s) => s.id === SCENARIO_ID);
+      expect(scenario).toBeDefined();
+      if (!scenario) throw new Error(`[Missing] Scenario "${SCENARIO_ID}" not found in registry.`);
+      expect(scenario.belt).toBe('white');
+      expect(scenario.startNodeId).toBe('arrive');
+      const nodeIds = Object.keys(scenario.nodes);
+      expect(nodeIds).toContain('arrive');
+      expect(nodeIds).toContain('partner');
+      expect(nodeIds).toContain('train');
+      expect(nodeIds).toContain('good-end');
+      expect(nodeIds).toContain('retry-end');
+      const endings = Object.values(scenario.nodes)
+        .filter((n) => n.ending !== undefined)
+        .map((n) => n.ending);
+      expect(endings).toContain('good');
+      expect(endings).toContain('retry');
+    });
+
+    it('all 4 White Belt exercises exist in the registry', () => {
+      const { exercises } = getContentSet();
+      const exMap = new Map(exercises.map((e) => [e.id, e]));
+
+      WHITE_EXERCISE_IDS.forEach((id) => {
+        const ex = exMap.get(id);
+        expect(ex).toBeDefined();
+        if (!ex) throw new Error(`[Missing] Exercise "${id}" not found in registry.`);
+        expect(ex.type).toBe('multiple-choice');
+      });
+    });
+
+    it('every new White Belt lexical item has review.status "reviewed" with a named reviewer', () => {
+      const { lexicalItems } = getContentSet();
+      const itemMap = new Map(lexicalItems.map((i) => [i.id, i]));
+
+      WHITE_LEXICAL_IDS.forEach((id) => {
+        const item = itemMap.get(id);
+        expect(item).toBeDefined();
+        if (!item) return;
+        expect(item.review.status).toBe('reviewed');
+        expect(item.review.reviewer?.trim().length).toBeGreaterThan(0);
+        if (!item.review.reviewer?.trim()) {
+          throw new Error(
+            `[Unreviewed] Lexical item "${id}" has status "reviewed" but no named reviewer.`
+          );
+        }
+      });
+    });
+
+    it('story-white-first-class has review.status "reviewed" with a named reviewer', () => {
+      const { stories } = getContentSet();
+      const story = stories.find((s) => s.id === STORY_ID);
+      expect(story).toBeDefined();
+      if (!story) return;
+      expect(story.review.status).toBe('reviewed');
+      expect(story.review.reviewer?.trim().length).toBeGreaterThan(0);
+    });
+
+    it('scn-white-first-class has review.status "reviewed" with a named reviewer', () => {
+      const { scenarios } = getContentSet();
+      const scenario = scenarios.find((s) => s.id === SCENARIO_ID);
+      expect(scenario).toBeDefined();
+      if (!scenario) return;
+      expect(scenario.review.status).toBe('reviewed');
+      expect(scenario.review.reviewer?.trim().length).toBeGreaterThan(0);
+    });
+
+    it('every new White Belt word appears in at least 2 of: story tokens, scenario itemIds, exercise itemIds', () => {
+      const { stories, scenarios, exercises } = getContentSet();
+      const story = stories.find((s) => s.id === STORY_ID)!;
+      const scenario = scenarios.find((s) => s.id === SCENARIO_ID)!;
+      const whiteExercises = exercises.filter((e) => WHITE_EXERCISE_IDS.includes(e.id as typeof WHITE_EXERCISE_IDS[number]));
+
+      const storyItemIds = new Set(
+        story?.pages.flatMap((p) => p.tokens.map((t) => t.itemId).filter(Boolean)) ?? []
+      );
+      const scenarioItemIds = new Set(
+        scenario
+          ? Object.values(scenario.nodes).flatMap((n) => n.choices.flatMap((c) => c.itemIds ?? []))
+          : []
+      );
+      const exerciseItemIds = new Set(
+        whiteExercises.flatMap((e) => ('itemIds' in e ? (e.itemIds as string[]) : []))
+      );
+
+      WHITE_LEXICAL_IDS.forEach((id) => {
+        const inStory = storyItemIds.has(id);
+        const inScenario = scenarioItemIds.has(id);
+        const inExercise = exerciseItemIds.has(id);
+        const count = [inStory, inScenario, inExercise].filter(Boolean).length;
+        expect(count).toBeGreaterThanOrEqual(2);
+        if (count < 2) {
+          throw new Error(
+            `[Coverage] "${id}" appears in only ${count} of 3 modes (story=${inStory}, scenario=${inScenario}, exercise=${inExercise}). Needs ≥2.`
+          );
+        }
+      });
+    });
+  });
+
   describe('9. Content Registry Validators (ADR-008, issue #38)', () => {
     it('the whole content registry passes every content validator', () => {
       const issues = validateRegistry();

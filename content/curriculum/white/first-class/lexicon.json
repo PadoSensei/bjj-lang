@@ -13,7 +13,8 @@
       "exampleEn": "This is my teacher.",
       "examplePt": "Este é meu professor.",
       "review": {
-        "status": "draft"
+        "status": "reviewed",
+        "reviewer": "PadoSensei"
       }
     },
     {
@@ -29,7 +30,8 @@
       "exampleEn": "Find a partner.",
       "examplePt": "Encontre um parceiro.",
       "review": {
-        "status": "draft"
+        "status": "reviewed",
+        "reviewer": "PadoSensei"
       }
     },
     {
@@ -45,7 +47,8 @@
       "exampleEn": "My name is Ana.",
       "examplePt": "Meu nome é Ana.",
       "review": {
-        "status": "draft"
+        "status": "reviewed",
+        "reviewer": "PadoSensei"
       }
     },
     {
@@ -61,7 +64,8 @@
       "exampleEn": "Again? Yes!",
       "examplePt": "De novo? Sim!",
       "review": {
-        "status": "draft"
+        "status": "reviewed",
+        "reviewer": "PadoSensei"
       }
     }
   ],
