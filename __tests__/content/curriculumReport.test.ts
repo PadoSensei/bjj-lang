@@ -18,8 +18,8 @@ describe('buildCurriculumReport (curriculum review page)', () => {
       exercises: 26,
       stories: 1,
       scenarios: 1,
-      reviewed: 0,
-      draft: 50,
+      reviewed: 4,
+      draft: 46,
       issues: 0,
     });
   });
@@ -104,8 +104,8 @@ describe('filterCurriculumItems', () => {
   });
 
   it('filters by review status', () => {
-    expect(filterCurriculumItems(words(), { status: 'reviewed' })).toHaveLength(0);
-    expect(filterCurriculumItems(words(), { status: 'draft' })).toHaveLength(50);
+    expect(filterCurriculumItems(words(), { status: 'reviewed' })).toHaveLength(4);
+    expect(filterCurriculumItems(words(), { status: 'draft' })).toHaveLength(46);
   });
 
   it('searches ID, English and Portuguese, ignoring case and accents', () => {

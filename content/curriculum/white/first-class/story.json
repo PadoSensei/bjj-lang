@@ -232,6 +232,7 @@
     "ex-white-first-class-c2"
   ],
   "review": {
-    "status": "draft"
+    "status": "reviewed",
+    "reviewer": "PadoSensei"
   }
 }

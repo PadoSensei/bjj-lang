@@ -22,10 +22,10 @@ describe('Curriculum review page (/curriculum)', () => {
     expect(getByTestId('curriculum-total-words').props.children).toBe(50);
     expect(getByTestId('curriculum-total-lessons').props.children).toBe(7);
     expect(getByTestId('curriculum-total-exercises').props.children).toBe(26);
-    expect(getByTestId('curriculum-total-draft').props.children).toBe(50);
+    expect(getByTestId('curriculum-total-draft').props.children).toBe(46);
     expect(getByTestId('curriculum-total-stories').props.children).toBe(1);
     expect(getByTestId('curriculum-total-scenarios').props.children).toBe(1);
-    expect(getByTestId('curriculum-total-reviewed').props.children).toBe(0);
+    expect(getByTestId('curriculum-total-reviewed').props.children).toBe(4);
   });
 
   it('shows each word in English and Portuguese, with its status and explanation', () => {
@@ -59,9 +59,10 @@ describe('Curriculum review page (/curriculum)', () => {
   });
 
   it('filters by review status', () => {
-    const { getByTestId } = render(<CurriculumScreen />);
+    const { getByTestId, queryByTestId } = render(<CurriculumScreen />);
     fireEvent.press(getByTestId('curriculum-filter-status-reviewed'));
-    expect(getByTestId('curriculum-no-matches')).toBeTruthy();
+    expect(queryByTestId('curriculum-no-matches')).toBeNull();
+    expect(getByTestId('curriculum-shown-count').props.children).toBe(4);
     fireEvent.press(getByTestId('curriculum-filter-status-all'));
     expect(getByTestId('curriculum-shown-count').props.children).toBe(50);
   });
