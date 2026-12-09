@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ex-white-greetings-c1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, quem é a Ana?",
+      "en": "In the story, who is Ana?"
+    },
+    "options": [
+      {
+        "pt": "Teacher",
+        "en": "Teacher"
+      },
+      {
+        "pt": "Student",
+        "en": "Student"
+      },
+      {
+        "pt": "Partner",
+        "en": "Partner"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "Ela diz: \"I am a student.\"",
+      "en": "She says: \"I am a student.\""
+    },
+    "itemIds": [
+      "vocab-white-student",
+      "vocab-white-teacher",
+      "vocab-white-partner"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-c2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "O que o professor diz para começar o treino?",
+      "en": "What does the teacher say to start training?"
+    },
+    "options": [
+      {
+        "pt": "Stop!",
+        "en": "Stop!"
+      },
+      {
+        "pt": "Again!",
+        "en": "Again!"
+      },
+      {
+        "pt": "Go!",
+        "en": "Go!"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "O professor diz: \"Go!\"",
+      "en": "The teacher says: \"Go!\""
+    },
+    "itemIds": [
+      "vocab-white-go",
+      "vocab-1-2-1",
+      "vocab-white-again"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"Olá\" em inglês?",
+      "en": "How do you say \"Olá\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Goodbye",
+        "en": "Goodbye"
+      },
+      {
+        "pt": "Hello",
+        "en": "Hello"
+      },
+      {
+        "pt": "Please",
+        "en": "Please"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Olá\" em inglês é \"Hello\".",
+      "en": "\"Olá\" in English is \"Hello\"."
+    },
+    "itemIds": [
+      "vocab-white-hello",
+      "vocab-white-goodbye",
+      "vocab-white-please"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"Muito bem\" em inglês?",
+      "en": "How do you say \"Muito bem\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Thank you",
+        "en": "Thank you"
+      },
+      {
+        "pt": "Good",
+        "en": "Good"
+      },
+      {
+        "pt": "Well done",
+        "en": "Well done"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "\"Muito bem\" em inglês é \"Well done\".",
+      "en": "\"Muito bem\" in English is \"Well done\"."
+    },
+    "itemIds": [
+      "vocab-white-well-done",
+      "vocab-white-good",
+      "vocab-white-thank-you"
+    ]
+  }
+]

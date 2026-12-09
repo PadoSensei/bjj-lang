@@ -1,0 +1,129 @@
+{
+  "id": "scn-white-greetings",
+  "belt": "white",
+  "title": {
+    "en": "Hello, teacher!",
+    "pt": "Olá, professor!"
+  },
+  "startNodeId": "arrive",
+  "nodes": {
+    "arrive": {
+      "narrative": {
+        "en": "You arrive at the academy. The teacher is at the door.",
+        "pt": "Você chega na academia. O professor está na porta."
+      },
+      "choices": [
+        {
+          "id": "hello",
+          "text": "Hello, teacher!",
+          "itemIds": [
+            "vocab-white-hello",
+            "vocab-white-teacher"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Hello\" é um bom começo.",
+            "en": "Well done! \"Hello\" is a good start."
+          },
+          "nextNodeId": "join"
+        },
+        {
+          "id": "goodbye",
+          "text": "Goodbye!",
+          "itemIds": [
+            "vocab-white-goodbye"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Goodbye\" é para sair. Diga \"Hello\".",
+            "en": "Oops! \"Goodbye\" is for leaving. Say \"Hello\"."
+          },
+          "nextNodeId": "arrive"
+        }
+      ]
+    },
+    "join": {
+      "narrative": {
+        "en": "The class starts. You want to train.",
+        "pt": "A aula começa. Você quer treinar."
+      },
+      "choices": [
+        {
+          "id": "please",
+          "text": "Please, can I train?",
+          "itemIds": [
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Boa! Você pediu com educação.",
+            "en": "Nice! You asked politely."
+          },
+          "nextNodeId": "end"
+        },
+        {
+          "id": "go",
+          "text": "Go!",
+          "itemIds": [
+            "vocab-white-go"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Go\" é o professor que diz. Peça com \"Please\".",
+            "en": "Oops! The teacher says \"Go\". Ask with \"Please\"."
+          },
+          "nextNodeId": "join"
+        }
+      ]
+    },
+    "end": {
+      "narrative": {
+        "en": "Class ends. Your partner trained hard.",
+        "pt": "A aula termina. Seu parceiro treinou muito."
+      },
+      "choices": [
+        {
+          "id": "thanks",
+          "text": "Well done! Thank you!",
+          "itemIds": [
+            "vocab-white-well-done",
+            "vocab-white-thank-you",
+            "vocab-white-partner"
+          ],
+          "feedback": {
+            "pt": "Certo! Você agradeceu ao parceiro.",
+            "en": "Right! You thanked your partner."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "go2",
+          "text": "Go!",
+          "itemIds": [
+            "vocab-white-go"
+          ],
+          "feedback": {
+            "pt": "Cuidado! A aula acabou. Agradeça: \"Thank you\".",
+            "en": "Careful! Class is over. Say \"Thank you\"."
+          },
+          "nextNodeId": "retry-end"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Your partner smiles. Great class! OSS!",
+        "pt": "Seu parceiro sorri. Ótima aula! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    },
+    "retry-end": {
+      "narrative": {
+        "en": "Oops! Next time, say thank you. Try again.",
+        "pt": "Ops! Da próxima vez, agradeça. Tente de novo."
+      },
+      "ending": "retry",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

@@ -23,6 +23,11 @@ import whiteFirstClassExercises from '../../content/curriculum/white/first-class
 import whiteFirstClassStory from '../../content/curriculum/white/first-class/story.json';
 import whiteFirstClassScenario from '../../content/curriculum/white/first-class/scenario.json';
 
+import whiteGreetingsLexicon from '../../content/curriculum/white/greetings/lexicon.json';
+import whiteGreetingsExercises from '../../content/curriculum/white/greetings/exercises.json';
+import whiteGreetingsStory from '../../content/curriculum/white/greetings/story.json';
+import whiteGreetingsScenario from '../../content/curriculum/white/greetings/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -58,6 +63,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteFirstClassExercises,
     story: whiteFirstClassStory,
     scenario: whiteFirstClassScenario,
+  }),
+  loadPack('white-greetings', 'white/greetings', {
+    lexicon: whiteGreetingsLexicon,
+    exercises: whiteGreetingsExercises,
+    story: whiteGreetingsStory,
+    scenario: whiteGreetingsScenario,
   }),
 ];
 

@@ -41,12 +41,10 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
   // Stable shuffled order for each column, keyed by pair index.
   const leftOrder = useMemo(
     () => shuffled(exercise.pairs.map((_, i) => i)),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [exercise.id]
   );
   const rightOrder = useMemo(
     () => shuffled(exercise.pairs.map((_, i) => i)),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [exercise.id]
   );
 
@@ -64,7 +62,6 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
       if (getState('L', pairIndex) === 'matched') return;
       setSelectedLeft((prev) => (prev === pairIndex ? null : pairIndex));
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [tileStates]
   );
 
@@ -106,7 +103,6 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
         }, 600);
       }
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     [selectedLeft, matchedCount, exercise, onComplete, tileStates]
   );
 

@@ -61,4 +61,44 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
       },
     ],
   },
+  'games-white-greetings': {
+    id: 'games-white-greetings',
+    title: { pt: 'Cumprimentos', en: 'Greetings' },
+    exercises: [
+      {
+        id: 'sb-greet-1',
+        type: 'sentence-builder',
+        prompt: {
+          pt: 'Como você cumprimenta o professor em inglês?',
+          en: 'How do you greet the teacher in English?',
+        },
+        answerTiles: ['Hello,', 'teacher!'],
+        itemIds: ['vocab-white-hello', 'vocab-white-teacher'],
+      },
+      {
+        id: 'mp-greet-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada palavra à sua tradução.',
+          en: 'Match each word to its translation.',
+        },
+        pairs: [
+          { left: 'Hello', right: 'Olá' },
+          { left: 'Please', right: 'Por favor' },
+          { left: 'Student', right: 'Aluno' },
+          { left: 'Good', right: 'Bom' },
+          { left: 'Go', right: 'Vai' },
+          { left: 'Goodbye', right: 'Tchau' },
+        ],
+        itemIds: [
+          'vocab-white-hello',
+          'vocab-white-please',
+          'vocab-white-student',
+          'vocab-white-good',
+          'vocab-white-go',
+          'vocab-white-goodbye',
+        ],
+      },
+    ],
+  },
 };

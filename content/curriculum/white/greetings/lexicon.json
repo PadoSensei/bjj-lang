@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-hello",
+      "termEn": "Hello",
+      "termPt": "Olá",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para cumprimentar alguém."
+      },
+      "exampleEn": "Hello, teacher!",
+      "examplePt": "Olá, professor!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-thank-you",
+      "termEn": "Thank you",
+      "termPt": "Obrigado / Obrigada",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para agradecer. Homens dizem \"obrigado\", mulheres dizem \"obrigada\"."
+      },
+      "exampleEn": "Thank you, partner!",
+      "examplePt": "Obrigado, parceiro!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-please",
+      "termEn": "Please",
+      "termPt": "Por favor",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir com educação."
+      },
+      "exampleEn": "Please, can I train?",
+      "examplePt": "Por favor, posso treinar?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-well-done",
+      "termEn": "Well done",
+      "termPt": "Muito bem",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para elogiar alguém."
+      },
+      "exampleEn": "Well done, partner!",
+      "examplePt": "Muito bem, parceiro!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-good",
+      "termEn": "Good",
+      "termPt": "Bom",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Quer dizer que algo está certo ou legal."
+      },
+      "exampleEn": "Good class!",
+      "examplePt": "Boa aula!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-go",
+      "termEn": "Go",
+      "termPt": "Vai",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O professor diz \"Go!\" para começar o treino."
+      },
+      "exampleEn": "Go!",
+      "examplePt": "Vai!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-student",
+      "termEn": "Student",
+      "termPt": "Aluno",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A pessoa que aprende na aula."
+      },
+      "exampleEn": "I am a student.",
+      "examplePt": "Eu sou aluno.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-goodbye",
+      "termEn": "Goodbye",
+      "termPt": "Tchau",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para se despedir."
+      },
+      "exampleEn": "Goodbye, teacher!",
+      "examplePt": "Tchau, professor!",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
