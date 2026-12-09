@@ -1,0 +1,128 @@
+{
+  "id": "scn-white-numbers",
+  "belt": "white",
+  "title": {
+    "en": "Count with me",
+    "pt": "Conte comigo"
+  },
+  "startNodeId": "reps",
+  "nodes": {
+    "reps": {
+      "narrative": {
+        "en": "The teacher says: do eight reps. Start!",
+        "pt": "O professor diz: faça oito repetições. Comece!"
+      },
+      "choices": [
+        {
+          "id": "eight",
+          "text": "Eight!",
+          "itemIds": [
+            "vocab-white-eight",
+            "vocab-white-start"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Oito é \"eight\".",
+            "en": "Well done! \"Eight\" is 8."
+          },
+          "nextNodeId": "timer"
+        },
+        {
+          "id": "six",
+          "text": "Six!",
+          "itemIds": [
+            "vocab-white-six"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Six\" é 6. Oito é \"eight\".",
+            "en": "Oops! \"Six\" is 6. \"Eight\" is 8."
+          },
+          "nextNodeId": "reps"
+        }
+      ]
+    },
+    "timer": {
+      "narrative": {
+        "en": "You roll with a partner. The teacher says: Time!",
+        "pt": "Você rola com um parceiro. O professor diz: Tempo!"
+      },
+      "choices": [
+        {
+          "id": "stop",
+          "text": "Stop!",
+          "itemIds": [
+            "vocab-white-time",
+            "vocab-1-2-1"
+          ],
+          "feedback": {
+            "pt": "Certo! \"Time\" quer dizer que o round acabou.",
+            "en": "Right! \"Time\" means the round is over."
+          },
+          "nextNodeId": "finish"
+        },
+        {
+          "id": "start",
+          "text": "Start!",
+          "itemIds": [
+            "vocab-white-start"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Time\" quer dizer parar, não começar.",
+            "en": "Oops! \"Time\" means stop, not start."
+          },
+          "nextNodeId": "timer"
+        }
+      ]
+    },
+    "finish": {
+      "narrative": {
+        "en": "Class is almost over. Say: it is the end.",
+        "pt": "A aula está quase no fim. Diga: acabou."
+      },
+      "choices": [
+        {
+          "id": "finish",
+          "text": "Finish!",
+          "itemIds": [
+            "vocab-white-finish"
+          ],
+          "feedback": {
+            "pt": "Boa! \"Finish\" quer dizer terminar.",
+            "en": "Nice! \"Finish\" means to end."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "nine",
+          "text": "Nine!",
+          "itemIds": [
+            "vocab-white-nine"
+          ],
+          "feedback": {
+            "pt": "Cuidado! \"Nine\" é 9. Para acabar, diga \"Finish\".",
+            "en": "Careful! \"Nine\" is 9. To end, say \"Finish\"."
+          },
+          "nextNodeId": "retry-end"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Class is over. Great counting! OSS!",
+        "pt": "A aula acabou. Ótima contagem! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    },
+    "retry-end": {
+      "narrative": {
+        "en": "Oops! Numbers are not for ending class. Try again.",
+        "pt": "Ops! Números não servem para acabar a aula. Tente de novo."
+      },
+      "ending": "retry",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

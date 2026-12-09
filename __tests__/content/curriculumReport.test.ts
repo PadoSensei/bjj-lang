@@ -12,14 +12,14 @@ const report = () => buildCurriculumReport(getContentSet(), validateRegistry(), 
 describe('buildCurriculumReport (curriculum review page)', () => {
   it('counts everything in the registry', () => {
     expect(report().totals).toEqual({
-      // 46 lesson words + 12 new White Belt words (4 first-class, 8 greetings); 22 + 8 exercises; 2 stories and 2 adventures
-      words: 58,
+      // 46 lesson words + 20 new White Belt words (4 first-class, 8 greetings, 8 numbers); 22 + 12 exercises; 3 stories and 3 adventures
+      words: 66,
       lessons: 7,
-      exercises: 30,
-      stories: 2,
-      scenarios: 2,
+      exercises: 34,
+      stories: 3,
+      scenarios: 3,
       reviewed: 4,
-      draft: 54,
+      draft: 62,
       issues: 0,
     });
   });
@@ -27,7 +27,7 @@ describe('buildCurriculumReport (curriculum review page)', () => {
   it('groups words and lessons by belt, White first, skipping empty belts', () => {
     const belts = report().belts;
     expect(belts.map((b) => b.belt)).toEqual(['white', 'blue', 'purple']);
-    expect(belts.map((b) => b.words.length)).toEqual([27, 11, 20]);
+    expect(belts.map((b) => b.words.length)).toEqual([35, 11, 20]);
     expect(belts.map((b) => b.lessons.map((l) => l.id))).toEqual([
       ['lesson-1-1', 'lesson-1-2', 'lesson-1-3'],
       ['lesson-2-1', 'lesson-2-2'],
@@ -74,7 +74,7 @@ describe('buildCurriculumReport (curriculum review page)', () => {
 
   it('describes exercises with their prompt and answer in both languages', () => {
     const exercises = report().exercises;
-    expect(exercises).toHaveLength(30);
+    expect(exercises).toHaveLength(34);
     const mc = MOCK_LESSONS['lesson-1-1'].exercises.find((e) => e.type === 'multiple-choice')!;
     const row = exercises.find((e) => e.id === mc.id)!;
     expect(row.type).toBe('multiple-choice');
@@ -94,7 +94,7 @@ describe('filterCurriculumItems', () => {
   const words = () => report().belts.flatMap((b) => b.words);
 
   it('with no filters returns every word', () => {
-    expect(filterCurriculumItems(words(), {})).toHaveLength(58);
+    expect(filterCurriculumItems(words(), {})).toHaveLength(66);
   });
 
   it('filters by belt', () => {
@@ -105,7 +105,7 @@ describe('filterCurriculumItems', () => {
 
   it('filters by review status', () => {
     expect(filterCurriculumItems(words(), { status: 'reviewed' })).toHaveLength(4);
-    expect(filterCurriculumItems(words(), { status: 'draft' })).toHaveLength(54);
+    expect(filterCurriculumItems(words(), { status: 'draft' })).toHaveLength(62);
   });
 
   it('searches ID, English and Portuguese, ignoring case and accents', () => {

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ex-white-numbers-c1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "O que o professor diz quando o round acaba?",
+      "en": "What does the teacher say when the round ends?"
+    },
+    "options": [
+      {
+        "pt": "Start!",
+        "en": "Start!"
+      },
+      {
+        "pt": "Time!",
+        "en": "Time!"
+      },
+      {
+        "pt": "Again!",
+        "en": "Again!"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "O professor diz: \"Time!\"",
+      "en": "The teacher says: \"Time!\""
+    },
+    "itemIds": [
+      "vocab-white-time",
+      "vocab-white-start",
+      "vocab-white-again"
+    ]
+  },
+  {
+    "id": "ex-white-numbers-c2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, a contagem regressiva começa em qual número?",
+      "en": "In the story, which number does the countdown start from?"
+    },
+    "options": [
+      {
+        "pt": "Six",
+        "en": "Six"
+      },
+      {
+        "pt": "Ten",
+        "en": "Ten"
+      },
+      {
+        "pt": "Eight",
+        "en": "Eight"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "A contagem é: ten, nine, eight.",
+      "en": "The countdown is: ten, nine, eight."
+    },
+    "itemIds": [
+      "vocab-white-ten",
+      "vocab-white-six",
+      "vocab-white-eight"
+    ]
+  },
+  {
+    "id": "ex-white-numbers-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"sete\" em inglês?",
+      "en": "How do you say \"sete\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Six",
+        "en": "Six"
+      },
+      {
+        "pt": "Nine",
+        "en": "Nine"
+      },
+      {
+        "pt": "Seven",
+        "en": "Seven"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "\"Sete\" em inglês é \"Seven\".",
+      "en": "\"Sete\" in English is \"Seven\"."
+    },
+    "itemIds": [
+      "vocab-white-six",
+      "vocab-white-nine",
+      "vocab-white-seven"
+    ]
+  },
+  {
+    "id": "ex-white-numbers-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"terminar\" em inglês?",
+      "en": "How do you say \"terminar\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Start",
+        "en": "Start"
+      },
+      {
+        "pt": "Finish",
+        "en": "Finish"
+      },
+      {
+        "pt": "Time",
+        "en": "Time"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Terminar\" em inglês é \"Finish\".",
+      "en": "\"Terminar\" in English is \"Finish\"."
+    },
+    "itemIds": [
+      "vocab-white-start",
+      "vocab-white-finish",
+      "vocab-white-time"
+    ]
+  }
+]

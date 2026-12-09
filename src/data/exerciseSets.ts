@@ -101,4 +101,54 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
       },
     ],
   },
+  'games-white-numbers': {
+    id: 'games-white-numbers',
+    title: { pt: 'Números e tempo', en: 'Numbers and time' },
+    exercises: [
+      {
+        id: 'sb-numbers-1',
+        type: 'sentence-builder',
+        prompt: {
+          pt: 'Conte de seis a dez em inglês.',
+          en: 'Count from six to ten in English.',
+        },
+        answerTiles: ['Six,', 'seven,', 'eight,', 'nine,', 'ten'],
+        itemIds: [
+          'vocab-white-six',
+          'vocab-white-seven',
+          'vocab-white-eight',
+          'vocab-white-nine',
+          'vocab-white-ten',
+        ],
+      },
+      {
+        id: 'mp-numbers-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada palavra à sua tradução.',
+          en: 'Match each word to its translation.',
+        },
+        pairs: [
+          { left: 'Six', right: 'Seis' },
+          { left: 'Seven', right: 'Sete' },
+          { left: 'Eight', right: 'Oito' },
+          { left: 'Nine', right: 'Nove' },
+          { left: 'Ten', right: 'Dez' },
+          { left: 'Start', right: 'Começar' },
+          { left: 'Finish', right: 'Terminar' },
+          { left: 'Time', right: 'Tempo' },
+        ],
+        itemIds: [
+          'vocab-white-six',
+          'vocab-white-seven',
+          'vocab-white-eight',
+          'vocab-white-nine',
+          'vocab-white-ten',
+          'vocab-white-start',
+          'vocab-white-finish',
+          'vocab-white-time',
+        ],
+      },
+    ],
+  },
 };

@@ -70,11 +70,11 @@ describe('content registry (issue #37, ADR-008)', () => {
     });
 
     it('lists items by belt', () => {
-      expect(listByBelt('white')).toHaveLength(15 + 4 + 8); // + 4 (first-class, #41) + 8 (greetings, #77) new White Belt words
+      expect(listByBelt('white')).toHaveLength(15 + 4 + 8 + 8); // + 4 (first-class, #41) + 8 (greetings, #77) + 8 (numbers, #78) new White Belt words
       expect(listByBelt('blue')).toHaveLength(11);
       expect(listByBelt('purple')).toHaveLength(20);
       expect(listByBelt('brown')).toHaveLength(0);
-      expect(listLexicalItems()).toHaveLength(46 + 4 + 8);
+      expect(listLexicalItems()).toHaveLength(46 + 4 + 8 + 8);
     });
 
     it('uses belt names the theme understands', () => {
@@ -120,15 +120,15 @@ describe('content registry (issue #37, ADR-008)', () => {
     });
 
     it('has the White Belt pack\'s story and adventure (#41)', () => {
-      expect(listStories().map((s) => s.id)).toEqual(['story-white-first-class', 'story-white-greetings']);
-      expect(listScenarios().map((s) => s.id)).toEqual(['scn-white-first-class', 'scn-white-greetings']);
+      expect(listStories().map((s) => s.id)).toEqual(['story-white-first-class', 'story-white-greetings', 'story-white-numbers']);
+      expect(listScenarios().map((s) => s.id)).toEqual(['scn-white-first-class', 'scn-white-greetings', 'scn-white-numbers']);
     });
 
     it('never uses the same ID for two kinds of content', () => {
       const ids = listAllContentIds();
       expect(new Set(ids).size).toBe(ids.length);
-      // 46 + 12 words, 22 + 8 exercises, 7 lessons, 2 stories, 2 adventures
-      expect(ids.length).toBe(58 + 30 + 7 + 2 + 2);
+      // 46 + 20 words, 22 + 12 exercises, 7 lessons, 3 stories, 3 adventures
+      expect(ids.length).toBe(66 + 34 + 7 + 3 + 3);
     });
   });
 

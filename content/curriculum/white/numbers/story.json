@@ -1,0 +1,194 @@
+{
+  "id": "story-white-numbers",
+  "belt": "white",
+  "title": {
+    "en": "Count with me",
+    "pt": "Conte comigo"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Comece! Um, dois, três, quatro, cinco.",
+      "tokens": [
+        {
+          "text": "Start",
+          "itemId": "vocab-white-start"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "One",
+          "itemId": "vocab-1-3-1"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "two",
+          "itemId": "vocab-1-3-2"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "three",
+          "itemId": "vocab-1-3-3"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "four",
+          "itemId": "vocab-1-3-4"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "five",
+          "itemId": "vocab-1-3-5"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Seis, sete, oito, nove, dez.",
+      "tokens": [
+        {
+          "text": "Six",
+          "itemId": "vocab-white-six"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "seven",
+          "itemId": "vocab-white-seven"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "eight",
+          "itemId": "vocab-white-eight"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "nine",
+          "itemId": "vocab-white-nine"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "ten",
+          "itemId": "vocab-white-ten"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Tempo! Parou!",
+      "tokens": [
+        {
+          "text": "Time",
+          "itemId": "vocab-white-time"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Stop",
+          "itemId": "vocab-1-2-1"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "De novo? Sim! Comece!",
+      "tokens": [
+        {
+          "text": "Again",
+          "itemId": "vocab-white-again"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "Yes",
+          "itemId": "vocab-1-3-6"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Start",
+          "itemId": "vocab-white-start"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Dez, nove, oito. Terminou! OSS!",
+      "tokens": [
+        {
+          "text": "Ten",
+          "itemId": "vocab-white-ten"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "nine",
+          "itemId": "vocab-white-nine"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "eight",
+          "itemId": "vocab-white-eight"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Finish",
+          "itemId": "vocab-white-finish"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "OSS",
+          "itemId": "vocab-1-1-1"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-numbers-c1",
+    "ex-white-numbers-c2"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

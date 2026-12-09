@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-six",
+      "termEn": "Six",
+      "termPt": "Seis",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O número 6. Use para contar."
+      },
+      "exampleEn": "Do six reps.",
+      "examplePt": "Faça seis repetições.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-seven",
+      "termEn": "Seven",
+      "termPt": "Sete",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O número 7. Use para contar."
+      },
+      "exampleEn": "Seven partners.",
+      "examplePt": "Sete parceiros.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-eight",
+      "termEn": "Eight",
+      "termPt": "Oito",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O número 8. Use para contar."
+      },
+      "exampleEn": "Eight, nine, ten.",
+      "examplePt": "Oito, nove, dez.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-nine",
+      "termEn": "Nine",
+      "termPt": "Nove",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O número 9. Use para contar."
+      },
+      "exampleEn": "Nine students.",
+      "examplePt": "Nove alunos.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-ten",
+      "termEn": "Ten",
+      "termPt": "Dez",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O número 10. Use para contar."
+      },
+      "exampleEn": "Count to ten.",
+      "examplePt": "Conte até dez.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-start",
+      "termEn": "Start",
+      "termPt": "Começar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O professor diz \"Start!\" para começar o treino."
+      },
+      "exampleEn": "Start!",
+      "examplePt": "Comece!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-finish",
+      "termEn": "Finish",
+      "termPt": "Terminar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer que acabou."
+      },
+      "exampleEn": "Finish!",
+      "examplePt": "Terminou!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-time",
+      "termEn": "Time",
+      "termPt": "Tempo",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O professor diz \"Time!\" quando o round acaba."
+      },
+      "exampleEn": "Time! Stop!",
+      "examplePt": "Tempo! Parou!",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
