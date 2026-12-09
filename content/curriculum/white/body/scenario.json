@@ -1,0 +1,127 @@
+{
+  "id": "scn-white-body",
+  "belt": "white",
+  "title": {
+    "en": "My body",
+    "pt": "Meu corpo"
+  },
+  "startNodeId": "warm",
+  "nodes": {
+    "warm": {
+      "narrative": {
+        "en": "Warm-up. The teacher says: touch your hip.",
+        "pt": "Aquecimento. O professor diz: toque o quadril."
+      },
+      "choices": [
+        {
+          "id": "hip",
+          "text": "Hip!",
+          "itemIds": [
+            "vocab-white-hip"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Hip\" é quadril.",
+            "en": "Well done! \"Hip\" is the hip."
+          },
+          "nextNodeId": "tap"
+        },
+        {
+          "id": "back",
+          "text": "Back!",
+          "itemIds": [
+            "vocab-white-back"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Back\" é costas. Quadril é \"hip\".",
+            "en": "Oops! \"Back\" is the back. The hip is \"hip\"."
+          },
+          "nextNodeId": "warm"
+        }
+      ]
+    },
+    "tap": {
+      "narrative": {
+        "en": "Your partner holds your arm. It hurts. What do you tap with?",
+        "pt": "Seu parceiro segura seu braço. Dói. Com o que você bate?"
+      },
+      "choices": [
+        {
+          "id": "hand",
+          "text": "My hand!",
+          "itemIds": [
+            "vocab-white-hand",
+            "vocab-white-arm"
+          ],
+          "feedback": {
+            "pt": "Certo! Você bate com a mão e o parceiro solta.",
+            "en": "Right! You tap with your hand and your partner lets go."
+          },
+          "nextNodeId": "stretch"
+        },
+        {
+          "id": "leg",
+          "text": "My leg!",
+          "itemIds": [
+            "vocab-white-leg"
+          ],
+          "feedback": {
+            "pt": "Ops! Para bater use a mão: \"hand\".",
+            "en": "Oops! To tap use your hand."
+          },
+          "nextNodeId": "tap"
+        }
+      ]
+    },
+    "stretch": {
+      "narrative": {
+        "en": "Class ends. The teacher says: stretch your back.",
+        "pt": "A aula termina. O professor diz: alongue as costas."
+      },
+      "choices": [
+        {
+          "id": "back2",
+          "text": "Back!",
+          "itemIds": [
+            "vocab-white-back"
+          ],
+          "feedback": {
+            "pt": "Boa! \"Back\" é costas.",
+            "en": "Nice! \"Back\" is your back."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "neck",
+          "text": "Neck!",
+          "itemIds": [
+            "vocab-white-neck"
+          ],
+          "feedback": {
+            "pt": "Cuidado! \"Neck\" é pescoço. Costas é \"back\".",
+            "en": "Careful! \"Neck\" is the neck. Your back is \"back\"."
+          },
+          "nextNodeId": "retry-end"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "You stretch. Your body feels good. OSS!",
+        "pt": "Você se alonga. Seu corpo está bem. OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    },
+    "retry-end": {
+      "narrative": {
+        "en": "Oops! Be careful with the neck. Try again.",
+        "pt": "Ops! Cuidado com o pescoço. Tente de novo."
+      },
+      "ending": "retry",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

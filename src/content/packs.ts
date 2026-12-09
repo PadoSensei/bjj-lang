@@ -33,6 +33,11 @@ import whiteNumbersExercises from '../../content/curriculum/white/numbers/exerci
 import whiteNumbersStory from '../../content/curriculum/white/numbers/story.json';
 import whiteNumbersScenario from '../../content/curriculum/white/numbers/scenario.json';
 
+import whiteBodyLexicon from '../../content/curriculum/white/body/lexicon.json';
+import whiteBodyExercises from '../../content/curriculum/white/body/exercises.json';
+import whiteBodyStory from '../../content/curriculum/white/body/story.json';
+import whiteBodyScenario from '../../content/curriculum/white/body/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -80,6 +85,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteNumbersExercises,
     story: whiteNumbersStory,
     scenario: whiteNumbersScenario,
+  }),
+  loadPack('white-body', 'white/body', {
+    lexicon: whiteBodyLexicon,
+    exercises: whiteBodyExercises,
+    story: whiteBodyStory,
+    scenario: whiteBodyScenario,
   }),
 ];
 

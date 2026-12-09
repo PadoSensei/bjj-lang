@@ -1,0 +1,101 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-arm",
+      "termEn": "Arm",
+      "termPt": "Braço",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Parte do corpo entre o ombro e a mão."
+      },
+      "exampleEn": "This is my arm.",
+      "examplePt": "Este é o meu braço.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-leg",
+      "termEn": "Leg",
+      "termPt": "Perna",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Parte do corpo que usamos para andar."
+      },
+      "exampleEn": "This is my leg.",
+      "examplePt": "Esta é a minha perna.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-hand",
+      "termEn": "Hand",
+      "termPt": "Mão",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Você usa a mão para bater e desistir."
+      },
+      "exampleEn": "Show me your hand.",
+      "examplePt": "Mostre sua mão.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-back",
+      "termEn": "Back",
+      "termPt": "Costas",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte de trás do corpo."
+      },
+      "exampleEn": "My back hurts.",
+      "examplePt": "Minhas costas doem.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-neck",
+      "termEn": "Neck",
+      "termPt": "Pescoço",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Parte do corpo entre a cabeça e os ombros."
+      },
+      "exampleEn": "Careful with the neck.",
+      "examplePt": "Cuidado com o pescoço.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-hip",
+      "termEn": "Hip",
+      "termPt": "Quadril",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Parte do corpo que fica entre a cintura e a perna."
+      },
+      "exampleEn": "Move your hip.",
+      "examplePt": "Mexa o quadril.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}

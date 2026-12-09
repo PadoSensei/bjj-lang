@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ex-white-body-c1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, o que dói um pouco?",
+      "en": "In the story, what hurts a little?"
+    },
+    "options": [
+      {
+        "pt": "Neck",
+        "en": "Neck"
+      },
+      {
+        "pt": "Back",
+        "en": "Back"
+      },
+      {
+        "pt": "Leg",
+        "en": "Leg"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "Ela diz: \"My back hurts a little.\"",
+      "en": "She says: \"My back hurts a little.\""
+    },
+    "itemIds": [
+      "vocab-white-back",
+      "vocab-white-neck",
+      "vocab-white-leg"
+    ]
+  },
+  {
+    "id": "ex-white-body-c2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, qual parte do corpo você mostra?",
+      "en": "In the story, which body part do you show?"
+    },
+    "options": [
+      {
+        "pt": "Hand",
+        "en": "Hand"
+      },
+      {
+        "pt": "Arm",
+        "en": "Arm"
+      },
+      {
+        "pt": "Hip",
+        "en": "Hip"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Você mostra a mão: \"Show me your hand.\"",
+      "en": "You show your hand: \"Show me your hand.\""
+    },
+    "itemIds": [
+      "vocab-white-hand",
+      "vocab-white-arm",
+      "vocab-white-hip"
+    ]
+  },
+  {
+    "id": "ex-white-body-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"braço\" em inglês?",
+      "en": "How do you say \"braço\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Leg",
+        "en": "Leg"
+      },
+      {
+        "pt": "Hip",
+        "en": "Hip"
+      },
+      {
+        "pt": "Arm",
+        "en": "Arm"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "\"Braço\" em inglês é \"Arm\".",
+      "en": "\"Braço\" in English is \"Arm\"."
+    },
+    "itemIds": [
+      "vocab-white-leg",
+      "vocab-white-hip",
+      "vocab-white-arm"
+    ]
+  },
+  {
+    "id": "ex-white-body-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"pescoço\" em inglês?",
+      "en": "How do you say \"pescoço\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Back",
+        "en": "Back"
+      },
+      {
+        "pt": "Neck",
+        "en": "Neck"
+      },
+      {
+        "pt": "Hand",
+        "en": "Hand"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Pescoço\" em inglês é \"Neck\".",
+      "en": "\"Pescoço\" in English is \"Neck\"."
+    },
+    "itemIds": [
+      "vocab-white-back",
+      "vocab-white-neck",
+      "vocab-white-hand"
+    ]
+  }
+]
