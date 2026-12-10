@@ -10,6 +10,7 @@ import { Button } from '../src/components/ui/Button';
 import { colors, spacing, typography, radii } from '../src/theme/tokens';
 import { col } from '../src/theme/responsive';
 import { pt } from '../src/i18n/pt';
+import { getWhiteBeltPath, getPackProgress } from '../src/features/hub/whiteBeltPath';
 
 /** Hard-coded destinations for the White Belt hub tiles (P2-5). */
 const HUB_TILES = [
@@ -47,9 +48,11 @@ const HUB_TILES = [
   },
 ] as const;
 
+const WHITE_BELT_PATH = getWhiteBeltPath();
+
 export default function HomeScreen() {
   const router = useRouter();
-  const { courseData, dueReviewCount } = useCourse();
+  const { courseData, dueReviewCount, encounters } = useCourse();
 
   // Only show white-belt units (ADR-009: POC is White Belt; purple units hidden).
   const whiteUnits = courseData.units.filter((u) => u.belt === 'white');
@@ -117,6 +120,70 @@ export default function HomeScreen() {
             );
           })}
         </View>
+
+        {/* White Belt path: one card per content pack, in learning order (P2.5-7) */}
+        <View style={styles.sectionHeader}>
+          <Text style={styles.sectionTitle} testID="hub-path-title">
+            {pt.hub.pathTitle}
+          </Text>
+        </View>
+
+        {WHITE_BELT_PATH.map((entry) => {
+          const copy = pt.hub.packs[entry.packId as keyof typeof pt.hub.packs];
+          if (!copy) return null;
+          const { seen, total, complete } = getPackProgress(entry, encounters);
+          return (
+            <Card
+              key={entry.packId}
+              style={styles.packCard}
+              testID={`path-pack-${entry.packId}`}
+              accessibilityLabel={pt.hub.packA11y(copy.title, seen, total)}
+            >
+              <Text style={styles.unitTitle} testID={`path-pack-title-${entry.packId}`}>
+                {copy.title}
+              </Text>
+              <Text style={styles.unitDescription}>{copy.description}</Text>
+              <View style={styles.unitProgressHeader}>
+                <Text
+                  style={styles.unitProgressText}
+                  testID={`path-pack-progress-${entry.packId}`}
+                >
+                  {pt.hub.packProgress(seen, total)}
+                </Text>
+              </View>
+              <ProgressBar
+                progress={total > 0 ? seen / total : 0}
+                testID={`path-pack-bar-${entry.packId}`}
+              />
+              <View style={styles.packActions}>
+                <Button
+                  title={complete ? pt.hub.packReview : pt.hub.packStart}
+                  variant={complete ? 'secondary' : 'primary'}
+                  size="sm"
+                  style={styles.packAction}
+                  onPress={() => router.push(`/read/${entry.storyId}` as Parameters<typeof router.push>[0])}
+                  testID={`path-pack-start-${entry.packId}`}
+                />
+                <Button
+                  title={pt.hub.packPractice}
+                  variant="outline"
+                  size="sm"
+                  style={styles.packAction}
+                  onPress={() => router.push(`/play/${entry.gameSetId}` as Parameters<typeof router.push>[0])}
+                  testID={`path-pack-play-${entry.packId}`}
+                />
+                <Button
+                  title={pt.hub.packAdventure}
+                  variant="outline"
+                  size="sm"
+                  style={styles.packAction}
+                  onPress={() => router.push(`/adventure/${entry.scenarioId}` as Parameters<typeof router.push>[0])}
+                  testID={`path-pack-adventure-${entry.packId}`}
+                />
+              </View>
+            </Card>
+          );
+        })}
 
         {/* White Belt lessons ("Aulas") */}
         <View style={styles.sectionHeader}>
@@ -273,6 +340,19 @@ const styles = StyleSheet.create({
   },
   unitCard: {
     gap: spacing.md,
+  },
+  packCard: {
+    gap: spacing.sm,
+  },
+  packActions: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+  },
+  packAction: {
+    // Three buttons share a row; each wraps below 100dp so 320dp screens stay readable.
+    flexGrow: 1,
+    flexBasis: 100,
   },
   unitHeader: {
     gap: spacing.sm,

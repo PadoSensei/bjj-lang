@@ -166,6 +166,40 @@ export const pt = {
     beltLabel: 'Faixa Branca',
     modesTitle: 'Modos',
     lessonsTitle: 'Aulas',
+    pathTitle: 'Trilha da Faixa Branca',
+    packs: {
+      'white-first-class': {
+        title: 'Minha primeira aula',
+        description: 'Professor, parceiro e o seu nome.',
+      },
+      'white-greetings': {
+        title: 'Cumprimentos',
+        description: 'Olá, obrigado, por favor e tchau.',
+      },
+      'white-numbers': {
+        title: 'Números e tempo',
+        description: 'Conte até dez e ouça "Time!".',
+      },
+      'white-body': {
+        title: 'Corpo',
+        description: 'Braço, perna, mão, costas, pescoço e quadril.',
+      },
+      'white-actions': {
+        title: 'Ações e posições',
+        description: 'Respirar, empurrar, puxar, guarda e montada.',
+      },
+      'white-communication': {
+        title: 'Comunicação',
+        description: 'Diga quando você não entende ou sente dor.',
+      },
+    },
+    packProgress: (seen: number, total: number) => `${seen} de ${total} termos vistos`,
+    packStart: 'Começar',
+    packReview: 'Revisar',
+    packPractice: 'Praticar',
+    packAdventure: 'Aventura',
+    packA11y: (title: string, seen: number, total: number) =>
+      `${title}: ${seen} de ${total} termos vistos`,
     tiles: {
       reader: { label: 'Ler', description: 'Leia histórias do tatame' },
       games: { label: 'Praticar', description: 'Construa frases do BJJ' },
