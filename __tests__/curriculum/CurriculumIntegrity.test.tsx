@@ -1017,6 +1017,116 @@ describe('Curriculum-Wide Integrity Suite (M2.4)', () => {
     });
   });
 
+  // =========================================================================
+  // 15. White Belt "Communication" Content Pack (issue #81, P2.5-6)
+  // =========================================================================
+  describe('15. White Belt "Communication" Content Pack (issue #81)', () => {
+    const NEW_IDS = [
+      'vocab-white-i-dont-understand',
+      'vocab-white-help',
+      'vocab-white-wait',
+      'vocab-white-tired',
+      'vocab-white-ok',
+      'vocab-white-it-hurts',
+      'vocab-white-you',
+      'vocab-white-we',
+    ] as const;
+    const EXERCISE_IDS = [
+      'ex-white-communication-c1',
+      'ex-white-communication-c2',
+      'ex-white-communication-v1',
+      'ex-white-communication-v2',
+    ] as const;
+    const STORY_ID = 'story-white-communication';
+    const SCENARIO_ID = 'scn-white-communication';
+
+    it('all 8 new words exist with belt "white" and a Portuguese explanation', () => {
+      const { lexicalItems } = getContentSet();
+      const map = new Map(lexicalItems.map((i) => [i.id, i]));
+      NEW_IDS.forEach((id) => {
+        const item = map.get(id);
+        expect(item).toBeDefined();
+        expect(item?.belt).toBe('white');
+        expect(item?.support?.pt?.trim().length).toBeGreaterThan(0);
+      });
+    });
+
+    it('story has exactly 5 pages and points at its two comprehension exercises', () => {
+      const story = getContentSet().stories.find((s) => s.id === STORY_ID);
+      expect(story).toBeDefined();
+      expect(story?.pages).toHaveLength(5);
+      expect(story?.comprehensionExerciseIds).toEqual([EXERCISE_IDS[0], EXERCISE_IDS[1]]);
+    });
+
+    it('scenario has 3 decision nodes and a good and a retry ending', () => {
+      const scenario = getContentSet().scenarios.find((s) => s.id === SCENARIO_ID);
+      expect(scenario).toBeDefined();
+      if (!scenario) return;
+      const nodes = Object.values(scenario.nodes);
+      expect(nodes.filter((n) => n.ending === undefined)).toHaveLength(3);
+      const endings = nodes.filter((n) => n.ending !== undefined).map((n) => n.ending);
+      expect(endings).toEqual(expect.arrayContaining(['good', 'retry']));
+    });
+
+    it('all 4 exercises exist and are multiple-choice', () => {
+      const map = new Map(getContentSet().exercises.map((e) => [e.id, e]));
+      EXERCISE_IDS.forEach((id) => {
+        expect(map.get(id)?.type).toBe('multiple-choice');
+      });
+    });
+
+    it('nothing is marked "reviewed" without a named reviewer (review gate)', () => {
+      const { lexicalItems, stories, scenarios } = getContentSet();
+      const reviewables = [
+        ...lexicalItems.filter((i) => (NEW_IDS as readonly string[]).includes(i.id)),
+        ...stories.filter((s) => s.id === STORY_ID),
+        ...scenarios.filter((s) => s.id === SCENARIO_ID),
+      ];
+      expect(reviewables).toHaveLength(NEW_IDS.length + 2);
+      reviewables.forEach((r) => {
+        if (r.review.status === 'reviewed') {
+          expect(r.review.reviewer?.trim().length).toBeGreaterThan(0);
+        }
+      });
+    });
+
+    it('every new word appears in at least 2 of: story, scenario, exercises', () => {
+      const { stories, scenarios, exercises } = getContentSet();
+      const story = stories.find((s) => s.id === STORY_ID)!;
+      const scenario = scenarios.find((s) => s.id === SCENARIO_ID)!;
+      const inStory = new Set(story.pages.flatMap((p) => p.tokens.map((t) => t.itemId).filter(Boolean)));
+      const inScenario = new Set(
+        Object.values(scenario.nodes).flatMap((n) => n.choices.flatMap((c) => c.itemIds ?? []))
+      );
+      const inExercises = new Set(
+        exercises.filter((e) => (EXERCISE_IDS as readonly string[]).includes(e.id)).flatMap((e) => e.itemIds ?? [])
+      );
+      NEW_IDS.forEach((id) => {
+        const modes = [inStory.has(id), inScenario.has(id), inExercises.has(id)].filter(Boolean).length;
+        expect({ id, enough: modes >= 2 }).toEqual({ id, enough: true });
+      });
+    });
+
+    it('games-white-communication has a sentence-builder and a matching-pairs exercise that reference real words', () => {
+      const set = EXERCISE_SETS['games-white-communication'];
+      expect(set).toBeDefined();
+      expect(set.exercises.map((e) => e.type)).toEqual(['sentence-builder', 'matching-pairs']);
+      const known = new Set(getContentSet().lexicalItems.map((i) => i.id));
+      set.exercises.forEach((e) => {
+        (e.itemIds ?? []).forEach((id) => expect(known.has(id)).toBe(true));
+      });
+      const mp = set.exercises.find((e) => e.type === 'matching-pairs');
+      if (mp?.type === 'matching-pairs') {
+        expect(mp.pairs.length).toBeGreaterThanOrEqual(2);
+        expect(mp.pairs.length).toBeLessThanOrEqual(8);
+      }
+    });
+
+    it('validateRegistry reports no issues with the pack loaded', () => {
+      expect(validateRegistry()).toEqual([]);
+    });
+  });
+
   describe('9. Content Registry Validators (ADR-008, issue #38)', () => {
     it('the whole content registry passes every content validator', () => {
       const issues = validateRegistry();

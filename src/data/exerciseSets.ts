@@ -235,4 +235,48 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
       },
     ],
   },
+  'games-white-communication': {
+    id: 'games-white-communication',
+    title: { pt: 'Comunicação', en: 'Communication' },
+    exercises: [
+      {
+        id: 'sb-communication-1',
+        type: 'sentence-builder',
+        prompt: {
+          pt: 'Como se diz "Eu estou cansado" em inglês?',
+          en: 'How do you say "Eu estou cansado" in English?',
+        },
+        answerTiles: ['I', 'am', 'tired'],
+        itemIds: ['vocab-white-tired'],
+      },
+      {
+        id: 'mp-communication-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada frase à sua tradução.',
+          en: 'Match each phrase to its translation.',
+        },
+        pairs: [
+          { left: 'I don\'t understand', right: 'Não entendo' },
+          { left: 'Help', right: 'Ajuda' },
+          { left: 'Wait', right: 'Espera' },
+          { left: 'Tired', right: 'Cansado' },
+          { left: 'OK', right: 'Tudo bem' },
+          { left: 'It hurts', right: 'Dói' },
+          { left: 'You', right: 'Você' },
+          { left: 'We', right: 'Nós' },
+        ],
+        itemIds: [
+          'vocab-white-i-dont-understand',
+          'vocab-white-help',
+          'vocab-white-wait',
+          'vocab-white-tired',
+          'vocab-white-ok',
+          'vocab-white-it-hurts',
+          'vocab-white-you',
+          'vocab-white-we',
+        ],
+      },
+    ],
+  },
 };

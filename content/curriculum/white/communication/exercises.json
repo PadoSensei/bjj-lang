@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ex-white-communication-c1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "O que a pessoa diz na primeira página?",
+      "en": "What does the person say on the first page?"
+    },
+    "options": [
+      {
+        "pt": "I don't understand",
+        "en": "I don't understand"
+      },
+      {
+        "pt": "Wait",
+        "en": "Wait"
+      },
+      {
+        "pt": "It hurts",
+        "en": "It hurts"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "A primeira página diz: \"I don't understand.\"",
+      "en": "The first page says: \"I don't understand.\""
+    },
+    "itemIds": [
+      "vocab-white-i-dont-understand",
+      "vocab-white-wait",
+      "vocab-white-it-hurts"
+    ]
+  },
+  {
+    "id": "ex-white-communication-c2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, como a pessoa se sente na página 3?",
+      "en": "In the story, how does the person feel on page 3?"
+    },
+    "options": [
+      {
+        "pt": "OK",
+        "en": "OK"
+      },
+      {
+        "pt": "Tired",
+        "en": "Tired"
+      },
+      {
+        "pt": "Help",
+        "en": "Help"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "Ela diz: \"I am tired.\"",
+      "en": "She says: \"I am tired.\""
+    },
+    "itemIds": [
+      "vocab-white-ok",
+      "vocab-white-tired",
+      "vocab-white-help"
+    ]
+  },
+  {
+    "id": "ex-white-communication-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"ajuda\" em inglês?",
+      "en": "How do you say \"ajuda\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Wait",
+        "en": "Wait"
+      },
+      {
+        "pt": "Help",
+        "en": "Help"
+      },
+      {
+        "pt": "Tired",
+        "en": "Tired"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Ajuda\" em inglês é \"Help\".",
+      "en": "\"Ajuda\" in English is \"Help\"."
+    },
+    "itemIds": [
+      "vocab-white-wait",
+      "vocab-white-help",
+      "vocab-white-tired"
+    ]
+  },
+  {
+    "id": "ex-white-communication-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"nós\" em inglês?",
+      "en": "How do you say \"nós\" in English?"
+    },
+    "options": [
+      {
+        "pt": "We",
+        "en": "We"
+      },
+      {
+        "pt": "You",
+        "en": "You"
+      },
+      {
+        "pt": "OK",
+        "en": "OK"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Nós\" em inglês é \"We\".",
+      "en": "\"Nós\" in English is \"We\"."
+    },
+    "itemIds": [
+      "vocab-white-we",
+      "vocab-white-you",
+      "vocab-white-ok"
+    ]
+  }
+]
