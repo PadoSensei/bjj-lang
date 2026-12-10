@@ -11,13 +11,19 @@ import {
   getDueItems,
 } from './reviewScheduler';
 
-/** Look a vocabulary item up in the content registry (ADR-008). */
+/**
+ * Look a vocabulary item up in the content registry (ADR-008).
+ *
+ * Words from the original lessons carry the lesson they came from. Words from content
+ * packs have no source lesson, so `lessonId` is an empty string for them; review cards
+ * keep their own lesson or content ID.
+ */
 export function findVocabItemById(vocabId: string): { vocab: VocabularyItem; lessonId: string } | null {
   const item = getLexicalItem(vocabId);
-  if (!item || !item.sourceLessonId) {
+  if (!item) {
     return null;
   }
-  return { vocab: toVocabularyItem(item), lessonId: item.sourceLessonId };
+  return { vocab: toVocabularyItem(item), lessonId: item.sourceLessonId ?? '' };
 }
 
 export interface UseReviewSessionOptions {

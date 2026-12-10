@@ -14,6 +14,15 @@ describe('findVocabItemById (backed by the content registry)', () => {
     expect(lookup?.vocab).not.toHaveProperty('review');
   });
 
+  it('finds a content-pack word that has no source lesson', () => {
+    // Pack words (for example the White Belt "Hello") were not found before, so
+    // their review cards and history rows could not be shown.
+    const lookup = findVocabItemById('vocab-white-hello');
+    expect(lookup?.vocab.termEn).toBe('Hello');
+    expect(lookup?.vocab.termPt).toBe('Olá');
+    expect(lookup?.lessonId).toBe('');
+  });
+
   it('returns null for an unknown ID', () => {
     expect(findVocabItemById('vocab-9-9-9')).toBeNull();
   });
