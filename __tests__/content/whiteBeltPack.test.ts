@@ -57,7 +57,7 @@ describe('White Belt "My first class" pack', () => {
       const item = getLexicalItem(id)!;
       expect({ id, belt: item.belt, hasSupportPt: !!item.support?.pt?.trim() }).toEqual({ id, belt: 'white', hasSupportPt: true });
     }
-    expect(listByBelt('white').length).toBe(15 + NEW.length + 8 + 8); // + 8 greetings (#77) + 8 numbers (#78)
+    expect(listByBelt('white').length).toBe(15 + NEW.length + 8 + 8 + 6); // + 8 greetings (#77) + 8 numbers (#78) + 6 body (#79)
   });
 
   it('uses every pack word in at least two of the three new modes', () => {

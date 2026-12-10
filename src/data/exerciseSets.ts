@@ -151,4 +151,44 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
       },
     ],
   },
+  'games-white-body': {
+    id: 'games-white-body',
+    title: { pt: 'Corpo', en: 'Body' },
+    exercises: [
+      {
+        id: 'sb-body-1',
+        type: 'sentence-builder',
+        prompt: {
+          pt: 'Como se diz "Cuidado com o pescoço" em inglês?',
+          en: 'How do you say "Careful with the neck" in English?',
+        },
+        answerTiles: ['Careful', 'with', 'the', 'neck'],
+        itemIds: ['vocab-white-neck'],
+      },
+      {
+        id: 'mp-body-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada palavra à sua tradução.',
+          en: 'Match each word to its translation.',
+        },
+        pairs: [
+          { left: 'Arm', right: 'Braço' },
+          { left: 'Leg', right: 'Perna' },
+          { left: 'Hand', right: 'Mão' },
+          { left: 'Back', right: 'Costas' },
+          { left: 'Neck', right: 'Pescoço' },
+          { left: 'Hip', right: 'Quadril' },
+        ],
+        itemIds: [
+          'vocab-white-arm',
+          'vocab-white-leg',
+          'vocab-white-hand',
+          'vocab-white-back',
+          'vocab-white-neck',
+          'vocab-white-hip',
+        ],
+      },
+    ],
+  },
 };

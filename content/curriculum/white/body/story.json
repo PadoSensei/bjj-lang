@@ -1,0 +1,163 @@
+{
+  "id": "story-white-body",
+  "belt": "white",
+  "title": {
+    "en": "My body",
+    "pt": "Meu corpo"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Olha! Este é o meu braço. Esta é a minha perna.",
+      "tokens": [
+        {
+          "text": "Look!"
+        },
+        {
+          "text": "This"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "my"
+        },
+        {
+          "text": "arm",
+          "itemId": "vocab-white-arm"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "This"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "my"
+        },
+        {
+          "text": "leg",
+          "itemId": "vocab-white-leg"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Mostre sua mão. Aqui!",
+      "tokens": [
+        {
+          "text": "Show"
+        },
+        {
+          "text": "me"
+        },
+        {
+          "text": "your"
+        },
+        {
+          "text": "hand",
+          "itemId": "vocab-white-hand"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Here!"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Minhas costas doem um pouco.",
+      "tokens": [
+        {
+          "text": "My"
+        },
+        {
+          "text": "back",
+          "itemId": "vocab-white-back"
+        },
+        {
+          "text": "hurts"
+        },
+        {
+          "text": "a"
+        },
+        {
+          "text": "little"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Cuidado com o pescoço!",
+      "tokens": [
+        {
+          "text": "Careful"
+        },
+        {
+          "text": "with"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "neck",
+          "itemId": "vocab-white-neck"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Mexa o quadril. Bom! Muito bem!",
+      "tokens": [
+        {
+          "text": "Move"
+        },
+        {
+          "text": "your"
+        },
+        {
+          "text": "hip",
+          "itemId": "vocab-white-hip"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Good",
+          "itemId": "vocab-white-good"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Well done",
+          "itemId": "vocab-white-well-done"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-body-c1",
+    "ex-white-body-c2"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}
