@@ -1,0 +1,159 @@
+{
+  "id": "story-white-actions",
+  "belt": "white",
+  "title": {
+    "en": "On the mat",
+    "pt": "No tatame"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Respire! Mexa o quadril.",
+      "tokens": [
+        {
+          "text": "Breathe",
+          "itemId": "vocab-white-breathe"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Move",
+          "itemId": "vocab-white-move"
+        },
+        {
+          "text": "your"
+        },
+        {
+          "text": "hip",
+          "itemId": "vocab-white-hip"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Empurre! Puxe! Segure!",
+      "tokens": [
+        {
+          "text": "Push",
+          "itemId": "vocab-white-push"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Pull",
+          "itemId": "vocab-white-pull"
+        },
+        {
+          "text": "!"
+        },
+        {
+          "text": "Hold",
+          "itemId": "vocab-white-hold"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Meu parceiro está na minha guarda.",
+      "tokens": [
+        {
+          "text": "My"
+        },
+        {
+          "text": "partner",
+          "itemId": "vocab-white-partner"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "in"
+        },
+        {
+          "text": "my"
+        },
+        {
+          "text": "guard",
+          "itemId": "vocab-white-guard"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Agora estou na montada.",
+      "tokens": [
+        {
+          "text": "Now"
+        },
+        {
+          "text": "I"
+        },
+        {
+          "text": "am"
+        },
+        {
+          "text": "in"
+        },
+        {
+          "text": "mount",
+          "itemId": "vocab-white-mount"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Cem quilos. Segure. Respire. OSS!",
+      "tokens": [
+        {
+          "text": "Side control",
+          "itemId": "vocab-white-side-control"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Hold",
+          "itemId": "vocab-white-hold"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Breathe",
+          "itemId": "vocab-white-breathe"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "OSS",
+          "itemId": "vocab-1-1-1"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-actions-c1",
+    "ex-white-actions-c2"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "scn-white-actions",
+  "belt": "white",
+  "title": {
+    "en": "On the mat",
+    "pt": "No tatame"
+  },
+  "startNodeId": "tired",
+  "nodes": {
+    "tired": {
+      "narrative": {
+        "en": "Your partner is heavy. You feel tired. What do you do?",
+        "pt": "Seu parceiro é pesado. Você está cansado. O que você faz?"
+      },
+      "choices": [
+        {
+          "id": "breathe",
+          "text": "Breathe!",
+          "itemIds": [
+            "vocab-white-breathe"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Respirar ajuda você a ficar calmo.",
+            "en": "Well done! Breathing helps you stay calm."
+          },
+          "nextNodeId": "position"
+        },
+        {
+          "id": "push",
+          "text": "Push!",
+          "itemIds": [
+            "vocab-white-push"
+          ],
+          "feedback": {
+            "pt": "Ops! Primeiro respire: \"Breathe\".",
+            "en": "Oops! Breathe first."
+          },
+          "nextNodeId": "tired"
+        }
+      ]
+    },
+    "position": {
+      "narrative": {
+        "en": "Your partner sits on top. What is it?",
+        "pt": "Seu parceiro senta em cima. Qual é a posição?"
+      },
+      "choices": [
+        {
+          "id": "mount",
+          "text": "Mount!",
+          "itemIds": [
+            "vocab-white-mount"
+          ],
+          "feedback": {
+            "pt": "Certo! Quem senta em cima está na \"mount\".",
+            "en": "Right! The person sitting on top is in mount."
+          },
+          "nextNodeId": "control"
+        },
+        {
+          "id": "guard",
+          "text": "Guard!",
+          "itemIds": [
+            "vocab-white-guard"
+          ],
+          "feedback": {
+            "pt": "Ops! Na \"guard\" você está por baixo e usa as pernas.",
+            "en": "Oops! In guard you are underneath and use your legs."
+          },
+          "nextNodeId": "position"
+        }
+      ]
+    },
+    "control": {
+      "narrative": {
+        "en": "Control from the side. Hold!",
+        "pt": "Controle pelo lado. Segure!"
+      },
+      "choices": [
+        {
+          "id": "side-control",
+          "text": "Side control!",
+          "itemIds": [
+            "vocab-white-side-control",
+            "vocab-white-hold"
+          ],
+          "feedback": {
+            "pt": "Boa! \"Side control\" é o controle pelo lado.",
+            "en": "Nice! \"Side control\" is control from the side."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "pull",
+          "text": "Pull!",
+          "itemIds": [
+            "vocab-white-pull"
+          ],
+          "feedback": {
+            "pt": "Cuidado! \"Pull\" é puxar. A posição é \"side control\".",
+            "en": "Careful! \"Pull\" means pull. The position is \"side control\"."
+          },
+          "nextNodeId": "retry-end"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "You hold side control and breathe. Great job! OSS!",
+        "pt": "Você segura o cem quilos e respira. Ótimo trabalho! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    },
+    "retry-end": {
+      "narrative": {
+        "en": "Oops! Say: side control. Try again.",
+        "pt": "Ops! Diga: cem quilos. Tente de novo."
+      },
+      "ending": "retry",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

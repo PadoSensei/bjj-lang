@@ -191,4 +191,48 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
       },
     ],
   },
+  'games-white-actions': {
+    id: 'games-white-actions',
+    title: { pt: 'Ações e posições', en: 'Actions and positions' },
+    exercises: [
+      {
+        id: 'sb-actions-1',
+        type: 'sentence-builder',
+        prompt: {
+          pt: 'Como se diz "Empurre e puxe" em inglês?',
+          en: 'How do you say "Empurre e puxe" in English?',
+        },
+        answerTiles: ['Push', 'and', 'pull'],
+        itemIds: ['vocab-white-push', 'vocab-white-pull'],
+      },
+      {
+        id: 'mp-actions-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada palavra à sua tradução.',
+          en: 'Match each word to its translation.',
+        },
+        pairs: [
+          { left: 'Breathe', right: 'Respirar' },
+          { left: 'Push', right: 'Empurrar' },
+          { left: 'Pull', right: 'Puxar' },
+          { left: 'Hold', right: 'Segurar' },
+          { left: 'Move', right: 'Mexer' },
+          { left: 'Guard', right: 'Guarda' },
+          { left: 'Mount', right: 'Montada' },
+          { left: 'Side control', right: 'Cem quilos' },
+        ],
+        itemIds: [
+          'vocab-white-breathe',
+          'vocab-white-push',
+          'vocab-white-pull',
+          'vocab-white-hold',
+          'vocab-white-move',
+          'vocab-white-guard',
+          'vocab-white-mount',
+          'vocab-white-side-control',
+        ],
+      },
+    ],
+  },
 };
