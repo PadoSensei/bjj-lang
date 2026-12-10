@@ -43,6 +43,11 @@ import whiteActionsExercises from '../../content/curriculum/white/actions/exerci
 import whiteActionsStory from '../../content/curriculum/white/actions/story.json';
 import whiteActionsScenario from '../../content/curriculum/white/actions/scenario.json';
 
+import whiteCommunicationLexicon from '../../content/curriculum/white/communication/lexicon.json';
+import whiteCommunicationExercises from '../../content/curriculum/white/communication/exercises.json';
+import whiteCommunicationStory from '../../content/curriculum/white/communication/story.json';
+import whiteCommunicationScenario from '../../content/curriculum/white/communication/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -102,6 +107,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteActionsExercises,
     story: whiteActionsStory,
     scenario: whiteActionsScenario,
+  }),
+  loadPack('white-communication', 'white/communication', {
+    lexicon: whiteCommunicationLexicon,
+    exercises: whiteCommunicationExercises,
+    story: whiteCommunicationStory,
+    scenario: whiteCommunicationScenario,
   }),
 ];
 

@@ -1,0 +1,127 @@
+{
+  "id": "scn-white-communication",
+  "belt": "white",
+  "title": {
+    "en": "I need help",
+    "pt": "Preciso de ajuda"
+  },
+  "startNodeId": "lost",
+  "nodes": {
+    "lost": {
+      "narrative": {
+        "en": "The teacher talks fast. You are lost.",
+        "pt": "O professor fala rápido. Você está perdido."
+      },
+      "choices": [
+        {
+          "id": "idu",
+          "text": "I don't understand.",
+          "itemIds": [
+            "vocab-white-i-dont-understand"
+          ],
+          "feedback": {
+            "pt": "Muito bem! É importante dizer quando você não entende.",
+            "en": "Well done! It is important to say when you are lost."
+          },
+          "nextNodeId": "hurt"
+        },
+        {
+          "id": "ok",
+          "text": "OK!",
+          "itemIds": [
+            "vocab-white-ok"
+          ],
+          "feedback": {
+            "pt": "Ops! Se você não entendeu, diga \"I don't understand\".",
+            "en": "Oops! If you are lost, say \"I don't understand\"."
+          },
+          "nextNodeId": "lost"
+        }
+      ]
+    },
+    "hurt": {
+      "narrative": {
+        "en": "Your partner pulls too hard. What do you say?",
+        "pt": "Seu parceiro puxa forte demais. O que você diz?"
+      },
+      "choices": [
+        {
+          "id": "hurts",
+          "text": "It hurts!",
+          "itemIds": [
+            "vocab-white-it-hurts"
+          ],
+          "feedback": {
+            "pt": "Certo! Diga cedo para evitar lesões.",
+            "en": "Right! Say it early to avoid injuries."
+          },
+          "nextNodeId": "tired"
+        },
+        {
+          "id": "ok2",
+          "text": "OK!",
+          "itemIds": [
+            "vocab-white-ok"
+          ],
+          "feedback": {
+            "pt": "Ops! Você não está bem. Diga \"It hurts\".",
+            "en": "Oops! You are not OK. Say \"It hurts\"."
+          },
+          "nextNodeId": "hurt"
+        }
+      ]
+    },
+    "tired": {
+      "narrative": {
+        "en": "You are very tired. Class is hard.",
+        "pt": "Você está muito cansado. A aula é difícil."
+      },
+      "choices": [
+        {
+          "id": "wait",
+          "text": "Wait! I am tired.",
+          "itemIds": [
+            "vocab-white-wait",
+            "vocab-white-tired"
+          ],
+          "feedback": {
+            "pt": "Boa! Você pediu uma pausa.",
+            "en": "Nice! You asked for a break."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "help",
+          "text": "Help!",
+          "itemIds": [
+            "vocab-white-help"
+          ],
+          "feedback": {
+            "pt": "Cuidado! \"Help\" é para emergência. Diga \"Wait\".",
+            "en": "Careful! \"Help\" is for emergencies. Say \"Wait\"."
+          },
+          "nextNodeId": "retry-end"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Your partner stops. Thank you! OSS!",
+        "pt": "Seu parceiro para. Obrigado! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    },
+    "retry-end": {
+      "narrative": {
+        "en": "Oops! Say: wait, I am tired. Try again.",
+        "pt": "Ops! Diga: espera, estou cansado. Tente de novo."
+      },
+      "ending": "retry",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

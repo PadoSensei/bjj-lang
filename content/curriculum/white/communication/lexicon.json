@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-i-dont-understand",
+      "termEn": "I don't understand",
+      "termPt": "Não entendo",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Diga quando você não entendeu a explicação."
+      },
+      "exampleEn": "I don't understand.",
+      "examplePt": "Eu não entendo.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-help",
+      "termEn": "Help",
+      "termPt": "Ajuda",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir ajuda."
+      },
+      "exampleEn": "Help, please!",
+      "examplePt": "Ajuda, por favor!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-wait",
+      "termEn": "Wait",
+      "termPt": "Espera",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir uma pausa curta."
+      },
+      "exampleEn": "Wait, please!",
+      "examplePt": "Espera, por favor!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-tired",
+      "termEn": "Tired",
+      "termPt": "Cansado / Cansada",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use quando você está sem energia."
+      },
+      "exampleEn": "I am tired.",
+      "examplePt": "Estou cansado.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-ok",
+      "termEn": "OK",
+      "termPt": "OK / Tudo bem",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Quer dizer que está tudo bem."
+      },
+      "exampleEn": "Are you OK?",
+      "examplePt": "Você está bem?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-it-hurts",
+      "termEn": "It hurts",
+      "termPt": "Dói",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use quando algo machuca. Diga cedo, antes de se lesionar."
+      },
+      "exampleEn": "It hurts!",
+      "examplePt": "Dói!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-you",
+      "termEn": "You",
+      "termPt": "Você",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A pessoa com quem você fala."
+      },
+      "exampleEn": "Are you OK?",
+      "examplePt": "Você está bem?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-we",
+      "termEn": "We",
+      "termPt": "Nós / A gente",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Você e outras pessoas juntas."
+      },
+      "exampleEn": "Yes, we are OK!",
+      "examplePt": "Sim, nós estamos bem!",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
