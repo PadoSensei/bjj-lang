@@ -101,7 +101,7 @@ const sizeStyles: Record<ButtonSize, ViewStyle> = StyleSheet.create({
   sm: {
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.xs,
-    minHeight: 36,
+    minHeight: 44, // Smaller padding and text, but still a 44pt touch target
   },
   md: {
     paddingHorizontal: spacing.lg,
