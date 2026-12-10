@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ex-white-actions-c1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Em qual posição a história termina?",
+      "en": "Which position does the story end in?"
+    },
+    "options": [
+      {
+        "pt": "Guard",
+        "en": "Guard"
+      },
+      {
+        "pt": "Mount",
+        "en": "Mount"
+      },
+      {
+        "pt": "Side control",
+        "en": "Side control"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "A última página diz: \"Side control.\"",
+      "en": "The last page says: \"Side control.\""
+    },
+    "itemIds": [
+      "vocab-white-guard",
+      "vocab-white-mount",
+      "vocab-white-side-control"
+    ]
+  },
+  {
+    "id": "ex-white-actions-c2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Na história, qual palavra vem depois de \"Push\"?",
+      "en": "In the story, which word comes after \"Push\"?"
+    },
+    "options": [
+      {
+        "pt": "Hold",
+        "en": "Hold"
+      },
+      {
+        "pt": "Pull",
+        "en": "Pull"
+      },
+      {
+        "pt": "Breathe",
+        "en": "Breathe"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "A sequência é: Push, Pull, Hold.",
+      "en": "The sequence is: Push, Pull, Hold."
+    },
+    "itemIds": [
+      "vocab-white-push",
+      "vocab-white-pull",
+      "vocab-white-hold"
+    ]
+  },
+  {
+    "id": "ex-white-actions-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"respirar\" em inglês?",
+      "en": "How do you say \"respirar\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Breathe",
+        "en": "Breathe"
+      },
+      {
+        "pt": "Push",
+        "en": "Push"
+      },
+      {
+        "pt": "Move",
+        "en": "Move"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Respirar\" em inglês é \"Breathe\".",
+      "en": "\"Respirar\" in English is \"Breathe\"."
+    },
+    "itemIds": [
+      "vocab-white-breathe",
+      "vocab-white-push",
+      "vocab-white-move"
+    ]
+  },
+  {
+    "id": "ex-white-actions-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"segurar\" em inglês?",
+      "en": "How do you say \"segurar\" in English?"
+    },
+    "options": [
+      {
+        "pt": "Pull",
+        "en": "Pull"
+      },
+      {
+        "pt": "Move",
+        "en": "Move"
+      },
+      {
+        "pt": "Hold",
+        "en": "Hold"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "\"Segurar\" em inglês é \"Hold\".",
+      "en": "\"Segurar\" in English is \"Hold\"."
+    },
+    "itemIds": [
+      "vocab-white-pull",
+      "vocab-white-move",
+      "vocab-white-hold"
+    ]
+  }
+]

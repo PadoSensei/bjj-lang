@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-breathe",
+      "termEn": "Breathe",
+      "termPt": "Respirar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O professor pede \"Breathe!\" quando você está cansado."
+      },
+      "exampleEn": "Breathe!",
+      "examplePt": "Respire!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-push",
+      "termEn": "Push",
+      "termPt": "Empurrar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Fazer força para afastar algo ou alguém."
+      },
+      "exampleEn": "Push!",
+      "examplePt": "Empurre!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-pull",
+      "termEn": "Pull",
+      "termPt": "Puxar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Fazer força para trazer algo ou alguém para perto."
+      },
+      "exampleEn": "Pull!",
+      "examplePt": "Puxe!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-hold",
+      "termEn": "Hold",
+      "termPt": "Segurar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Manter alguém ou uma posição sob controle."
+      },
+      "exampleEn": "Hold!",
+      "examplePt": "Segure!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-move",
+      "termEn": "Move",
+      "termPt": "Mover / Mexer",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Mudar de lugar ou de posição."
+      },
+      "exampleEn": "Move your hip.",
+      "examplePt": "Mexa o quadril.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-guard",
+      "termEn": "Guard",
+      "termPt": "Guarda",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Posição em que você está por baixo e usa as pernas para se proteger."
+      },
+      "exampleEn": "My partner is in my guard.",
+      "examplePt": "Meu parceiro está na minha guarda.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-mount",
+      "termEn": "Mount",
+      "termPt": "Montada",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Posição em que você senta sobre o parceiro."
+      },
+      "exampleEn": "Now I am in mount.",
+      "examplePt": "Agora estou na montada.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-side-control",
+      "termEn": "Side control",
+      "termPt": "Cem quilos",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Posição de controle ao lado do parceiro. Também se diz controle lateral."
+      },
+      "exampleEn": "Side control.",
+      "examplePt": "Cem quilos.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
