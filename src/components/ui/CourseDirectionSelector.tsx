@@ -83,7 +83,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.sm,
     borderRadius: radii.full,
     gap: spacing.xs,
-    minHeight: 36,
+    minHeight: 44, // 44pt touch target
   },
   optionActive: {
     backgroundColor: colors.primary,
