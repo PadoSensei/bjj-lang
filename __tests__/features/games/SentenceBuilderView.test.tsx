@@ -6,14 +6,14 @@ import type { SentenceBuilderExercise } from '../../../src/types/games';
 const exercise: SentenceBuilderExercise = {
   id: 'sb-test-1',
   type: 'sentence-builder',
-  prompt: { pt: 'Como você saúda o Sensei?', en: 'How do you greet the Sensei?' },
-  answerTiles: ['OSS', 'Sensei'],
+  prompt: { pt: 'Como você saúda o Professor?', en: 'How do you greet the Professor?' },
+  answerTiles: ['OSS', 'Professor'],
 };
 
 function makeProps(overrides: Partial<React.ComponentProps<typeof SentenceBuilderView>> = {}) {
   return {
     exercise,
-    bankTiles: ['Sensei', 'OSS'],
+    bankTiles: ['Professor', 'OSS'],
     placedTiles: [],
     isSubmitted: false,
     isCorrect: null,
@@ -30,7 +30,7 @@ function makeProps(overrides: Partial<React.ComponentProps<typeof SentenceBuilde
 describe('SentenceBuilderView', () => {
   it('renders the prompt text', () => {
     const { getByTestId } = render(<SentenceBuilderView {...makeProps()} />);
-    expect(getByTestId('sb-prompt-text').props.children).toBe('Como você saúda o Sensei?');
+    expect(getByTestId('sb-prompt-text').props.children).toBe('Como você saúda o Professor?');
   });
 
   it('renders progress text', () => {
@@ -48,7 +48,7 @@ describe('SentenceBuilderView', () => {
     const onPlaceTile = jest.fn();
     const { getByTestId } = render(<SentenceBuilderView {...makeProps({ onPlaceTile })} />);
     fireEvent.press(getByTestId('sb-bank-tile-0'));
-    expect(onPlaceTile).toHaveBeenCalledWith('Sensei');
+    expect(onPlaceTile).toHaveBeenCalledWith('Professor');
   });
 
   it('renders placed tiles in the tray', () => {
@@ -90,7 +90,7 @@ describe('SentenceBuilderView', () => {
   it('shows Próxima button after submission', () => {
     const { getByTestId } = render(
       <SentenceBuilderView
-        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Sensei'] })}
+        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Professor'] })}
       />
     );
     expect(getByTestId('sb-next-btn')).toBeTruthy();
@@ -99,7 +99,7 @@ describe('SentenceBuilderView', () => {
   it('shows correct feedback after a correct submission', () => {
     const { getByTestId } = render(
       <SentenceBuilderView
-        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Sensei'] })}
+        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Professor'] })}
       />
     );
     expect(getByTestId('sb-feedback-title').props.children).toBe('Correto!');
@@ -111,20 +111,20 @@ describe('SentenceBuilderView', () => {
         {...makeProps({
           isSubmitted: true,
           isCorrect: false,
-          correctSentence: 'OSS Sensei',
-          placedTiles: ['Sensei', 'OSS'],
+          correctSentence: 'OSS Professor',
+          placedTiles: ['Professor', 'OSS'],
         })}
       />
     );
     expect(getByTestId('sb-feedback-title').props.children).toBe('Quase!');
-    expect(getByTestId('sb-correct-sentence').props.children).toBe('OSS Sensei');
+    expect(getByTestId('sb-correct-sentence').props.children).toBe('OSS Professor');
   });
 
   it('calls onNext when Próxima is pressed', () => {
     const onNext = jest.fn();
     const { getByTestId } = render(
       <SentenceBuilderView
-        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Sensei'], onNext })}
+        {...makeProps({ isSubmitted: true, isCorrect: true, placedTiles: ['OSS', 'Professor'], onNext })}
       />
     );
     fireEvent.press(getByTestId('sb-next-btn'));
