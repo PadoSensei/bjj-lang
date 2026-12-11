@@ -234,32 +234,31 @@ describe('White Belt vertical slice (#46)', () => {
     await flush();
     unmountAdventure();
 
-    // Snapshot the en->pt-BR deck before review
+    // Snapshot both decks before review
     const decksBefore = await reviewStorage.loadReviewRecords();
     const enPtBefore = JSON.stringify(decksBefore['en->pt-BR']);
+    const ptEnBefore = JSON.stringify(decksBefore['pt-BR->en']);
+    expect(decksBefore['pt-BR->en'].length).toBeGreaterThan(0);
 
     // Now open the review screen in pt-BR->en direction and rate one card
-    const { queryByTestId: reviewQueryById } = render(
-      <CourseProvider initialDirection="pt-BR->en" initialCompletedLessons={{ 'pt-BR->en': [], 'en->pt-BR': [] }}>
+    const { getByTestId: reviewGetById } = render(
+      // No initialCompletedLessons: passing it makes the provider skip loading the stored encounters
+      <CourseProvider initialDirection="pt-BR->en">
         <ReviewScreen />
       </CourseProvider>
     );
     await flush();
 
-    // Reveal and rate the first card if the session has items
-    const revealBtn = reviewQueryById('review-reveal-btn');
-    if (revealBtn) {
-      await act(async () => { fireEvent.press(revealBtn); });
-      await flush();
-      const rememberedBtn = reviewQueryById('review-remembered-btn');
-      if (rememberedBtn) {
-        await act(async () => { fireEvent.press(rememberedBtn); });
-        await flush();
-      }
-    }
+    // These buttons must exist: a missing one fails the test instead of skipping the rating
+    await act(async () => { fireEvent.press(reviewGetById('review-show-answer-btn')); });
+    await flush();
+    await act(async () => { fireEvent.press(reviewGetById('review-remembered-btn')); });
+    await flush();
 
-    // en->pt-BR deck must be unchanged
+    // The rating changed the pt-BR->en deck...
     const decksAfter = await reviewStorage.loadReviewRecords();
+    expect(JSON.stringify(decksAfter['pt-BR->en'])).not.toBe(ptEnBefore);
+    // ...and the en->pt-BR deck is unchanged
     expect(JSON.stringify(decksAfter['en->pt-BR'])).toBe(enPtBefore);
   });
 

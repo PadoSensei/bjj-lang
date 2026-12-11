@@ -59,6 +59,21 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
         answerTiles: ['Parou!'],
         itemIds: ['vocab-1-2-1'],
       },
+      {
+        id: 'mp-wb-1',
+        type: 'matching-pairs',
+        prompt: {
+          pt: 'Ligue cada palavra à sua tradução.',
+          en: 'Match each word to its translation.',
+        },
+        pairs: [
+          { left: 'Teacher', right: 'Professor' },
+          { left: 'Partner', right: 'Parceiro' },
+          { left: 'My name is', right: 'Meu nome é' },
+          { left: 'Again', right: 'De novo' },
+        ],
+        itemIds: ['vocab-white-teacher', 'vocab-white-partner', 'vocab-white-my-name-is', 'vocab-white-again'],
+      },
     ],
   },
   'games-white-greetings': {
