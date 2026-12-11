@@ -120,7 +120,7 @@ describe('White Belt vertical slice (#46)', () => {
     const { getByTestId, queryByTestId } = renderWithProvider(<PlayScreen />);
     await flush();
 
-    // Exercise 1: OSS + Sensei (tiles may be shuffled; place by testID index)
+    // Exercise 1: OSS + Professor (tiles may be shuffled; place by testID index)
     // Find the two bank tiles and place them in order
     // The sentence-builder has sb-bank-tile-{idx}; we place both.
     // We don't care about order correctness here — we just need to submit and verify storage.
@@ -137,7 +137,7 @@ describe('White Belt vertical slice (#46)', () => {
     // we just need to trigger a correct submission for at least one tile combo.
     // Reset: use retry path instead.
     // Actually: just verify that after a correct submit the storage reflects the encounter.
-    // The first exercise answer is ['OSS', 'Sensei']. The bank tiles are shuffled but
+    // The first exercise answer is ['OSS', 'Professor']. The bank tiles are shuffled but
     // we can derive which testID has which text from the rendered output.
 
     // Simpler: tap Submit, observe feedback, then check encounter storage.

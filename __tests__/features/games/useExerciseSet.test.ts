@@ -22,7 +22,7 @@ const SET: ExerciseSet = {
       id: 'ex-1',
       type: 'sentence-builder',
       prompt: { pt: 'Ordem?', en: 'Order?' },
-      answerTiles: ['OSS', 'Sensei'],
+      answerTiles: ['OSS', 'Professor'],
       itemIds: ['vocab-1-1-1'],
     },
     {
@@ -65,7 +65,7 @@ describe('useExerciseSet', () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
     // Both tiles should be present, possibly shuffled
     expect(result.current.bankTiles).toHaveLength(2);
-    expect(result.current.bankTiles).toEqual(expect.arrayContaining(['OSS', 'Sensei']));
+    expect(result.current.bankTiles).toEqual(expect.arrayContaining(['OSS', 'Professor']));
     expect(result.current.placedTiles).toHaveLength(0);
   });
 
@@ -87,7 +87,7 @@ describe('useExerciseSet', () => {
   it('submit marks correct when tiles are in the right order', async () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
     act(() => { result.current.placeTile('OSS'); });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     await act(async () => {
       result.current.submit();
       await flushAsync();
@@ -98,7 +98,7 @@ describe('useExerciseSet', () => {
 
   it('submit marks incorrect when tiles are in the wrong order', async () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     act(() => { result.current.placeTile('OSS'); });
     await act(async () => {
       result.current.submit();
@@ -106,13 +106,13 @@ describe('useExerciseSet', () => {
     });
     expect(result.current.isSubmitted).toBe(true);
     expect(result.current.isCorrect).toBe(false);
-    expect(result.current.correctSentence).toBe('OSS Sensei');
+    expect(result.current.correctSentence).toBe('OSS Professor');
   });
 
   it('next advances to the second exercise and resets tile state', async () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
     act(() => { result.current.placeTile('OSS'); });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     await act(async () => {
       result.current.submit();
       await flushAsync();
@@ -130,7 +130,7 @@ describe('useExerciseSet', () => {
 
     // ex-1
     act(() => { result.current.placeTile('OSS'); });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     await act(async () => { result.current.submit(); await flushAsync(); });
     act(() => { result.current.next(); });
 
@@ -146,7 +146,7 @@ describe('useExerciseSet', () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
 
     act(() => { result.current.placeTile('OSS'); });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     await act(async () => { result.current.submit(); await flushAsync(); });
     act(() => { result.current.next(); });
 
@@ -161,7 +161,7 @@ describe('useExerciseSet', () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
 
     // Wrong answer for ex-1
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     act(() => { result.current.placeTile('OSS'); });
     await act(async () => { result.current.submit(); await flushAsync(); });
     act(() => { result.current.next(); });
@@ -178,7 +178,7 @@ describe('useExerciseSet', () => {
     const { result } = renderHook(() => useExerciseSet(SET), { wrapper });
 
     act(() => { result.current.placeTile('OSS'); });
-    act(() => { result.current.placeTile('Sensei'); });
+    act(() => { result.current.placeTile('Professor'); });
     await act(async () => { result.current.submit(); await flushAsync(); });
     act(() => { result.current.next(); });
     act(() => { result.current.placeTile('Parou!'); });

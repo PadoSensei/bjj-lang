@@ -16,7 +16,7 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
           pt: 'Como você cumprimenta seu professor?',
           en: 'How do you greet your instructor?',
         },
-        answerTiles: ['OSS', 'Sensei'],
+        answerTiles: ['OSS', 'Professor'],
         itemIds: ['vocab-1-1-1', 'vocab-1-1-2'],
       },
       {
@@ -36,7 +36,7 @@ export const EXERCISE_SETS: Record<string, ExerciseSet> = {
           pt: 'O que você diz quando entende uma instrução?',
           en: 'What do you say when you understand an instruction?',
         },
-        answerTiles: ['Entendi,', 'Sensei'],
+        answerTiles: ['Entendi,', 'Professor'],
         itemIds: ['vocab-1-3-9'],
       },
       {
