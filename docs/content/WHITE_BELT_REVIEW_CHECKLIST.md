@@ -1,0 +1,316 @@
+# White Belt Portuguese review checklist
+
+Reviewer: a bilingual, BJJ-aware person (docs/content/CURRICULUM.md). Read every Portuguese line below and tick it, or write the fix next to it.
+When a pack is fully ticked, change its `review.status` from `draft` to `reviewed` and add `"reviewer": "<name>"` in `lexicon.json`, `story.json` and `scenario.json`.
+Nothing here is published until that is done. Items already reviewed (My first class pack) are not listed.
+
+Words to check with extra care: Vai (Go), Obrigado/Obrigada, Eu sou aluna, Tempo, Terminar, Quadril, Costas, Dói, Montada, Cem quilos, Mover/Mexer, Espera, Nós/A gente, OK/Tudo bem.
+
+## Greetings (`white-greetings`)
+
+### Words
+
+- [ ] **Hello** → **Olá**  
+  Explanation: Use para cumprimentar alguém.  
+  Example: Hello, teacher! → Olá, professor!
+- [ ] **Thank you** → **Obrigado / Obrigada**  
+  Explanation: Use para agradecer. Homens dizem "obrigado", mulheres dizem "obrigada".  
+  Example: Thank you, partner! → Obrigado, parceiro!
+- [ ] **Please** → **Por favor**  
+  Explanation: Use para pedir com educação.  
+  Example: Please, can I train? → Por favor, posso treinar?
+- [ ] **Well done** → **Muito bem**  
+  Explanation: Use para elogiar alguém.  
+  Example: Well done, partner! → Muito bem, parceiro!
+- [ ] **Good** → **Bom**  
+  Explanation: Quer dizer que algo está certo ou legal.  
+  Example: Good class! → Boa aula!
+- [ ] **Go** → **Vai**  
+  Explanation: O professor diz "Go!" para começar o treino.  
+  Example: Go! → Vai!
+- [ ] **Student** → **Aluno**  
+  Explanation: A pessoa que aprende na aula.  
+  Example: I am a student. → Eu sou aluno.
+- [ ] **Goodbye** → **Tchau**  
+  Explanation: Use para se despedir.  
+  Example: Goodbye, teacher! → Tchau, professor!
+
+### Story: Olá, professor! (Hello, teacher!)
+
+- [ ] p1: Hello, teacher! I am a student.  →  Olá, professor! Eu sou aluna.
+- [ ] p2: Please, can I train? The teacher says: Yes! Go!  →  Por favor, posso treinar? O professor diz: Sim! Vai!
+- [ ] p3: I train with my partner. Good!  →  Eu treino com meu parceiro. Bom!
+- [ ] p4: The teacher says: Well done!  →  O professor diz: Muito bem!
+- [ ] p5: Thank you, teacher! Goodbye! OSS!  →  Obrigada, professor! Tchau! OSS!
+
+### Adventure: Olá, professor!
+
+- [ ] **arrive**: You arrive at the academy. The teacher is at the door. → Você chega na academia. O professor está na porta.
+  - Choice "Hello, teacher!" → feedback: Muito bem! "Hello" é um bom começo.
+  - Choice "Goodbye!" → feedback: Ops! "Goodbye" é para sair. Diga "Hello".
+- [ ] **join**: The class starts. You want to train. → A aula começa. Você quer treinar.
+  - Choice "Please, can I train?" → feedback: Boa! Você pediu com educação.
+  - Choice "Go!" → feedback: Ops! "Go" é o professor que diz. Peça com "Please".
+- [ ] **end**: Class ends. Your partner trained hard. → A aula termina. Seu parceiro treinou muito.
+  - Choice "Well done! Thank you!" → feedback: Certo! Você agradeceu ao parceiro.
+  - Choice "Go!" → feedback: Cuidado! A aula acabou. Agradeça: "Thank you".
+- [ ] **good-end** (good ending): Your partner smiles. Great class! OSS! → Seu parceiro sorri. Ótima aula! OSS!
+- [ ] **retry-end** (retry ending): Oops! Next time, say thank you. Try again. → Ops! Da próxima vez, agradeça. Tente de novo.
+
+### Exercises
+
+- [ ] ex-white-greetings-c1: Na história, quem é a Ana?  Options: Teacher / Student / Partner  Answer: Student  Explanation: Ela diz: "I am a student."
+- [ ] ex-white-greetings-c2: O que o professor diz para começar o treino?  Options: Stop! / Again! / Go!  Answer: Go!  Explanation: O professor diz: "Go!"
+- [ ] ex-white-greetings-v1: Como se diz "Olá" em inglês?  Options: Goodbye / Hello / Please  Answer: Hello  Explanation: "Olá" em inglês é "Hello".
+- [ ] ex-white-greetings-v2: Como se diz "Muito bem" em inglês?  Options: Thank you / Good / Well done  Answer: Well done  Explanation: "Muito bem" em inglês é "Well done".
+
+### Games
+
+- [ ] sb-greet-1: Como você cumprimenta o professor em inglês?  Answer: Hello, teacher!
+- [ ] mp-greet-1: Ligue cada palavra à sua tradução.  Pairs: Hello = Olá; Please = Por favor; Student = Aluno; Good = Bom; Go = Vai; Goodbye = Tchau
+
+## Numbers and time (`white-numbers`)
+
+### Words
+
+- [ ] **Six** → **Seis**  
+  Explanation: O número 6. Use para contar.  
+  Example: Do six reps. → Faça seis repetições.
+- [ ] **Seven** → **Sete**  
+  Explanation: O número 7. Use para contar.  
+  Example: Seven partners. → Sete parceiros.
+- [ ] **Eight** → **Oito**  
+  Explanation: O número 8. Use para contar.  
+  Example: Eight, nine, ten. → Oito, nove, dez.
+- [ ] **Nine** → **Nove**  
+  Explanation: O número 9. Use para contar.  
+  Example: Nine students. → Nove alunos.
+- [ ] **Ten** → **Dez**  
+  Explanation: O número 10. Use para contar.  
+  Example: Count to ten. → Conte até dez.
+- [ ] **Start** → **Começar**  
+  Explanation: O professor diz "Start!" para começar o treino.  
+  Example: Start! → Comece!
+- [ ] **Finish** → **Terminar**  
+  Explanation: Use para dizer que acabou.  
+  Example: Finish! → Terminou!
+- [ ] **Time** → **Tempo**  
+  Explanation: O professor diz "Time!" quando o round acaba.  
+  Example: Time! Stop! → Tempo! Parou!
+
+### Story: Conte comigo (Count with me)
+
+- [ ] p1: Start! One, two, three, four, five.  →  Comece! Um, dois, três, quatro, cinco.
+- [ ] p2: Six, seven, eight, nine, ten.  →  Seis, sete, oito, nove, dez.
+- [ ] p3: Time! Stop!  →  Tempo! Parou!
+- [ ] p4: Again? Yes! Start!  →  De novo? Sim! Comece!
+- [ ] p5: Ten, nine, eight. Finish! OSS!  →  Dez, nove, oito. Terminou! OSS!
+
+### Adventure: Conte comigo
+
+- [ ] **reps**: The teacher says: do eight reps. Start! → O professor diz: faça oito repetições. Comece!
+  - Choice "Eight!" → feedback: Muito bem! Oito é "eight".
+  - Choice "Six!" → feedback: Ops! "Six" é 6. Oito é "eight".
+- [ ] **timer**: You roll with a partner. The teacher says: Time! → Você rola com um parceiro. O professor diz: Tempo!
+  - Choice "Stop!" → feedback: Certo! "Time" quer dizer que o round acabou.
+  - Choice "Start!" → feedback: Ops! "Time" quer dizer parar, não começar.
+- [ ] **finish**: Class is almost over. Say: it is the end. → A aula está quase no fim. Diga: acabou.
+  - Choice "Finish!" → feedback: Boa! "Finish" quer dizer terminar.
+  - Choice "Nine!" → feedback: Cuidado! "Nine" é 9. Para acabar, diga "Finish".
+- [ ] **good-end** (good ending): Class is over. Great counting! OSS! → A aula acabou. Ótima contagem! OSS!
+- [ ] **retry-end** (retry ending): Oops! Numbers are not for ending class. Try again. → Ops! Números não servem para acabar a aula. Tente de novo.
+
+### Exercises
+
+- [ ] ex-white-numbers-c1: O que o professor diz quando o round acaba?  Options: Start! / Time! / Again!  Answer: Time!  Explanation: O professor diz: "Time!"
+- [ ] ex-white-numbers-c2: Na história, a contagem regressiva começa em qual número?  Options: Six / Ten / Eight  Answer: Ten  Explanation: A contagem é: ten, nine, eight.
+- [ ] ex-white-numbers-v1: Como se diz "sete" em inglês?  Options: Six / Nine / Seven  Answer: Seven  Explanation: "Sete" em inglês é "Seven".
+- [ ] ex-white-numbers-v2: Como se diz "terminar" em inglês?  Options: Start / Finish / Time  Answer: Finish  Explanation: "Terminar" em inglês é "Finish".
+
+### Games
+
+- [ ] sb-numbers-1: Conte de seis a dez em inglês.  Answer: Six, seven, eight, nine, ten
+- [ ] mp-numbers-1: Ligue cada palavra à sua tradução.  Pairs: Six = Seis; Seven = Sete; Eight = Oito; Nine = Nove; Ten = Dez; Start = Começar; Finish = Terminar; Time = Tempo
+
+## Body (`white-body`)
+
+### Words
+
+- [ ] **Arm** → **Braço**  
+  Explanation: Parte do corpo entre o ombro e a mão.  
+  Example: This is my arm. → Este é o meu braço.
+- [ ] **Leg** → **Perna**  
+  Explanation: Parte do corpo que usamos para andar.  
+  Example: This is my leg. → Esta é a minha perna.
+- [ ] **Hand** → **Mão**  
+  Explanation: Você usa a mão para bater e desistir.  
+  Example: Show me your hand. → Mostre sua mão.
+- [ ] **Back** → **Costas**  
+  Explanation: A parte de trás do corpo.  
+  Example: My back hurts. → Minhas costas doem.
+- [ ] **Neck** → **Pescoço**  
+  Explanation: Parte do corpo entre a cabeça e os ombros.  
+  Example: Careful with the neck. → Cuidado com o pescoço.
+- [ ] **Hip** → **Quadril**  
+  Explanation: Parte do corpo que fica entre a cintura e a perna.  
+  Example: Move your hip. → Mexa o quadril.
+
+### Story: Meu corpo (My body)
+
+- [ ] p1: Look! This is my arm. This is my leg.  →  Olha! Este é o meu braço. Esta é a minha perna.
+- [ ] p2: Show me your hand. Here!  →  Mostre sua mão. Aqui!
+- [ ] p3: My back hurts a little.  →  Minhas costas doem um pouco.
+- [ ] p4: Careful with the neck!  →  Cuidado com o pescoço!
+- [ ] p5: Move your hip. Good! Well done!  →  Mexa o quadril. Bom! Muito bem!
+
+### Adventure: Meu corpo
+
+- [ ] **warm**: Warm-up. The teacher says: touch your hip. → Aquecimento. O professor diz: toque o quadril.
+  - Choice "Hip!" → feedback: Muito bem! "Hip" é quadril.
+  - Choice "Back!" → feedback: Ops! "Back" é costas. Quadril é "hip".
+- [ ] **tap**: Your partner holds your arm. It hurts. What do you tap with? → Seu parceiro segura seu braço. Dói. Com o que você bate?
+  - Choice "My hand!" → feedback: Certo! Você bate com a mão e o parceiro solta.
+  - Choice "My leg!" → feedback: Ops! Para bater use a mão: "hand".
+- [ ] **stretch**: Class ends. The teacher says: stretch your back. → A aula termina. O professor diz: alongue as costas.
+  - Choice "Back!" → feedback: Boa! "Back" é costas.
+  - Choice "Neck!" → feedback: Cuidado! "Neck" é pescoço. Costas é "back".
+- [ ] **good-end** (good ending): You stretch. Your body feels good. OSS! → Você se alonga. Seu corpo está bem. OSS!
+- [ ] **retry-end** (retry ending): Oops! Be careful with the neck. Try again. → Ops! Cuidado com o pescoço. Tente de novo.
+
+### Exercises
+
+- [ ] ex-white-body-c1: Na história, o que dói um pouco?  Options: Neck / Back / Leg  Answer: Back  Explanation: Ela diz: "My back hurts a little."
+- [ ] ex-white-body-c2: Na história, qual parte do corpo você mostra?  Options: Hand / Arm / Hip  Answer: Hand  Explanation: Você mostra a mão: "Show me your hand."
+- [ ] ex-white-body-v1: Como se diz "braço" em inglês?  Options: Leg / Hip / Arm  Answer: Arm  Explanation: "Braço" em inglês é "Arm".
+- [ ] ex-white-body-v2: Como se diz "pescoço" em inglês?  Options: Back / Neck / Hand  Answer: Neck  Explanation: "Pescoço" em inglês é "Neck".
+
+### Games
+
+- [ ] sb-body-1: Como se diz "Cuidado com o pescoço" em inglês?  Answer: Careful with the neck
+- [ ] mp-body-1: Ligue cada palavra à sua tradução.  Pairs: Arm = Braço; Leg = Perna; Hand = Mão; Back = Costas; Neck = Pescoço; Hip = Quadril
+
+## Actions and positions (`white-actions`)
+
+### Words
+
+- [ ] **Breathe** → **Respirar**  
+  Explanation: O professor pede "Breathe!" quando você está cansado.  
+  Example: Breathe! → Respire!
+- [ ] **Push** → **Empurrar**  
+  Explanation: Fazer força para afastar algo ou alguém.  
+  Example: Push! → Empurre!
+- [ ] **Pull** → **Puxar**  
+  Explanation: Fazer força para trazer algo ou alguém para perto.  
+  Example: Pull! → Puxe!
+- [ ] **Hold** → **Segurar**  
+  Explanation: Manter alguém ou uma posição sob controle.  
+  Example: Hold! → Segure!
+- [ ] **Move** → **Mover / Mexer**  
+  Explanation: Mudar de lugar ou de posição.  
+  Example: Move your hip. → Mexa o quadril.
+- [ ] **Guard** → **Guarda**  
+  Explanation: Posição em que você está por baixo e usa as pernas para se proteger.  
+  Example: My partner is in my guard. → Meu parceiro está na minha guarda.
+- [ ] **Mount** → **Montada**  
+  Explanation: Posição em que você senta sobre o parceiro.  
+  Example: Now I am in mount. → Agora estou na montada.
+- [ ] **Side control** → **Cem quilos**  
+  Explanation: Posição de controle ao lado do parceiro. Também se diz controle lateral.  
+  Example: Side control. → Cem quilos.
+
+### Story: No tatame (On the mat)
+
+- [ ] p1: Breathe! Move your hip.  →  Respire! Mexa o quadril.
+- [ ] p2: Push! Pull! Hold!  →  Empurre! Puxe! Segure!
+- [ ] p3: My partner is in my guard.  →  Meu parceiro está na minha guarda.
+- [ ] p4: Now I am in mount.  →  Agora estou na montada.
+- [ ] p5: Side control. Hold. Breathe. OSS!  →  Cem quilos. Segure. Respire. OSS!
+
+### Adventure: No tatame
+
+- [ ] **tired**: Your partner is heavy. You feel tired. What do you do? → Seu parceiro é pesado. Você está cansado. O que você faz?
+  - Choice "Breathe!" → feedback: Muito bem! Respirar ajuda você a ficar calmo.
+  - Choice "Push!" → feedback: Ops! Primeiro respire: "Breathe".
+- [ ] **position**: Your partner sits on top. What is it? → Seu parceiro senta em cima. Qual é a posição?
+  - Choice "Mount!" → feedback: Certo! Quem senta em cima está na "mount".
+  - Choice "Guard!" → feedback: Ops! Na "guard" você está por baixo e usa as pernas.
+- [ ] **control**: Control from the side. Hold! → Controle pelo lado. Segure!
+  - Choice "Side control!" → feedback: Boa! "Side control" é o controle pelo lado.
+  - Choice "Pull!" → feedback: Cuidado! "Pull" é puxar. A posição é "side control".
+- [ ] **good-end** (good ending): You hold side control and breathe. Great job! OSS! → Você segura o cem quilos e respira. Ótimo trabalho! OSS!
+- [ ] **retry-end** (retry ending): Oops! Say: side control. Try again. → Ops! Diga: cem quilos. Tente de novo.
+
+### Exercises
+
+- [ ] ex-white-actions-c1: Em qual posição a história termina?  Options: Guard / Mount / Side control  Answer: Side control  Explanation: A última página diz: "Side control."
+- [ ] ex-white-actions-c2: Na história, qual palavra vem depois de "Push"?  Options: Hold / Pull / Breathe  Answer: Pull  Explanation: A sequência é: Push, Pull, Hold.
+- [ ] ex-white-actions-v1: Como se diz "respirar" em inglês?  Options: Breathe / Push / Move  Answer: Breathe  Explanation: "Respirar" em inglês é "Breathe".
+- [ ] ex-white-actions-v2: Como se diz "segurar" em inglês?  Options: Pull / Move / Hold  Answer: Hold  Explanation: "Segurar" em inglês é "Hold".
+
+### Games
+
+- [ ] sb-actions-1: Como se diz "Empurre e puxe" em inglês?  Answer: Push and pull
+- [ ] mp-actions-1: Ligue cada palavra à sua tradução.  Pairs: Breathe = Respirar; Push = Empurrar; Pull = Puxar; Hold = Segurar; Move = Mexer; Guard = Guarda; Mount = Montada; Side control = Cem quilos
+
+## Communication (`white-communication`)
+
+### Words
+
+- [ ] **I don't understand** → **Não entendo**  
+  Explanation: Diga quando você não entendeu a explicação.  
+  Example: I don't understand. → Eu não entendo.
+- [ ] **Help** → **Ajuda**  
+  Explanation: Use para pedir ajuda.  
+  Example: Help, please! → Ajuda, por favor!
+- [ ] **Wait** → **Espera**  
+  Explanation: Use para pedir uma pausa curta.  
+  Example: Wait, please! → Espera, por favor!
+- [ ] **Tired** → **Cansado / Cansada**  
+  Explanation: Use quando você está sem energia.  
+  Example: I am tired. → Estou cansado.
+- [ ] **OK** → **OK / Tudo bem**  
+  Explanation: Quer dizer que está tudo bem.  
+  Example: Are you OK? → Você está bem?
+- [ ] **It hurts** → **Dói**  
+  Explanation: Use quando algo machuca. Diga cedo, antes de se lesionar.  
+  Example: It hurts! → Dói!
+- [ ] **You** → **Você**  
+  Explanation: A pessoa com quem você fala.  
+  Example: Are you OK? → Você está bem?
+- [ ] **We** → **Nós / A gente**  
+  Explanation: Você e outras pessoas juntas.  
+  Example: Yes, we are OK! → Sim, nós estamos bem!
+
+### Story: Preciso de ajuda (I need help)
+
+- [ ] p1: I don't understand.  →  Eu não entendo.
+- [ ] p2: Help, please!  →  Ajuda, por favor!
+- [ ] p3: Wait! I am tired.  →  Espera! Estou cansado.
+- [ ] p4: It hurts! Stop!  →  Dói! Para!
+- [ ] p5: Are you OK? Yes, we are OK!  →  Você está bem? Sim, nós estamos bem!
+
+### Adventure: Preciso de ajuda
+
+- [ ] **lost**: The teacher talks fast. You are lost. → O professor fala rápido. Você está perdido.
+  - Choice "I don't understand." → feedback: Muito bem! É importante dizer quando você não entende.
+  - Choice "OK!" → feedback: Ops! Se você não entendeu, diga "I don't understand".
+- [ ] **hurt**: Your partner pulls too hard. What do you say? → Seu parceiro puxa forte demais. O que você diz?
+  - Choice "It hurts!" → feedback: Certo! Diga cedo para evitar lesões.
+  - Choice "OK!" → feedback: Ops! Você não está bem. Diga "It hurts".
+- [ ] **tired**: You are very tired. Class is hard. → Você está muito cansado. A aula é difícil.
+  - Choice "Wait! I am tired." → feedback: Boa! Você pediu uma pausa.
+  - Choice "Help!" → feedback: Cuidado! "Help" é para emergência. Diga "Wait".
+- [ ] **good-end** (good ending): Your partner stops. Thank you! OSS! → Seu parceiro para. Obrigado! OSS!
+- [ ] **retry-end** (retry ending): Oops! Say: wait, I am tired. Try again. → Ops! Diga: espera, estou cansado. Tente de novo.
+
+### Exercises
+
+- [ ] ex-white-communication-c1: O que a pessoa diz na primeira página?  Options: I don't understand / Wait / It hurts  Answer: I don't understand  Explanation: A primeira página diz: "I don't understand."
+- [ ] ex-white-communication-c2: Na história, como a pessoa se sente na página 3?  Options: OK / Tired / Help  Answer: Tired  Explanation: Ela diz: "I am tired."
+- [ ] ex-white-communication-v1: Como se diz "ajuda" em inglês?  Options: Wait / Help / Tired  Answer: Help  Explanation: "Ajuda" em inglês é "Help".
+- [ ] ex-white-communication-v2: Como se diz "nós" em inglês?  Options: We / You / OK  Answer: We  Explanation: "Nós" em inglês é "We".
+
+### Games
+
+- [ ] sb-communication-1: Como se diz "Eu estou cansado" em inglês?  Answer: I am tired
+- [ ] mp-communication-1: Ligue cada frase à sua tradução.  Pairs: I don't understand = Não entendo; Help = Ajuda; Wait = Espera; Tired = Cansado; OK = Tudo bem; It hurts = Dói; You = Você; We = Nós
