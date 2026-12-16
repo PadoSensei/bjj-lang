@@ -4,7 +4,7 @@ import { render, act } from '@testing-library/react-native';
 import { flushAsync } from '../../test-utils/flushAsync';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { CourseProvider, useCourse } from '../../src/context/CourseContext';
-import { CourseDirection } from '../../src/components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../src/domain/direction';
 import { MOCK_COURSES } from '../../src/data/mockCourseData';
 import { MOCK_LESSONS } from '../../src/data/mockLessons';
 

@@ -4,9 +4,7 @@
 import React from 'react';
 import { Dimensions, StyleSheet, Text, type ViewStyle } from 'react-native';
 import { render } from '@testing-library/react-native';
-import { Button } from '../../src/components/ui/Button';
-import { CourseDirectionSelector } from '../../src/components/ui/CourseDirectionSelector';
-import { ScreenContainer } from '../../src/components/ui/ScreenContainer';
+import { Button, ScreenContainer } from '../../src/components/dojo';
 import { spacing } from '../../src/theme/tokens';
 
 const MIN_TOUCH_TARGET = 44;
@@ -16,14 +14,6 @@ describe('touch targets are at least 44 x 44 pt', () => {
     const { getByTestId } = render(<Button title="OK" size={size} onPress={() => {}} testID="btn" />);
     const flat = StyleSheet.flatten(getByTestId('btn').props.style);
     expect(flat.minHeight).toBeGreaterThanOrEqual(MIN_TOUCH_TARGET);
-  });
-
-  it('2. both direction selector options', () => {
-    const { getByTestId } = render(<CourseDirectionSelector activeDirection="pt-BR->en" onDirectionChange={() => {}} />);
-    ['pt-BR->en', 'en->pt-BR'].forEach((direction) => {
-      const flat = StyleSheet.flatten(getByTestId(`course-direction-selector-option-${direction}`).props.style);
-      expect(flat.minHeight).toBeGreaterThanOrEqual(MIN_TOUCH_TARGET);
-    });
   });
 });
 

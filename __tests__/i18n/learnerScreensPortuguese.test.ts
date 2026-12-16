@@ -21,8 +21,6 @@ const LEARNER_FILES = [
   'app/select-direction.tsx',
   'src/features/lesson/useLesson.ts',
   'src/features/lesson/components/LessonCompletionView.tsx',
-  'src/features/lesson/components/LessonHeader.tsx',
-  'src/features/lesson/components/LessonNotFoundView.tsx',
   'src/features/lesson/components/MultipleChoiceView.tsx',
   'src/features/lesson/components/TranslationRecallView.tsx',
   'src/features/lesson/components/VocabularyView.tsx',

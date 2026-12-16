@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { z } from 'zod';
-import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../domain/direction';
 
 export const PROGRESS_STORAGE_KEY = 'bjj_lang_completed_lessons_v1';
 

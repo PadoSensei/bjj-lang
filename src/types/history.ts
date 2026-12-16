@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CourseDirection } from '../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../domain/direction';
 import { ReviewOutcome } from './review';
 
 export interface ReviewHistoryEntry {

@@ -12,7 +12,7 @@
  */
 
 import { BeltType } from '../theme/tokens';
-import { CourseDirection } from '../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../domain/direction';
 import { parseCoursesFile } from './contentSchema';
 
 import _coursesRaw from '../../content/curriculum/courses.json';

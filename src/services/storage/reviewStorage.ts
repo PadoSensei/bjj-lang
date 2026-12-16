@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../domain/direction';
 import { VocabularyItem } from '../../types/lesson';
 import {
   DirectionReviewMap,

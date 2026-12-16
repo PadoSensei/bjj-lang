@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
-import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../domain/direction';
 import { MOCK_LESSONS } from '../../data/mockLessons';
 import { pt } from '../../i18n/pt';
 import {

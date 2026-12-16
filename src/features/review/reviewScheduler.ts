@@ -1,4 +1,4 @@
-import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../domain/direction';
 import type { EncounterSource } from '../../types/encounter';
 import { VocabularyItem } from '../../types/lesson';
 import { ReviewOutcome, ReviewRecord } from '../../types/review';

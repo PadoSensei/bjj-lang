@@ -1,6 +1,6 @@
 import { MOCK_COURSES, CourseData, LessonSummary } from '../../src/data/mockCourseData';
 import { MOCK_LESSONS } from '../../src/data/mockLessons';
-import { CourseDirection } from '../../src/components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../src/domain/direction';
 import { LessonData, Exercise, MultipleChoiceExercise, TranslationRecallExercise, VocabularyItem } from '../../src/types/lesson';
 
 export interface PublishedLessonRef {

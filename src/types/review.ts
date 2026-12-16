@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CourseDirection } from '../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../domain/direction';
 import { ENCOUNTER_SOURCES, EncounterSource } from './encounter';
 
 export type ReviewOutcome = 'remembered' | 'needs-practice';

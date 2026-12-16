@@ -7,7 +7,7 @@ import { MOCK_LESSONS } from '../../src/data/mockLessons';
 import * as registry from '../../src/content/registry';
 import { reviewStorage } from '../../src/services/storage/reviewStorage';
 import { encounterStorage } from '../../src/services/storage/encounterStorage';
-import type { CourseDirection } from '../../src/components/ui/CourseDirectionSelector';
+import type { CourseDirection } from '../../src/domain/direction';
 
 /**
  * Issue #39 (P1-3, ADR-009): vocabulary met in any mode is recorded once and

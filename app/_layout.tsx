@@ -5,8 +5,11 @@ import { Inter_400Regular, Inter_600SemiBold } from '@expo-google-fonts/inter';
 import { ShipporiMincho_600SemiBold } from '@expo-google-fonts/shippori-mincho';
 import { StatusBar } from 'expo-status-bar';
 import { CourseProvider } from '../src/context/CourseContext';
-import { colors } from '../src/theme/tokens';
 import { pt } from '../src/i18n/pt';
+
+// Dojo palette (tailwind.config.js is the source of truth): paper and ink.
+const PAPER = '#F6F2EA';
+const INK = '#1B1B1B';
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
@@ -20,18 +23,19 @@ export default function RootLayout() {
 
   return (
     <CourseProvider>
-      <StatusBar style="light" />
+      <StatusBar style="dark" />
       <Stack
         screenOptions={{
           headerStyle: {
-            backgroundColor: colors.background,
+            backgroundColor: PAPER,
           },
-          headerTintColor: colors.textPrimary,
+          headerShadowVisible: false,
+          headerTintColor: INK,
           headerTitleStyle: {
-            fontWeight: 'bold',
+            fontFamily: 'ShipporiMincho_600SemiBold',
           },
           contentStyle: {
-            backgroundColor: colors.background,
+            backgroundColor: PAPER,
           },
         }}
       >
@@ -64,6 +68,7 @@ export default function RootLayout() {
           options={{
             title: pt.nav.selectDirection,
             presentation: 'modal',
+            statusBarStyle: 'dark',
           }}
         />
         <Stack.Screen
