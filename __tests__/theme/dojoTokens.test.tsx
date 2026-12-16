@@ -2,7 +2,7 @@ import React from 'react';
 import { render } from '@testing-library/react-native';
 import * as Inter from '@expo-google-fonts/inter';
 import * as Shippori from '@expo-google-fonts/shippori-mincho';
-import { DojoTokenSheet } from '../../src/components/ui/DojoTokenSheet';
+import { DojoTokenSheet } from '../../src/components/dojo/DojoTokenSheet';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const config = require('../../tailwind.config.js');

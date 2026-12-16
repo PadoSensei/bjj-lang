@@ -11,7 +11,7 @@ import type { Story } from '../../src/domain/content/types';
 import { MOCK_LESSONS } from '../../src/data/mockLessons';
 import { useLesson, getFormattedExerciseData } from '../../src/features/lesson/useLesson';
 import { CourseProvider, useCourse } from '../../src/context/CourseContext';
-import { CourseDirection } from '../../src/components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../src/domain/direction';
 import { MultipleChoiceExercise, TranslationRecallExercise } from '../../src/types/lesson';
 import {
   getAllPublishedLessonSummaries,

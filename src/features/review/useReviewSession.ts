@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useCallback, useRef } from 'react';
-import { CourseDirection } from '../../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../../domain/direction';
 import { useCourse } from '../../context/CourseContext';
 import { getLexicalItem, getPortugueseHelp, toVocabularyItem } from '../../content/registry';
 import { VocabularyItem } from '../../types/lesson';

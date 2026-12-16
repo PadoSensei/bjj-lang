@@ -1,3 +1,9 @@
+/**
+ * Legacy tokens. The dojo look lives in tailwind.config.js (UI-11).
+ * What is still read from here: `spacing` (screen padding), `colors.belts` and `BeltType`
+ * (belt badge, content types), and the whole set by the owner-only /curriculum review page.
+ * The old dark palette is no longer used by any learner screen.
+ */
 export const colors = {
   // Backgrounds & Surfaces
   background: '#0F172A', // Dark slate background

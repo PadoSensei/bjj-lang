@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { CourseDirection } from '../components/ui/CourseDirectionSelector';
+import { CourseDirection } from '../domain/direction';
 import { CourseData, MOCK_COURSES } from '../data/mockCourseData';
 import { MOCK_LESSONS } from '../data/mockLessons';
 import { progressStorage, DirectionProgressMap } from '../services/storage/progressStorage';
