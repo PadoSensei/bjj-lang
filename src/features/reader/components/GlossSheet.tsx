@@ -1,10 +1,9 @@
 import React from 'react';
-import { Modal, Pressable, StyleSheet, View } from 'react-native';
+import { Modal, Pressable, View } from 'react-native';
 import { getLexicalItem, getPortugueseHelp, toVocabularyItem } from '../../../content/registry';
-import { Button } from '../../../components/ui/Button';
-import { ContextualVocabularyView } from '../../vocabulary/components/ContextualVocabularyView';
+import { Button } from '../../../components/dojo';
 import { pt } from '../../../i18n/pt';
-import { colors, radii, spacing } from '../../../theme/tokens';
+import { GlossContent } from './GlossContent';
 
 export interface GlossSheetProps {
   /** The item to explain, or null when the sheet is closed. */
@@ -23,41 +22,21 @@ export const GlossSheet: React.FC<GlossSheetProps> = ({ itemId, onClose }) => {
   return (
     <Modal visible={!!item} transparent animationType="slide" onRequestClose={onClose}>
       <Pressable
-        style={styles.backdrop}
+        className="flex-1 bg-black/50"
         onPress={onClose}
         accessibilityRole="button"
         accessibilityLabel={pt.reader.gloss.closeA11y}
       />
       {item ? (
-        <View style={styles.sheet} testID="gloss-sheet" accessibilityViewIsModal>
-          <ContextualVocabularyView
-            vocab={toVocabularyItem(item)}
-            direction="en->pt-BR"
-            explanation={help}
-            explanationLabel={pt.reader.gloss.meaningLabel}
-            showContextExplanation={!!help}
-            testID="gloss-vocab"
-          />
+        <View
+          className="gap-4 rounded-t-md border-t border-line bg-paper p-5 pb-8"
+          testID="gloss-sheet"
+          accessibilityViewIsModal
+        >
+          <GlossContent vocab={toVocabularyItem(item)} explanation={help} testID="gloss-vocab" />
           <Button title={pt.reader.gloss.close} variant="secondary" onPress={onClose} testID="gloss-close-btn" />
         </View>
       ) : null}
     </Modal>
   );
 };
-
-const styles = StyleSheet.create({
-  backdrop: {
-    flex: 1,
-    backgroundColor: 'rgba(0, 0, 0, 0.5)',
-  },
-  sheet: {
-    gap: spacing.md,
-    padding: spacing.lg,
-    paddingBottom: spacing.xl,
-    backgroundColor: colors.background,
-    borderTopLeftRadius: radii.lg,
-    borderTopRightRadius: radii.lg,
-    borderTopWidth: 1,
-    borderColor: colors.surfaceBorder,
-  },
-});

@@ -2,6 +2,7 @@
  * HomeScreen White Belt path: one card per content pack (#82 / P2.5-7).
  */
 import React from 'react';
+import { StyleSheet } from 'react-native';
 import { render, fireEvent, waitFor } from '@testing-library/react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import HomeScreen from '../../app/index';
@@ -127,5 +128,14 @@ describe('HomeScreen — White Belt path (#82)', () => {
     const { getByText, getByTestId } = renderHome();
     ['01', '02', '03', '04', '05', '06'].forEach((n) => expect(getByText(n)).toBeTruthy());
     PACK_IDS.forEach((id) => expect(getByTestId(`path-pack-bar-${id}-fill`)).toBeTruthy());
+  });
+
+  it('10. the four mode tiles fill the row in two equal columns (UI-6)', () => {
+    const { getByTestId } = renderHome();
+    ['reader', 'games', 'adventure', 'review'].forEach((id) => {
+      const style = StyleSheet.flatten(getByTestId(`hub-tile-${id}`).props.style);
+      expect(style.flexBasis).toBe('48%');
+      expect(style.flexGrow).toBe(1);
+    });
   });
 });

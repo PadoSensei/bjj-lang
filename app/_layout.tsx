@@ -45,6 +45,13 @@ export default function RootLayout() {
           }}
         />
         <Stack.Screen
+          name="design"
+          options={{
+            // Token and component preview at /design; not linked from the learner app.
+            headerShown: false,
+          }}
+        />
+        <Stack.Screen
           name="curriculum"
           options={{
             // Editor tool at /curriculum; not linked from the learner app.
@@ -81,6 +88,9 @@ export default function RootLayout() {
           name="read/[storyId]"
           options={{
             title: pt.nav.reader,
+            // The reader has its own header (close button, title, progress) on light paper.
+            headerShown: false,
+            statusBarStyle: 'dark',
           }}
         />
       </Stack>
