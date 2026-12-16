@@ -1,19 +1,17 @@
 import React from 'react';
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ScreenContainer } from '../../src/components/ui/ScreenContainer';
+import { NotFoundCard, ScreenContainer, ScreenHeader } from '../../src/components/dojo';
 import { useCourse } from '../../src/context/CourseContext';
 import { useLesson } from '../../src/features/lesson/useLesson';
 import {
-  LessonHeader,
   VocabularyView,
   MultipleChoiceView,
   TranslationRecallView,
   LessonCompletionView,
-  LessonNotFoundView,
 } from '../../src/features/lesson/components';
 import { MultipleChoiceExercise, TranslationRecallExercise } from '../../src/types/lesson';
-import { spacing } from '../../src/theme/tokens';
+import { pt } from '../../src/i18n/pt';
 
 export default function LessonScreen() {
   const router = useRouter();
@@ -37,7 +35,10 @@ export default function LessonScreen() {
   if (!lessonState.lesson) {
     return (
       <ScreenContainer testID="lesson-screen-not-found">
-        <LessonNotFoundView lessonId={id} onReturnToCourse={handleReturnToCourse} />
+        <NotFoundCard
+          onReturnToCourse={handleReturnToCourse}
+          copy={{ badge: pt.lesson.notFound.badge, title: pt.lesson.notFound.title, body: pt.lesson.notFound.body(id) }}
+        />
       </ScreenContainer>
     );
   }
@@ -54,15 +55,15 @@ export default function LessonScreen() {
 
   return (
     <ScreenContainer testID="lesson-screen">
-      <View style={styles.container}>
-        <LessonHeader
+      <View className="flex-1">
+        <ScreenHeader
           title={localizedTitle}
           progressText={lessonState.progressText}
           progressValue={lessonState.progressValue}
           onClose={handleReturnToCourse}
         />
 
-        <View style={styles.content}>
+        <View className="mt-1 flex-1">
           {lessonState.step === 'vocabulary' && (
             <VocabularyView
               objective={localizedObjective}
@@ -112,13 +113,3 @@ export default function LessonScreen() {
     </ScreenContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  content: {
-    flex: 1,
-    marginTop: spacing.xs,
-  },
-});
