@@ -1,12 +1,13 @@
 import React from 'react';
-import { StyleSheet, Text, View, Pressable, ScrollView, ViewStyle } from 'react-native';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
+import { Text, View, Pressable, ScrollView } from 'react-native';
+import { Button, Card } from '../../../components/dojo';
 import { FormattedExerciseData } from '../useLesson';
 import { MultipleChoiceExercise } from '../../../types/lesson';
-import { colors, spacing, typography } from '../../../theme/tokens';
 import { pt } from '../../../i18n/pt';
 import { ContextualVocabularyView } from '../../vocabulary/components/ContextualVocabularyView';
+
+/** Options are at least 52dp tall. */
+const OPTION_STYLE = { minHeight: 52 } as const;
 
 export interface MultipleChoiceViewProps {
   exercise: MultipleChoiceExercise;
@@ -32,33 +33,29 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
     isSubmitted && selectedOptionIndex === exercise.correctIndex;
 
   return (
-    <ScrollView
-      contentContainerStyle={styles.container}
-      testID="multiple-choice-view"
-      showsVerticalScrollIndicator={false}
-    >
-      <Card style={styles.promptCard} testID="mc-prompt-card">
-        <Text style={styles.badgeText}>{pt.lesson.multipleChoice.badge}</Text>
-        <Text style={styles.promptText} testID="mc-prompt-text">
+    <ScrollView contentContainerClassName="gap-4 py-2" testID="multiple-choice-view" showsVerticalScrollIndicator={false}>
+      <Card className="gap-2 p-5" testID="mc-prompt-card">
+        <Text className="font-body-semibold text-body-sm uppercase tracking-widest text-vermilion">{pt.lesson.multipleChoice.badge}</Text>
+        <Text className="font-heading text-h2 text-ink" testID="mc-prompt-text">
           {formatted.promptText}
         </Text>
       </Card>
 
-      <View style={styles.optionsList}>
+      <View className="gap-3">
         {options.map((optionText, idx) => {
           const isSelected = selectedOptionIndex === idx;
-          const cardStyles: ViewStyle[] = [styles.optionCard];
+          const isCorrectOption = isSubmitted && idx === exercise.correctIndex;
+          const isWrongPick = isSubmitted && isSelected && !isCorrectOption;
 
-          if (isSubmitted) {
-            if (idx === exercise.correctIndex) {
-              cardStyles.push(styles.correctOptionCard);
-            } else if (isSelected) {
-              cardStyles.push(styles.incorrectOptionCard);
-            } else {
-              cardStyles.push(styles.disabledOptionCard);
-            }
-          } else if (isSelected) {
-            cardStyles.push(styles.selectedOptionCard);
+          // State is shown by border weight, a filled tile and the ✓ / ✕ words, never by colour alone.
+          let tile = 'border-line bg-panel active:bg-line';
+          let text = 'text-ink';
+          if (isCorrectOption) tile = 'border-2 border-success bg-panel';
+          else if (isWrongPick) tile = 'border-2 border-vermilion bg-panel';
+          else if (isSubmitted) tile = 'border-line bg-panel opacity-50';
+          else if (isSelected) {
+            tile = 'border-ink bg-ink';
+            text = 'text-paper';
           }
 
           return (
@@ -70,17 +67,15 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
               accessibilityState={{ selected: isSelected, disabled: isSubmitted }}
               accessibilityLabel={pt.lesson.multipleChoice.optionA11y(idx + 1, optionText)}
               testID={`mc-option-${idx}`}
-              style={({ pressed }) => [
-                ...cardStyles,
-                pressed && !isSubmitted ? styles.pressedCard : null,
-              ]}
+              className={`flex-row items-center gap-3 rounded-sm border px-4 py-3 ${tile}`}
+              style={OPTION_STYLE}
             >
-              <Text style={styles.optionIndex}>{String.fromCharCode(65 + idx)}</Text>
-              <Text style={styles.optionText}>{optionText}</Text>
-              {isSubmitted && idx === exercise.correctIndex ? (
-                <Text style={styles.feedbackBadgeText}>{pt.lesson.multipleChoice.optionCorrect}</Text>
-              ) : isSubmitted && isSelected ? (
-                <Text style={styles.feedbackBadgeTextErr}>{pt.lesson.multipleChoice.optionIncorrect}</Text>
+              <Text className={`font-body-semibold text-body ${text}`}>{String.fromCharCode(65 + idx)}</Text>
+              <Text className={`flex-1 font-body text-body-lg ${text}`}>{optionText}</Text>
+              {isCorrectOption ? (
+                <Text className="font-body-semibold text-body-sm text-success">{pt.lesson.multipleChoice.optionCorrect}</Text>
+              ) : isWrongPick ? (
+                <Text className="font-body-semibold text-body-sm text-vermilion">{pt.lesson.multipleChoice.optionIncorrect}</Text>
               ) : null}
             </Pressable>
           );
@@ -88,37 +83,22 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
       </View>
 
       {isSubmitted ? (
-        <Card
-          style={[styles.feedbackCard, isCorrect ? styles.feedbackCardSuccess : styles.feedbackCardError]}
-          testID="mc-feedback-card"
-        >
-          <Text
-            style={[styles.feedbackTitle, isCorrect ? styles.feedbackTitleSuccess : styles.feedbackTitleError]}
-            testID="mc-feedback-title"
-          >
+        <Card className="gap-3 p-4" testID="mc-feedback-card">
+          <Text className={`font-heading text-h3 ${isCorrect ? 'text-success' : 'text-vermilion'}`} testID="mc-feedback-title">
             {isCorrect ? pt.lesson.multipleChoice.feedbackCorrect : pt.lesson.multipleChoice.feedbackIncorrect}
           </Text>
           {!isCorrect ? (
-            <Text style={styles.correctAnswerDisclosure}>
+            <Text className="font-body-semibold text-body text-ink">
               {pt.lesson.multipleChoice.correctAnswer(options[exercise.correctIndex])}
             </Text>
           ) : null}
           {formatted.explanationText ? (
-            <Text style={styles.explanationText}>{formatted.explanationText}</Text>
+            <Text className="font-body text-body text-ink-muted">{formatted.explanationText}</Text>
           ) : null}
           {formatted.matchedVocab ? (
-            <ContextualVocabularyView
-              vocab={formatted.matchedVocab}
-              showTermHeader={false}
-              testID="mc-contextual-vocab"
-            />
+            <ContextualVocabularyView vocab={formatted.matchedVocab} showTermHeader={false} testID="mc-contextual-vocab" />
           ) : null}
-          <Button
-            title={pt.common.continue}
-            variant="primary"
-            onPress={onNext}
-            testID="mc-continue-btn"
-          />
+          <Button title={pt.common.continue} variant="primary" onPress={onNext} testID="mc-continue-btn" />
         </Card>
       ) : (
         <Button
@@ -132,111 +112,3 @@ export const MultipleChoiceView: React.FC<MultipleChoiceViewProps> = ({
     </ScrollView>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    gap: spacing.md,
-    paddingVertical: spacing.sm,
-  },
-  promptCard: {
-    gap: spacing.xs,
-  },
-  badgeText: {
-    color: colors.primary,
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.bold,
-    textTransform: 'uppercase',
-  },
-  promptText: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.lg,
-    fontWeight: typography.fontWeight.semibold,
-    lineHeight: 26,
-  },
-  optionsList: {
-    gap: spacing.sm,
-  },
-  optionCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.md,
-    minHeight: 52,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    backgroundColor: colors.surface,
-    borderColor: colors.surfaceBorder,
-    borderWidth: 1.5,
-    borderRadius: 12,
-  },
-  selectedOptionCard: {
-    borderColor: colors.primary,
-    backgroundColor: colors.surfaceHover,
-  },
-  correctOptionCard: {
-    borderColor: colors.success,
-    backgroundColor: colors.surfaceHover,
-  },
-  incorrectOptionCard: {
-    borderColor: colors.error,
-    backgroundColor: colors.surfaceHover,
-  },
-  disabledOptionCard: {
-    opacity: 0.5,
-  },
-  pressedCard: {
-    opacity: 0.8,
-  },
-  optionIndex: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    fontWeight: typography.fontWeight.bold,
-  },
-  optionText: {
-    flex: 1,
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.md,
-  },
-  feedbackBadgeText: {
-    color: colors.success,
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.bold,
-  },
-  feedbackBadgeTextErr: {
-    color: colors.error,
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.bold,
-  },
-  feedbackCard: {
-    gap: spacing.xs,
-    padding: spacing.md,
-  },
-  feedbackCardSuccess: {
-    borderColor: colors.success,
-    backgroundColor: colors.surfaceHover,
-  },
-  feedbackCardError: {
-    borderColor: colors.error,
-    backgroundColor: colors.surfaceHover,
-  },
-  feedbackTitle: {
-    fontSize: typography.fontSize.md,
-    fontWeight: typography.fontWeight.bold,
-  },
-  feedbackTitleSuccess: {
-    color: colors.success,
-  },
-  feedbackTitleError: {
-    color: colors.error,
-  },
-  correctAnswerDisclosure: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.sm,
-    fontWeight: typography.fontWeight.semibold,
-  },
-  explanationText: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.xs,
-    lineHeight: 18,
-    marginBottom: spacing.xs,
-  },
-});

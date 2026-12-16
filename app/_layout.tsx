@@ -69,7 +69,9 @@ export default function RootLayout() {
         <Stack.Screen
           name="lesson/[id]"
           options={{
-            title: pt.nav.lesson,
+            // The lesson screen has its own header (close button, title, progress) on light paper.
+            headerShown: false,
+            statusBarStyle: 'dark',
           }}
         />
         <Stack.Screen
