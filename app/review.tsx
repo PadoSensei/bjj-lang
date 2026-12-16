@@ -1,10 +1,9 @@
 import React, { useMemo } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 import { useRouter } from 'expo-router';
-import { ScreenContainer } from '../src/components/ui/ScreenContainer';
+import { ScreenContainer, ScreenHeader } from '../src/components/dojo';
 import { useCourse } from '../src/context/CourseContext';
 import { useReviewSession } from '../src/features/review/useReviewSession';
-import { LessonHeader } from '../src/features/lesson/components/LessonHeader';
 import {
   ReviewCard,
   ReviewEmptyView,
@@ -13,7 +12,6 @@ import {
   DeckToggle,
 } from '../src/features/review/components';
 import { getDueItems } from '../src/features/review/reviewScheduler';
-import { spacing } from '../src/theme/tokens';
 import { pt } from '../src/i18n/pt';
 
 export default function ReviewScreen() {
@@ -47,8 +45,8 @@ export default function ReviewScreen() {
 
   return (
     <ScreenContainer testID="review-screen">
-      <View style={styles.container}>
-        <LessonHeader
+      <View className="flex-1">
+        <ScreenHeader
           title={pt.review.title}
           progressText={progressText}
           progressValue={progressValue}
@@ -57,7 +55,7 @@ export default function ReviewScreen() {
 
         <DeckToggle selected={direction} dueCounts={dueCounts} onSelect={setDirection} />
 
-        <View style={styles.content}>
+        <View className="mt-1 flex-1">
           {!session.isInitialized && <ReviewLoadingView />}
 
           {session.isInitialized && session.totalSessionItems === 0 && (
@@ -90,13 +88,3 @@ export default function ReviewScreen() {
     </ScreenContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  content: {
-    flex: 1,
-    marginTop: spacing.xs,
-  },
-});
