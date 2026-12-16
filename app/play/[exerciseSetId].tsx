@@ -1,19 +1,15 @@
 /**
- * Games screen – sentence-builder exercise runner (#43).
+ * Games screen – exercise runner (#43), in the dojo style (UI-8).
  * Route: /play/:exerciseSetId
  */
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView } from 'react-native';
+import { View, Text, ScrollView } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ScreenContainer } from '../../src/components/ui/ScreenContainer';
-import { Button } from '../../src/components/ui/Button';
-import { Card } from '../../src/components/ui/Card';
-import { LessonHeader } from '../../src/features/lesson/components';
+import { Button, Card, ScreenContainer, ScreenHeader, Stamp } from '../../src/components/dojo';
 import { SentenceBuilderView } from '../../src/features/games/components/SentenceBuilderView';
 import { MatchingPairsView } from '../../src/features/games/components/MatchingPairsView';
 import { useExerciseSet } from '../../src/features/games/useExerciseSet';
 import { EXERCISE_SETS } from '../../src/data/exerciseSets';
-import { colors, spacing, typography } from '../../src/theme/tokens';
 
 export default function PlayScreen() {
   const router = useRouter();
@@ -33,9 +29,9 @@ export default function PlayScreen() {
   if (!exerciseSet) {
     return (
       <ScreenContainer testID="play-screen-not-found">
-        <Card style={styles.notFound}>
-          <Text style={styles.notFoundTitle}>Jogo não encontrado</Text>
-          <Text style={styles.notFoundBody}>
+        <Card className="m-4 items-center gap-4 p-6">
+          <Text className="text-center font-heading text-h2 text-ink">Jogo não encontrado</Text>
+          <Text className="text-center font-body text-body text-ink-muted">
             {`O jogo "${exerciseSetId}" não existe ou não está disponível.`}
           </Text>
           <Button title="Voltar ao curso" onPress={handleReturn} testID="play-not-found-btn" />
@@ -47,32 +43,20 @@ export default function PlayScreen() {
   if (game.step === 'completion') {
     return (
       <ScreenContainer testID="play-screen-completion">
-        <LessonHeader
-          title={exerciseSet.title.pt}
-          progressText="Jogo concluído"
-          progressValue={1}
-          onClose={handleReturn}
-        />
-        <ScrollView contentContainerStyle={styles.completionContainer} testID="play-completion">
-          <Card style={styles.completionCard}>
-            <Text style={styles.completionTitle}>Parabéns!</Text>
-            <Text style={styles.completionScore} testID="play-score">
+        <ScreenHeader title={exerciseSet.title.pt} progressText="Jogo concluído" progressValue={1} onClose={handleReturn} />
+        <ScrollView contentContainerClassName="grow gap-4 py-4" testID="play-completion">
+          <Card className="items-center gap-2 p-6">
+            <Stamp accessibilityLabel="Jogo concluído" testID="play-complete-stamp" />
+            <Text className="font-heading text-h2 text-ink">Parabéns!</Text>
+            <Text className="font-heading text-[48px] leading-[56px] text-ink" testID="play-score">
               {game.score}%
             </Text>
-            <Text style={styles.completionFraction}>
+            <Text className="font-body text-body text-ink-muted">
               {`${game.results.filter((r) => r.isCorrect).length} de ${game.totalExercises} corretas`}
             </Text>
           </Card>
-          <Button
-            title="Jogar de novo"
-            onPress={game.retry}
-            testID="play-retry-btn"
-          />
-          <Button
-            title="Voltar ao curso"
-            onPress={handleReturn}
-            testID="play-return-btn"
-          />
+          <Button title="Jogar de novo" variant="secondary" onPress={game.retry} testID="play-retry-btn" />
+          <Button title="Voltar ao curso" onPress={handleReturn} testID="play-return-btn" />
         </ScrollView>
       </ScreenContainer>
     );
@@ -80,19 +64,14 @@ export default function PlayScreen() {
 
   return (
     <ScreenContainer testID="play-screen">
-      <LessonHeader
+      <ScreenHeader
         title={exerciseSet.title.pt}
         progressText={game.progressText}
-        progressValue={
-          game.totalExercises > 0 ? game.currentIndex / game.totalExercises : 0
-        }
+        progressValue={game.totalExercises > 0 ? game.currentIndex / game.totalExercises : 0}
         onClose={handleReturn}
       />
       {game.currentExerciseRaw?.type === 'matching-pairs' ? (
-        <MatchingPairsView
-          exercise={game.currentExerciseRaw}
-          onComplete={game.completeMatchingPairs}
-        />
+        <MatchingPairsView exercise={game.currentExerciseRaw} onComplete={game.completeMatchingPairs} />
       ) : game.currentExercise ? (
         <SentenceBuilderView
           exercise={game.currentExercise}
@@ -108,63 +87,10 @@ export default function PlayScreen() {
           onNext={game.next}
         />
       ) : (
-        <View style={styles.empty}>
-          <Text style={styles.emptyText}>Nenhum exercício disponível.</Text>
+        <View className="flex-1 items-center justify-center">
+          <Text className="font-body text-body-lg text-ink-muted">Nenhum exercício disponível.</Text>
         </View>
       )}
     </ScreenContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  notFound: {
-    margin: spacing.lg,
-    padding: spacing.lg,
-    gap: spacing.md,
-    alignItems: 'center',
-  },
-  notFoundTitle: {
-    fontSize: typography.fontSize.lg,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.textPrimary,
-    textAlign: 'center',
-  },
-  notFoundBody: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-  completionContainer: {
-    flexGrow: 1,
-    padding: spacing.lg,
-    gap: spacing.md,
-  },
-  completionCard: {
-    padding: spacing.xxl,
-    alignItems: 'center',
-    gap: spacing.sm,
-  },
-  completionTitle: {
-    fontSize: typography.fontSize.xl,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.textPrimary,
-  },
-  completionScore: {
-    fontSize: typography.fontSize.title,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.primary,
-  },
-  completionFraction: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textSecondary,
-  },
-  empty: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  emptyText: {
-    fontSize: typography.fontSize.md,
-    color: colors.textSecondary,
-  },
-});

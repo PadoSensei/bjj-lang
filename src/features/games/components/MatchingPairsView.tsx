@@ -3,21 +3,16 @@
  *
  * Layout: two shuffled columns (left = English, right = Portuguese).
  * - Tap a left tile to select it; tap a right tile to attempt the match.
- * - Correct match: both tiles go green and lock.
- * - Incorrect match: both tiles flash red then deselect.
+ * - Correct match: both tiles get a green outline and a check mark, and lock.
+ * - Incorrect match: both tiles flash red with a cross, then deselect.
+ * - Dojo style (UI-8): the selected tile is filled with ink; marks as well as colour show state.
  * - All pairs matched → onComplete fires with isCorrect: true.
  * - Minimum touch target: 44 × 44 pt (enforced via minHeight/minWidth).
  * - No third-party libraries; no drag-and-drop.
  */
 import React, { useState, useMemo, useCallback } from 'react';
-import {
-  View,
-  Text,
-  Pressable,
-  StyleSheet,
-  ScrollView,
-} from 'react-native';
-import { colors, spacing, typography, radii } from '../../../theme/tokens';
+import { View, Text, Pressable, ScrollView } from 'react-native';
+import { cn } from '../../../components/dojo/cn';
 import type { MatchingPairsExercise, MatchingPairsResult } from '../../../types/games';
 
 /** Shuffle array (Fisher-Yates). Pure – does not mutate input. */
@@ -106,33 +101,35 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
     [selectedLeft, matchedCount, exercise, onComplete, tileStates]
   );
 
-  const tileStyle = (state: TileState, isSelected: boolean) => {
-    const base = [styles.tile];
-    if (state === 'matched') return [...base, styles.tileMatched];
-    if (state === 'mismatch') return [...base, styles.tileMismatch];
-    if (isSelected) return [...base, styles.tileSelected];
-    return base;
-  };
+  const tileClass = (state: TileState, isSelected: boolean) =>
+    cn(
+      'flex-row items-center justify-center gap-1 rounded-sm border px-2 py-2',
+      state === 'matched' && 'border-success bg-panel',
+      state === 'mismatch' && 'border-vermilion bg-panel',
+      state === 'idle' && isSelected && 'border-ink bg-ink',
+      state === 'idle' && !isSelected && 'border-line bg-panel active:bg-line'
+    );
 
-  const tileTextStyle = (state: TileState, isSelected: boolean) => {
-    if (state === 'matched') return styles.tileTextMatched;
-    if (state === 'mismatch') return styles.tileTextMismatch;
-    if (isSelected) return styles.tileTextSelected;
-    return styles.tileText;
-  };
+  const tileTextClass = (state: TileState, isSelected: boolean) =>
+    cn(
+      'text-center text-body',
+      state === 'matched' && 'font-body-semibold text-success',
+      state === 'mismatch' && 'font-body-semibold text-vermilion',
+      state === 'idle' && isSelected && 'font-body-semibold text-paper',
+      state === 'idle' && !isSelected && 'font-body text-ink'
+    );
+
+  const tileMark = (state: TileState) => (state === 'matched' ? '✓' : state === 'mismatch' ? '✕' : null);
 
   return (
-    <ScrollView
-      contentContainerStyle={styles.container}
-      testID="matching-pairs-view"
-    >
-      <Text style={styles.prompt} testID="matching-pairs-prompt">
+    <ScrollView contentContainerClassName="grow gap-6 py-2" testID="matching-pairs-view">
+      <Text className="text-center font-body-semibold text-body-lg text-ink" testID="matching-pairs-prompt">
         {exercise.prompt.pt}
       </Text>
 
-      <View style={styles.columns} testID="matching-pairs-columns">
+      <View className="flex-row gap-2" testID="matching-pairs-columns">
         {/* Left column */}
-        <View style={styles.column} testID="matching-pairs-left-column">
+        <View className="flex-1 gap-2" testID="matching-pairs-left-column">
           {leftOrder.map((pairIndex) => {
             const state = getState('L', pairIndex);
             const isSelected = selectedLeft === pairIndex;
@@ -141,13 +138,15 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
                 key={tileKey('L', pairIndex)}
                 testID={`matching-left-${pairIndex}`}
                 onPress={() => handleLeftPress(pairIndex)}
-                style={tileStyle(state, isSelected)}
+                className={tileClass(state, isSelected)}
+                style={TILE_STYLE}
                 disabled={state === 'matched'}
                 accessibilityRole="button"
                 accessibilityLabel={exercise.pairs[pairIndex].left}
                 accessibilityState={{ selected: isSelected, disabled: state === 'matched' }}
               >
-                <Text style={tileTextStyle(state, isSelected)}>
+                {tileMark(state) ? <Text className={tileTextClass(state, isSelected)}>{tileMark(state)}</Text> : null}
+                <Text className={tileTextClass(state, isSelected)}>
                   {exercise.pairs[pairIndex].left}
                 </Text>
               </Pressable>
@@ -156,7 +155,7 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
         </View>
 
         {/* Right column */}
-        <View style={styles.column} testID="matching-pairs-right-column">
+        <View className="flex-1 gap-2" testID="matching-pairs-right-column">
           {rightOrder.map((pairIndex) => {
             const state = getState('R', pairIndex);
             return (
@@ -164,13 +163,15 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
                 key={tileKey('R', pairIndex)}
                 testID={`matching-right-${pairIndex}`}
                 onPress={() => handleRightPress(pairIndex)}
-                style={tileStyle(state, false)}
+                className={tileClass(state, false)}
+                style={TILE_STYLE}
                 disabled={state === 'matched'}
                 accessibilityRole="button"
                 accessibilityLabel={exercise.pairs[pairIndex].right}
                 accessibilityState={{ disabled: state === 'matched' }}
               >
-                <Text style={tileTextStyle(state, false)}>
+                {tileMark(state) ? <Text className={tileTextClass(state, false)}>{tileMark(state)}</Text> : null}
+                <Text className={tileTextClass(state, false)}>
                   {exercise.pairs[pairIndex].right}
                 </Text>
               </Pressable>
@@ -182,73 +183,5 @@ export function MatchingPairsView({ exercise, onComplete }: Props) {
   );
 }
 
-const TILE_MIN = 44;
-
-const styles = StyleSheet.create({
-  container: {
-    flexGrow: 1,
-    padding: spacing.lg,
-    gap: spacing.lg,
-  },
-  prompt: {
-    fontSize: typography.fontSize.md,
-    fontWeight: typography.fontWeight.medium,
-    color: colors.textPrimary,
-    textAlign: 'center',
-  },
-  columns: {
-    flexDirection: 'row',
-    gap: spacing.sm,
-  },
-  column: {
-    flex: 1,
-    gap: spacing.sm,
-  },
-  tile: {
-    minHeight: TILE_MIN,
-    minWidth: TILE_MIN,
-    borderRadius: radii.md,
-    borderWidth: 1.5,
-    borderColor: colors.surfaceBorder,
-    backgroundColor: colors.surface,
-    paddingHorizontal: spacing.sm,
-    paddingVertical: spacing.sm,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  tileSelected: {
-    borderColor: colors.primary,
-    backgroundColor: colors.primary + '22',
-  },
-  tileMatched: {
-    borderColor: colors.success,
-    backgroundColor: colors.success + '22',
-  },
-  tileMismatch: {
-    borderColor: colors.error,
-    backgroundColor: colors.error + '22',
-  },
-  tileText: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textPrimary,
-    textAlign: 'center',
-  },
-  tileTextSelected: {
-    fontSize: typography.fontSize.sm,
-    color: colors.primary,
-    fontWeight: typography.fontWeight.medium,
-    textAlign: 'center',
-  },
-  tileTextMatched: {
-    fontSize: typography.fontSize.sm,
-    color: colors.success,
-    fontWeight: typography.fontWeight.medium,
-    textAlign: 'center',
-  },
-  tileTextMismatch: {
-    fontSize: typography.fontSize.sm,
-    color: colors.error,
-    fontWeight: typography.fontWeight.medium,
-    textAlign: 'center',
-  },
-});
+/** Tiles keep a 44dp touch target. */
+const TILE_STYLE = { minHeight: 44, minWidth: 44 } as const;
