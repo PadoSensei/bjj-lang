@@ -1,11 +1,23 @@
 import '../global.css';
 import { Stack } from 'expo-router';
+import { useFonts } from 'expo-font';
+import { Inter_400Regular, Inter_600SemiBold } from '@expo-google-fonts/inter';
+import { ShipporiMincho_600SemiBold } from '@expo-google-fonts/shippori-mincho';
 import { StatusBar } from 'expo-status-bar';
 import { CourseProvider } from '../src/context/CourseContext';
 import { colors } from '../src/theme/tokens';
 import { pt } from '../src/i18n/pt';
 
 export default function RootLayout() {
+  const [fontsLoaded, fontError] = useFonts({
+    ShipporiMincho_600SemiBold,
+    Inter_400Regular,
+    Inter_600SemiBold,
+  });
+
+  // Wait for the fonts, but never block the app if they fail to load.
+  if (!fontsLoaded && !fontError) return null;
+
   return (
     <CourseProvider>
       <StatusBar style="light" />
