@@ -49,5 +49,7 @@ describe('DojoTokenSheet', () => {
     );
     expect(getByText('Eu não entendo. Ajuda, por favor!')).toBeTruthy();
     expect(getByText('Ação · Revisão · Dói')).toBeTruthy();
+    expect(getByText('Começar')).toBeTruthy();
+    expect(getByText('Cumprimentos')).toBeTruthy();
   });
 });
