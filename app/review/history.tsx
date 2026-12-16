@@ -1,12 +1,10 @@
 import React, { useMemo } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 import { useRouter } from 'expo-router';
-import { ScreenContainer } from '../../src/components/ui/ScreenContainer';
+import { ScreenContainer, ScreenHeader } from '../../src/components/dojo';
 import { useCourse } from '../../src/context/CourseContext';
-import { LessonHeader } from '../../src/features/lesson/components/LessonHeader';
 import { ReviewHistoryView } from '../../src/features/review/components/ReviewHistoryView';
 import { DeckToggle } from '../../src/features/review/components/DeckToggle';
-import { spacing } from '../../src/theme/tokens';
 import { pt } from '../../src/i18n/pt';
 
 export default function ReviewHistoryScreen() {
@@ -30,8 +28,8 @@ export default function ReviewHistoryScreen() {
 
   return (
     <ScreenContainer testID="review-history-screen">
-      <View style={styles.container}>
-        <LessonHeader
+      <View className="flex-1">
+        <ScreenHeader
           title={pt.history.title}
           progressText={pt.history.attempts(activeHistory.length)}
           progressValue={1}
@@ -45,7 +43,7 @@ export default function ReviewHistoryScreen() {
           countLabel={pt.decks.attemptsCountLabel}
         />
 
-        <View style={styles.content}>
+        <View className="mt-1 flex-1">
           <ReviewHistoryView
             historyEntries={activeHistory}
             direction={direction}
@@ -56,13 +54,3 @@ export default function ReviewHistoryScreen() {
     </ScreenContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  content: {
-    flex: 1,
-    marginTop: spacing.xs,
-  },
-});
