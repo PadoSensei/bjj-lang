@@ -46,6 +46,8 @@ export interface DojoButtonProps extends Omit<PressableProps, 'style' | 'childre
   size?: DojoButtonSize;
   loading?: boolean;
   disabled?: boolean;
+  /** Extra layout classes, for example `flex-1`. */
+  className?: string;
   testID?: string;
 }
 
@@ -56,6 +58,7 @@ export const Button: React.FC<DojoButtonProps> = ({
   size = 'md',
   loading = false,
   disabled = false,
+  className,
   testID,
   ...pressableProps
 }) => {
@@ -67,7 +70,7 @@ export const Button: React.FC<DojoButtonProps> = ({
       disabled={!isInteractive}
       accessibilityRole="button"
       accessibilityState={{ disabled: !isInteractive, busy: loading }}
-      className={buttonClassName(variant, size, disabled)}
+      className={cn(buttonClassName(variant, size, disabled), className)}
       style={{ minHeight: BUTTON_MIN_HEIGHT[size] }}
       {...pressableProps}
     >

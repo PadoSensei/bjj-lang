@@ -40,6 +40,8 @@ export default function RootLayout() {
           options={{
             title: 'BJJ_Lang',
             headerShown: false,
+            // The hub is on light paper, so its status bar icons must be dark.
+            statusBarStyle: 'dark',
           }}
         />
         <Stack.Screen

@@ -109,4 +109,23 @@ describe('HomeScreen — White Belt path (#82)', () => {
     );
     expect(getByTestId('path-pack-start-white-body')).toHaveTextContent('Começar');
   });
+
+  it('8. a finished pack gets a "Pacote concluído" stamp; unfinished packs do not (UI-5)', async () => {
+    const greetings = getWhiteBeltPath().find((p) => p.packId === 'white-greetings')!;
+    const stored = Object.fromEntries(
+      greetings.wordIds.map((id) => [id, { firstSeenAt: 1, sources: ['reader'], lookups: 1 }])
+    );
+    await AsyncStorage.setItem(ENCOUNTER_STORAGE_KEY, JSON.stringify(stored));
+
+    const { getByTestId, queryByTestId } = renderHomeFromStorage();
+    await waitFor(() => expect(getByTestId('path-pack-stamp-white-greetings')).toBeTruthy());
+    expect(getByTestId('path-pack-stamp-white-greetings').props.accessibilityLabel).toBe('Pacote concluído');
+    expect(queryByTestId('path-pack-stamp-white-numbers')).toBeNull();
+  });
+
+  it('9. every card is numbered 01 to 06 and has a thin progress line (UI-5)', () => {
+    const { getByText, getByTestId } = renderHome();
+    ['01', '02', '03', '04', '05', '06'].forEach((n) => expect(getByText(n)).toBeTruthy());
+    PACK_IDS.forEach((id) => expect(getByTestId(`path-pack-bar-${id}-fill`)).toBeTruthy());
+  });
 });
