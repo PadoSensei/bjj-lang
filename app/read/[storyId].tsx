@@ -1,16 +1,12 @@
 import React from 'react';
-import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, ScrollView, Text, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ScreenContainer } from '../../src/components/ui/ScreenContainer';
-import { Card } from '../../src/components/ui/Card';
-import { Button } from '../../src/components/ui/Button';
-import { BeltBadge } from '../../src/components/ui/BeltBadge';
-import { LessonHeader, LessonNotFoundView } from '../../src/features/lesson/components';
+import { BeltBadge, Button, Card, NotFoundCard, ScreenContainer, ScreenHeader, Stamp } from '../../src/components/dojo';
 import { GlossSheet, StoryPage } from '../../src/features/reader/components';
 import { useStoryReader } from '../../src/features/reader/useStoryReader';
 import { pt } from '../../src/i18n/pt';
-import { colors, spacing, typography } from '../../src/theme/tokens';
 
+/** The story reader in the dojo style (UI-7). */
 export default function ReaderScreen() {
   const router = useRouter();
   const { storyId } = useLocalSearchParams<{ storyId: string }>();
@@ -27,7 +23,7 @@ export default function ReaderScreen() {
   if (!reader.story) {
     return (
       <ScreenContainer testID="reader-screen-not-found">
-        <LessonNotFoundView
+        <NotFoundCard
           testID="reader-not-found-view"
           onReturnToCourse={handleReturnToCourse}
           copy={{
@@ -45,8 +41,8 @@ export default function ReaderScreen() {
 
   return (
     <ScreenContainer testID="reader-screen">
-      <View style={styles.container}>
-        <LessonHeader
+      <View className="flex-1">
+        <ScreenHeader
           title={story.title.pt}
           progressText={reader.isReady ? pt.reader.page(reader.pageIndex + 1, reader.pageCount) : pt.reader.loading}
           progressValue={reader.isReady ? (reader.pageIndex + 1) / reader.pageCount : 0}
@@ -54,53 +50,59 @@ export default function ReaderScreen() {
         />
 
         {!reader.isReady ? (
-          <View style={styles.center} testID="reader-loading" accessibilityRole="progressbar" accessibilityLabel={pt.reader.loading}>
-            <ActivityIndicator size="large" color={colors.primary} />
+          <View
+            className="flex-1 justify-center py-8"
+            testID="reader-loading"
+            accessibilityRole="progressbar"
+            accessibilityLabel={pt.reader.loading}
+          >
+            <ActivityIndicator size="large" color="#1B1B1B" />
           </View>
         ) : reader.isFinished ? (
-          <View style={styles.center} testID="reader-completion-view">
-            <Card style={styles.completionCard}>
+          <View className="flex-1 justify-center py-8" testID="reader-completion-view">
+            <Card className="items-center gap-4 p-6">
+              <Stamp accessibilityLabel={pt.reader.complete.badge} testID="reader-complete-stamp" />
               <BeltBadge belt={story.belt} label={pt.reader.complete.badge} />
-              <Text style={styles.storyTitle}>{story.title.pt}</Text>
-              <Text style={styles.body}>{pt.reader.complete.body}</Text>
-              <View style={styles.actions}>
+              <Text className="text-center font-heading text-h2 text-ink">{story.title.pt}</Text>
+              <Text className="text-center font-body text-body text-ink-muted">{pt.reader.complete.body}</Text>
+              <View className="gap-2 self-stretch">
                 <Button title={pt.reader.complete.readAgain} variant="secondary" onPress={reader.readAgain} testID="reader-read-again-btn" />
                 <Button title={pt.common.returnToCourse} onPress={handleReturnToCourse} testID="reader-return-btn" />
               </View>
             </Card>
           </View>
         ) : (
-          <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
-            <Text style={styles.hint}>{pt.reader.tapHint}</Text>
+          <ScrollView contentContainerClassName="gap-4 py-2" showsVerticalScrollIndicator={false}>
+            <Text className="font-body text-body-sm text-ink-muted">{pt.reader.tapHint}</Text>
 
-            <Card style={styles.pageCard}>
+            <Card className="p-5">
               <StoryPage pageId={page.id} tokens={page.tokens} onTokenPress={reader.openGloss} />
             </Card>
 
             <Button
               title={reader.showTranslation ? pt.reader.hideTranslation : pt.reader.showTranslation}
-              variant="ghost"
+              variant="quiet"
               size="sm"
               onPress={reader.toggleTranslation}
               testID="reader-translation-toggle"
-              style={styles.translationToggle}
+              className="self-start"
             />
             {reader.showTranslation ? (
-              <Text style={styles.translation} testID="reader-translation">
+              <Text className="font-body text-body-lg italic text-ink-muted" testID="reader-translation">
                 {page.pt}
               </Text>
             ) : null}
 
-            <View style={styles.navRow}>
+            <View className="mt-2 flex-row gap-2">
               {!reader.isFirstPage ? (
-                <Button title={pt.reader.previous} variant="outline" onPress={reader.previous} testID="reader-previous-btn" style={styles.navButton} />
+                <Button title={pt.reader.previous} variant="secondary" onPress={reader.previous} testID="reader-previous-btn" className="flex-1" />
               ) : (
-                <View style={styles.navButton} />
+                <View className="flex-1" />
               )}
               {reader.isLastPage ? (
-                <Button title={pt.reader.finish} onPress={reader.finish} testID="reader-finish-btn" style={styles.navButton} />
+                <Button title={pt.reader.finish} onPress={reader.finish} testID="reader-finish-btn" className="flex-1" />
               ) : (
-                <Button title={pt.reader.next} onPress={reader.next} testID="reader-next-btn" style={styles.navButton} />
+                <Button title={pt.reader.next} onPress={reader.next} testID="reader-next-btn" className="flex-1" />
               )}
             </View>
           </ScrollView>
@@ -111,63 +113,3 @@ export default function ReaderScreen() {
     </ScreenContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  center: {
-    flex: 1,
-    justifyContent: 'center',
-    paddingVertical: spacing.xl,
-  },
-  content: {
-    gap: spacing.md,
-    paddingVertical: spacing.sm,
-  },
-  hint: {
-    color: colors.textMuted,
-    fontSize: typography.fontSize.xs,
-  },
-  pageCard: {
-    padding: spacing.lg,
-  },
-  translationToggle: {
-    alignSelf: 'flex-start',
-  },
-  translation: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.md,
-    fontStyle: 'italic',
-    lineHeight: 22,
-  },
-  navRow: {
-    flexDirection: 'row',
-    gap: spacing.sm,
-    marginTop: spacing.sm,
-  },
-  navButton: {
-    flex: 1,
-  },
-  completionCard: {
-    alignItems: 'center',
-    gap: spacing.md,
-    padding: spacing.xl,
-  },
-  storyTitle: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.xl,
-    fontWeight: typography.fontWeight.bold,
-    textAlign: 'center',
-  },
-  body: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    textAlign: 'center',
-    lineHeight: 20,
-  },
-  actions: {
-    alignSelf: 'stretch',
-    gap: spacing.sm,
-  },
-});

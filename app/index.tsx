@@ -3,8 +3,6 @@ import { ScrollView, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useCourse } from '../src/context/CourseContext';
 import { BeltBadge, Button, Card, ProgressBar, ScreenContainer, Stamp } from '../src/components/dojo';
-import { spacing } from '../src/theme/tokens';
-import { col } from '../src/theme/responsive';
 import { pt } from '../src/i18n/pt';
 import { getWhiteBeltPath, getPackProgress } from '../src/features/hub/whiteBeltPath';
 
@@ -41,6 +39,8 @@ const HUB_TILES = [
 ] as const;
 
 const WHITE_BELT_PATH = getWhiteBeltPath();
+
+const TILE_STYLE = { flexBasis: '48%', flexGrow: 1 } as const;
 
 const SECTION_TITLE = 'font-body-semibold text-body-sm uppercase tracking-widest text-ink-muted';
 
@@ -81,8 +81,8 @@ export default function HomeScreen() {
                   onPress={() => router.push(tile.route as Parameters<typeof router.push>[0])}
                   accessibilityLabel={pt.hub.tileA11y(tile.label, statusLabel)}
                   className="gap-1 p-4"
-                  // Two columns: col(1, 2, spacing.sm) = 1-of-2 columns with an 8dp gap.
-                  style={{ width: col(1, 2, spacing.sm) }}
+                  // Two columns that fill the row: each starts at 48% and grows into the 8dp gap.
+                  style={TILE_STYLE}
                 >
                   <View className="flex-row items-center justify-between">
                     <Text className="font-heading text-h3 text-ink" testID={`${tile.testID}-label`}>

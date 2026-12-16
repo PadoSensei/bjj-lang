@@ -1,7 +1,7 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { StoryToken } from '../../../domain/content/types';
-import { colors, spacing, typography } from '../../../theme/tokens';
+import { spacing } from '../../../theme/tokens';
 import { MIN_TOUCH_TARGET, TappableToken } from './TappableToken';
 
 export interface StoryPageProps {
@@ -42,7 +42,7 @@ export const StoryPage: React.FC<StoryPageProps> = ({ pageId, tokens, onTokenPre
               testID={`token-${pageId}-${index}`}
             />
           ) : (
-            <Text key={index} style={styles.word}>
+            <Text key={index} className="font-body text-[22px] text-ink">
               {token.text}
             </Text>
           )
@@ -65,9 +65,5 @@ const styles = StyleSheet.create({
   },
   spaced: {
     marginLeft: spacing.xs,
-  },
-  word: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.xl,
   },
 });
