@@ -198,6 +198,7 @@ export const pt = {
     packReview: 'Revisar',
     packPractice: 'Praticar',
     packAdventure: 'Aventura',
+    packDone: 'Pacote concluído',
     packA11y: (title: string, seen: number, total: number) =>
       `${title}: ${seen} de ${total} termos vistos`,
     tiles: {
