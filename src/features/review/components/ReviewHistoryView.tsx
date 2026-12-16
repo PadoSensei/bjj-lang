@@ -1,11 +1,9 @@
 import React from 'react';
-import { FlatList, StyleSheet, Text, View } from 'react-native';
-import { CourseDirection } from '../../../components/ui/CourseDirectionSelector';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
+import { FlatList, Text, View } from 'react-native';
+import type { CourseDirection } from '../../../domain/direction';
+import { Button, Card } from '../../../components/dojo';
 import { findVocabItemById } from '../useReviewSession';
 import { ReviewHistoryEntry } from '../../../types/history';
-import { colors, spacing, typography } from '../../../theme/tokens';
 import { pt } from '../../../i18n/pt';
 
 export interface ReviewHistoryViewProps {
@@ -50,43 +48,37 @@ export function ReviewHistoryItemRow({
   const isRemembered = entry.outcome === 'remembered';
 
   return (
-    <Card style={styles.historyCard} testID={`history-item-${entry.id}`}>
-      <View style={styles.cardHeader}>
-        <View style={styles.termContainer}>
-          <Text style={styles.promptTerm} testID={`history-prompt-term-${entry.id}`}>
+    <Card className="gap-1 p-4" testID={`history-item-${entry.id}`}>
+      <View className="flex-row items-start justify-between">
+        <View className="flex-1 gap-1 pr-3">
+          <Text className="font-body-semibold text-body-lg text-ink" testID={`history-prompt-term-${entry.id}`}>
             {promptTerm}
           </Text>
           {targetTerm ? (
-            <Text style={styles.targetTerm} testID={`history-target-term-${entry.id}`}>
+            <Text className="font-body text-body text-ink-muted" testID={`history-target-term-${entry.id}`}>
               {targetTerm}
             </Text>
           ) : null}
           {isMissingVocab && (
-            <View style={styles.missingBadge} testID={`missing-vocab-badge-${entry.id}`}>
-              <Text style={styles.missingBadgeText}>{pt.history.missingReference}</Text>
+            <View className="mt-1 self-start rounded-sm border border-line px-2 py-0.5" testID={`missing-vocab-badge-${entry.id}`}>
+              <Text className="font-body text-body-sm text-ink-muted">{pt.history.missingReference}</Text>
             </View>
           )}
         </View>
 
+        {/* The outcome is told by a mark and words, never by colour alone. */}
         <View
-          style={[
-            styles.outcomeBadge,
-            isRemembered ? styles.outcomeBadgeRemembered : styles.outcomeBadgeNeedsPractice,
-          ]}
+          className={`flex-row items-center gap-1 rounded-sm border px-2 py-1 ${isRemembered ? 'border-success' : 'border-line'}`}
           testID={`outcome-badge-${entry.id}`}
         >
-          <Text
-            style={[
-              styles.outcomeBadgeText,
-              isRemembered ? styles.outcomeBadgeTextRemembered : styles.outcomeBadgeTextNeedsPractice,
-            ]}
-          >
+          {isRemembered ? <Text className="font-body-semibold text-body-sm text-success">✓</Text> : null}
+          <Text className={`font-body-semibold text-body-sm ${isRemembered ? 'text-success' : 'text-ink'}`}>
             {isRemembered ? pt.history.remembered : pt.common.needsPractice}
           </Text>
         </View>
       </View>
 
-      <Text style={styles.dateText} testID={`history-date-${entry.id}`}>
+      <Text className="font-body text-body-sm text-ink-muted" testID={`history-date-${entry.id}`}>
         {formatDate(entry.completedAt)}
       </Text>
     </Card>
@@ -102,17 +94,17 @@ export const ReviewHistoryView: React.FC<ReviewHistoryViewProps> = ({
 }) => {
   if (isLoading) {
     return (
-      <View style={styles.centerContainer} testID="history-loading-state">
-        <Text style={styles.loadingText}>{pt.history.loading}</Text>
+      <View className="flex-1 items-center justify-center gap-4 p-6" testID="history-loading-state">
+        <Text className="font-body text-body-lg text-ink-muted">{pt.history.loading}</Text>
       </View>
     );
   }
 
   if (hasError) {
     return (
-      <View style={styles.centerContainer} testID="history-error-state">
-        <Text style={styles.errorTitle}>{pt.history.errorTitle}</Text>
-        <Text style={styles.errorText}>{pt.history.errorBody}</Text>
+      <View className="flex-1 items-center justify-center gap-4 p-6" testID="history-error-state">
+        <Text className="text-center font-heading text-h2 text-vermilion">{pt.history.errorTitle}</Text>
+        <Text className="text-center font-body text-body text-ink-muted">{pt.history.errorBody}</Text>
         <Button title={pt.common.returnToCourse} variant="primary" onPress={onReturnToCourse} />
       </View>
     );
@@ -120,131 +112,23 @@ export const ReviewHistoryView: React.FC<ReviewHistoryViewProps> = ({
 
   if (historyEntries.length === 0) {
     return (
-      <View style={styles.centerContainer} testID="history-empty-state">
-        <Text style={styles.emptyTitle}>{pt.history.emptyTitle}</Text>
-        <Text style={styles.emptyText}>{pt.history.emptyBody}</Text>
-        <Button
-          title={pt.common.returnToCourse}
-          variant="primary"
-          onPress={onReturnToCourse}
-          testID="history-empty-return-btn"
-        />
+      <View className="flex-1 items-center justify-center gap-4 p-6" testID="history-empty-state">
+        <Text className="text-center font-heading text-h2 text-ink">{pt.history.emptyTitle}</Text>
+        <Text className="text-center font-body text-body text-ink-muted">{pt.history.emptyBody}</Text>
+        <Button title={pt.common.returnToCourse} variant="primary" onPress={onReturnToCourse} testID="history-empty-return-btn" />
       </View>
     );
   }
 
   return (
-    <View style={styles.container} testID="history-view">
+    <View className="flex-1" testID="history-view">
       <FlatList
         data={historyEntries}
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => <ReviewHistoryItemRow entry={item} direction={direction} />}
-        contentContainerStyle={styles.listContent}
+        contentContainerClassName="gap-3 pb-12"
         showsVerticalScrollIndicator={false}
       />
     </View>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  listContent: {
-    paddingBottom: spacing.xxl,
-    gap: spacing.sm,
-  },
-  historyCard: {
-    padding: spacing.md,
-    gap: spacing.xs,
-  },
-  cardHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-  },
-  termContainer: {
-    flex: 1,
-    gap: 2,
-    paddingRight: spacing.sm,
-  },
-  promptTerm: {
-    fontSize: typography.fontSize.md,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.textPrimary,
-  },
-  targetTerm: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textSecondary,
-  },
-  missingBadge: {
-    marginTop: 4,
-    alignSelf: 'flex-start',
-    backgroundColor: colors.surfaceHover,
-    paddingHorizontal: spacing.xs,
-    paddingVertical: 2,
-    borderRadius: 4,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-  },
-  missingBadgeText: {
-    fontSize: typography.fontSize.xs,
-    color: colors.textMuted,
-  },
-  outcomeBadge: {
-    paddingHorizontal: spacing.sm,
-    paddingVertical: 4,
-    borderRadius: 12,
-  },
-  outcomeBadgeRemembered: {
-    backgroundColor: 'rgba(52, 199, 89, 0.15)',
-  },
-  outcomeBadgeNeedsPractice: {
-    backgroundColor: 'rgba(255, 149, 0, 0.15)',
-  },
-  outcomeBadgeText: {
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.bold,
-  },
-  outcomeBadgeTextRemembered: {
-    color: colors.success,
-  },
-  outcomeBadgeTextNeedsPractice: {
-    color: colors.warning,
-  },
-  dateText: {
-    fontSize: typography.fontSize.xs,
-    color: colors.textMuted,
-  },
-  centerContainer: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: spacing.xl,
-    gap: spacing.md,
-  },
-  loadingText: {
-    fontSize: typography.fontSize.md,
-    color: colors.textSecondary,
-  },
-  errorTitle: {
-    fontSize: typography.fontSize.xl,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.error,
-  },
-  errorText: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-  emptyTitle: {
-    fontSize: typography.fontSize.xl,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.textPrimary,
-  },
-  emptyText: {
-    fontSize: typography.fontSize.sm,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-});

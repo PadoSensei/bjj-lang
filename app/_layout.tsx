@@ -83,7 +83,9 @@ export default function RootLayout() {
         <Stack.Screen
           name="review/history"
           options={{
-            title: pt.nav.history,
+            // The history screen has its own header (close button, title, progress) on light paper.
+            headerShown: false,
+            statusBarStyle: 'dark',
           }}
         />
         <Stack.Screen
