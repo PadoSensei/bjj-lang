@@ -1,5 +1,6 @@
 import React from 'react';
 import { ScrollView, Text, View } from 'react-native';
+import { BeltBadge, Button, Card, ProgressBar, Stamp } from '../dojo';
 
 const SWATCHES = [
   { name: 'paper', className: 'bg-paper' },
@@ -45,6 +46,23 @@ export function DojoTokenSheet() {
         <Text className="font-body text-body text-ink">O professor diz: encontre um parceiro.</Text>
         <Text className="font-body-semibold text-body text-ink">Começar · Praticar · Aventura</Text>
         <Text className="font-body text-body-sm text-ink-muted">Quadril, costas, pescoço, mão</Text>
+      </View>
+
+      <View className="gap-3">
+        <Text className="font-body-semibold text-body-sm text-ink-muted">Componentes</Text>
+        <View className="flex-row flex-wrap gap-2">
+          <Button title="Começar" />
+          <Button title="Praticar" variant="secondary" />
+          <Button title="Aventura" variant="quiet" />
+        </View>
+        <Card className="gap-3">
+          <View className="flex-row items-center justify-between">
+            <Text className="font-heading text-h3 text-ink">Cumprimentos</Text>
+            <Stamp accessibilityLabel="Concluído" />
+          </View>
+          <ProgressBar progress={0.375} showPercentage />
+          <BeltBadge belt="white" />
+        </Card>
       </View>
     </ScrollView>
   );
