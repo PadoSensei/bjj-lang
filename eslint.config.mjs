@@ -54,6 +54,13 @@ export default tseslint.config(
     },
   },
   {
+    // Tool config files are CommonJS by design (Metro, Tailwind and Babel read them with require).
+    files: ['*.config.js', 'metro.config.js', 'tailwind.config.js', 'babel.config.js'],
+    rules: {
+      '@typescript-eslint/no-require-imports': 'off',
+    },
+  },
+  {
     ignores: [
       'node_modules/',
       '.expo/',
