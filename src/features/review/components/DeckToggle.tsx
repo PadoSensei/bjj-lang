@@ -1,7 +1,6 @@
 import React from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import type { CourseDirection } from '../../../domain/direction';
-import { colors, radii, spacing, typography } from '../../../theme/tokens';
 import { pt } from '../../../i18n/pt';
 
 /** The two flashcard decks, named as the learner sees them (ADR-009). */
@@ -19,15 +18,14 @@ export interface DeckToggleProps {
   countLabel?: string;
 }
 
-export const DeckToggle: React.FC<DeckToggleProps> = ({
-  selected,
-  dueCounts,
-  onSelect,
-  countLabel = pt.decks.dueCountLabel,
-}) => (
-  <View style={styles.row} accessibilityRole="tablist" testID="deck-toggle">
+const OPTION_STYLE = { minHeight: 48 } as const;
+
+/** Deck tabs in the dojo style: the selected deck is filled ink, the other a thin outline. */
+export const DeckToggle: React.FC<DeckToggleProps> = ({ selected, dueCounts, onSelect, countLabel = pt.decks.dueCountLabel }) => (
+  <View className="mb-4 flex-row gap-2" accessibilityRole="tablist" testID="deck-toggle">
     {DECK_OPTIONS.map(({ direction, label, testID }) => {
       const isSelected = direction === selected;
+      const text = isSelected ? 'text-paper' : 'text-ink';
       return (
         <Pressable
           key={direction}
@@ -38,12 +36,13 @@ export const DeckToggle: React.FC<DeckToggleProps> = ({
           onPress={() => {
             if (!isSelected) onSelect(direction);
           }}
-          style={({ pressed }) => [styles.option, isSelected && styles.optionSelected, pressed && styles.optionPressed]}
+          className={`flex-1 flex-row items-center justify-between rounded-sm border border-ink px-3 ${isSelected ? 'bg-ink' : 'bg-transparent active:bg-line'}`}
+          style={OPTION_STYLE}
         >
-          <Text style={[styles.label, isSelected && styles.labelSelected]} testID={`${testID}-label`}>
+          <Text className={`shrink font-body-semibold text-body-sm ${text}`} testID={`${testID}-label`}>
             {label}
           </Text>
-          <Text style={[styles.count, isSelected && styles.labelSelected]} testID={`${testID}-count`}>
+          <Text className={`ml-2 font-body-semibold text-body-sm ${text}`} testID={`${testID}-count`}>
             {dueCounts[direction]}
           </Text>
         </Pressable>
@@ -51,43 +50,3 @@ export const DeckToggle: React.FC<DeckToggleProps> = ({
     })}
   </View>
 );
-
-const styles = StyleSheet.create({
-  row: {
-    flexDirection: 'row',
-    gap: spacing.sm,
-    marginBottom: spacing.md,
-  },
-  option: {
-    flex: 1,
-    minHeight: 48,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: spacing.md,
-    borderRadius: radii.md,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-    backgroundColor: colors.surface,
-  },
-  optionSelected: {
-    borderColor: colors.primary,
-    backgroundColor: colors.surfaceHover,
-  },
-  optionPressed: {
-    opacity: 0.8,
-  },
-  label: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    flexShrink: 1,
-  },
-  labelSelected: {
-    color: colors.textPrimary,
-  },
-  count: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    marginLeft: spacing.sm,
-  },
-});

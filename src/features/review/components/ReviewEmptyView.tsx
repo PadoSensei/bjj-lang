@@ -1,8 +1,6 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
-import { colors, spacing, typography } from '../../../theme/tokens';
+import { Text, View } from 'react-native';
+import { Button, Card } from '../../../components/dojo';
 import { pt } from '../../../i18n/pt';
 
 export interface ReviewEmptyViewProps {
@@ -39,76 +37,25 @@ export function formatNextReviewTime(nextTimestamp: number | null, now: number =
   return pt.review.empty.onDate(dateStr);
 }
 
-export const ReviewEmptyView: React.FC<ReviewEmptyViewProps> = ({
-  nextReviewTimestamp,
-  onReturnToCourse,
-}) => {
+export const ReviewEmptyView: React.FC<ReviewEmptyViewProps> = ({ nextReviewTimestamp, onReturnToCourse }) => {
   const nextReviewMessage = formatNextReviewTime(nextReviewTimestamp);
 
   return (
-    <View style={styles.container} testID="review-empty-view">
-      <Card style={styles.card}>
-        <Text style={styles.icon}>🎉</Text>
-        <Text style={styles.title} testID="review-empty-title">
+    <View className="flex-1 justify-center py-8" testID="review-empty-view">
+      <Card className="items-center gap-4 p-6">
+        <Text className="text-center font-heading text-h2 text-ink" testID="review-empty-title">
           {pt.review.empty.title}
         </Text>
-        <Text style={styles.description}>{pt.review.empty.body}</Text>
+        <Text className="text-center font-body text-body text-ink-muted">{pt.review.empty.body}</Text>
 
-        <View style={styles.nextInfoBox} testID="next-review-info-box">
-          <Text style={styles.nextInfoText} testID="next-review-info-text">
+        <View className="w-full items-center rounded-sm border border-line bg-paper p-4" testID="next-review-info-box">
+          <Text className="text-center font-body-semibold text-body-sm text-ink" testID="next-review-info-text">
             {nextReviewMessage}
           </Text>
         </View>
 
-        <Button
-          title={pt.common.returnToCourse}
-          variant="primary"
-          onPress={onReturnToCourse}
-          testID="review-empty-return-btn"
-        />
+        <Button title={pt.common.returnToCourse} variant="primary" onPress={onReturnToCourse} testID="review-empty-return-btn" className="self-stretch" />
       </Card>
     </View>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    paddingVertical: spacing.xl,
-  },
-  card: {
-    alignItems: 'center',
-    gap: spacing.md,
-    padding: spacing.xl,
-  },
-  icon: {
-    fontSize: 48,
-  },
-  title: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.xl,
-    fontWeight: typography.fontWeight.bold,
-    textAlign: 'center',
-  },
-  description: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    textAlign: 'center',
-    lineHeight: 20,
-  },
-  nextInfoBox: {
-    backgroundColor: colors.surfaceHover,
-    padding: spacing.md,
-    borderRadius: 8,
-    width: '100%',
-    alignItems: 'center',
-    marginVertical: spacing.xs,
-  },
-  nextInfoText: {
-    color: colors.primary,
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.semibold,
-    textAlign: 'center',
-  },
-});

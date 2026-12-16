@@ -1,6 +1,5 @@
 import React from 'react';
-import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
-import { colors, spacing, typography } from '../../../theme/tokens';
+import { ActivityIndicator, Text, View } from 'react-native';
 import { pt } from '../../../i18n/pt';
 
 /**
@@ -9,27 +8,12 @@ import { pt } from '../../../i18n/pt';
  */
 export const ReviewLoadingView: React.FC = () => (
   <View
-    style={styles.container}
+    className="flex-1 items-center justify-center gap-4 py-8"
     testID="review-loading"
     accessibilityRole="progressbar"
     accessibilityLabel={pt.review.loading}
   >
-    <ActivityIndicator size="large" color={colors.primary} />
-    <Text style={styles.text}>{pt.review.loading}</Text>
+    <ActivityIndicator size="large" color="#1B1B1B" />
+    <Text className="text-center font-body text-body text-ink-muted">{pt.review.loading}</Text>
   </View>
 );
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: spacing.md,
-    paddingVertical: spacing.xl,
-  },
-  text: {
-    color: colors.textSecondary,
-    fontSize: typography.fontSize.sm,
-    textAlign: 'center',
-  },
-});
