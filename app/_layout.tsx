@@ -85,6 +85,14 @@ export default function RootLayout() {
           }}
         />
         <Stack.Screen
+          name="play/[exerciseSetId]"
+          options={{
+            // The games screen has its own header (close button, title, progress) on light paper.
+            headerShown: false,
+            statusBarStyle: 'dark',
+          }}
+        />
+        <Stack.Screen
           name="read/[storyId]"
           options={{
             title: pt.nav.reader,

@@ -5,12 +5,12 @@
  *   Prompt → placed-tile tray → tile bank → Verificar / Próxima button
  *
  * Portuguese UI strings are inline here (no pt.ts section for games yet).
+ * Dojo style (UI-8): thin lines, ink for the active choice, marks as well as colour for feedback.
  */
 import React from 'react';
-import { View, Text, Pressable, ScrollView, StyleSheet } from 'react-native';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { colors, spacing, typography } from '../../../theme/tokens';
+import { View, Text, Pressable, ScrollView } from 'react-native';
+import { Button, Card } from '../../../components/dojo';
+import { cn } from '../../../components/dojo/cn';
 import type { SentenceBuilderExercise } from '../../../types/games';
 
 export interface SentenceBuilderViewProps {
@@ -26,6 +26,9 @@ export interface SentenceBuilderViewProps {
   onSubmit: () => void;
   onNext: () => void;
 }
+
+/** Tiles keep a 44dp touch target. */
+const TILE_STYLE = { minWidth: 44, minHeight: 44 } as const;
 
 export const SentenceBuilderView: React.FC<SentenceBuilderViewProps> = ({
   exercise,
@@ -44,58 +47,70 @@ export const SentenceBuilderView: React.FC<SentenceBuilderViewProps> = ({
 
   return (
     <ScrollView
-      contentContainerStyle={styles.container}
+      contentContainerClassName="grow gap-4 py-2"
       showsVerticalScrollIndicator={false}
       testID="sentence-builder-view"
     >
       {/* Progress */}
       {progressText ? (
-        <Text style={styles.progress} testID="sb-progress">
+        <Text className="text-center font-body text-body-sm text-ink-muted" testID="sb-progress">
           {progressText}
         </Text>
       ) : null}
 
       {/* Prompt */}
-      <Card style={styles.promptCard} testID="sb-prompt-card">
-        <Text style={styles.badge}>Ordem das palavras</Text>
-        <Text style={styles.promptText} testID="sb-prompt-text">
+      <Card className="gap-2" testID="sb-prompt-card">
+        <Text className="font-body-semibold text-body-sm uppercase tracking-widest text-ink-muted">Ordem das palavras</Text>
+        <Text className="font-body text-body-lg text-ink" testID="sb-prompt-text">
           {exercise.prompt.pt}
         </Text>
       </Card>
 
       {/* Placed-tile tray */}
-      <View style={styles.tray} testID="sb-tray">
+      <View
+        className="min-h-[72px] items-start justify-center rounded-md border border-dashed border-ink-muted p-2"
+        testID="sb-tray"
+      >
         {placedTiles.length === 0 ? (
-          <Text style={styles.trayPlaceholder}>Toque nas palavras para montá-las aqui</Text>
+          <Text className="self-center font-body text-body-sm text-ink-muted">Toque nas palavras para montá-las aqui</Text>
         ) : (
-          <View style={styles.tileRow}>
+          <View className="flex-row flex-wrap gap-2">
             {placedTiles.map((tile, idx) => (
               <Pressable
                 key={`placed-${idx}`}
                 testID={`sb-placed-tile-${idx}`}
-                style={[styles.tile, styles.tilePlaced, isSubmitted && styles.tileDisabled]}
+                className={cn('items-center justify-center rounded-sm bg-ink px-3 py-2', isSubmitted && 'opacity-60')}
+                style={TILE_STYLE}
                 onPress={() => !isSubmitted && onRemoveTile(idx)}
                 accessibilityLabel={`${tile}, toque para remover`}
                 accessibilityRole="button"
               >
-                <Text style={styles.tileText}>{tile}</Text>
+                <Text className="font-body-semibold text-body text-paper">{tile}</Text>
               </Pressable>
             ))}
           </View>
         )}
       </View>
 
-      {/* Feedback */}
+      {/* Feedback: a mark and a word as well as colour */}
       {isSubmitted && (
         <View
-          style={[styles.feedback, isCorrect ? styles.feedbackCorrect : styles.feedbackIncorrect]}
+          className={cn('gap-1 rounded-md border bg-panel p-4', isCorrect ? 'border-success' : 'border-vermilion')}
           testID="sb-feedback"
         >
-          <Text style={styles.feedbackTitle} testID="sb-feedback-title">
-            {isCorrect ? 'Correto!' : 'Quase!'}
-          </Text>
+          <View className="flex-row items-center gap-2">
+            <Text className={cn('font-body-semibold text-body', isCorrect ? 'text-success' : 'text-vermilion')}>
+              {isCorrect ? '✓' : '✕'}
+            </Text>
+            <Text
+              className={cn('font-body-semibold text-body', isCorrect ? 'text-success' : 'text-vermilion')}
+              testID="sb-feedback-title"
+            >
+              {isCorrect ? 'Correto!' : 'Quase!'}
+            </Text>
+          </View>
           {!isCorrect && (
-            <Text style={styles.feedbackSentence} testID="sb-correct-sentence">
+            <Text className="font-heading text-h3 text-ink" testID="sb-correct-sentence">
               {correctSentence}
             </Text>
           )}
@@ -103,19 +118,23 @@ export const SentenceBuilderView: React.FC<SentenceBuilderViewProps> = ({
       )}
 
       {/* Tile bank */}
-      <View style={styles.bank} testID="sb-bank">
-        <View style={styles.tileRow}>
+      <View className="p-2" testID="sb-bank">
+        <View className="flex-row flex-wrap gap-2">
           {bankTiles.map((tile, idx) => (
             <Pressable
               key={`bank-${idx}-${tile}`}
               testID={`sb-bank-tile-${idx}`}
-              style={[styles.tile, styles.tileBank, isSubmitted && styles.tileDisabled]}
+              className={cn(
+                'items-center justify-center rounded-sm border border-line bg-panel px-3 py-2 active:bg-line',
+                isSubmitted && 'opacity-60'
+              )}
+              style={TILE_STYLE}
               onPress={() => !isSubmitted && onPlaceTile(tile)}
               accessibilityLabel={`${tile}, toque para selecionar`}
               accessibilityRole="button"
               disabled={isSubmitted}
             >
-              <Text style={styles.tileText}>{tile}</Text>
+              <Text className="font-body text-body text-ink">{tile}</Text>
             </Pressable>
           ))}
         </View>
@@ -123,108 +142,10 @@ export const SentenceBuilderView: React.FC<SentenceBuilderViewProps> = ({
 
       {/* Action button */}
       {!isSubmitted ? (
-        <Button
-          title="Verificar"
-          onPress={onSubmit}
-          disabled={!canSubmit}
-          testID="sb-submit-btn"
-        />
+        <Button title="Verificar" onPress={onSubmit} disabled={!canSubmit} testID="sb-submit-btn" />
       ) : (
         <Button title="Próxima" onPress={onNext} testID="sb-next-btn" />
       )}
     </ScrollView>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    flexGrow: 1,
-    padding: spacing.lg,
-    gap: spacing.md,
-  },
-  progress: {
-    fontSize: typography.fontSize.xs,
-    color: colors.textSecondary,
-    textAlign: 'center',
-  },
-  promptCard: {
-    padding: spacing.lg,
-  },
-  badge: {
-    fontSize: typography.fontSize.xs,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.primary,
-    marginBottom: spacing.sm,
-  },
-  promptText: {
-    fontSize: typography.fontSize.md,
-    color: colors.textPrimary,
-  },
-  tray: {
-    minHeight: 72,
-    borderWidth: 2,
-    borderColor: colors.surfaceBorder,
-    borderRadius: 12,
-    borderStyle: 'dashed',
-    padding: spacing.sm,
-    justifyContent: 'center',
-    alignItems: 'flex-start',
-  },
-  trayPlaceholder: {
-    fontSize: typography.fontSize.xs,
-    color: colors.textMuted,
-    alignSelf: 'center',
-  },
-  tileRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: spacing.sm,
-  },
-  tile: {
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    borderRadius: 8,
-    minWidth: 44,
-    minHeight: 44,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  tilePlaced: {
-    backgroundColor: colors.primary,
-  },
-  tileBank: {
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-  },
-  tileDisabled: {
-    opacity: 0.6,
-  },
-  tileText: {
-    fontSize: typography.fontSize.md,
-    color: colors.textPrimary,
-  },
-  bank: {
-    padding: spacing.sm,
-  },
-  feedback: {
-    padding: spacing.md,
-    borderRadius: 8,
-    gap: spacing.xs,
-  },
-  feedbackCorrect: {
-    backgroundColor: '#14532d',
-  },
-  feedbackIncorrect: {
-    backgroundColor: '#7f1d1d',
-  },
-  feedbackTitle: {
-    fontSize: typography.fontSize.sm,
-    fontWeight: typography.fontWeight.bold,
-    color: colors.textPrimary,
-  },
-  feedbackSentence: {
-    fontSize: typography.fontSize.md,
-    color: colors.textPrimary,
-  },
-});
