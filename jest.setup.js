@@ -8,3 +8,6 @@ jest.mock('@react-native-async-storage/async-storage', () =>
 // inside the 15s testTimeout). Passing waits still resolve immediately.
 const { configure } = require('@testing-library/react-native/pure');
 configure({ asyncUtilTimeout: 5000 });
+
+// Reanimated has no native side in Jest: use a small stand-in (animations resolve at once).
+jest.mock('react-native-reanimated', () => require('./test-utils/reanimatedMock'));
