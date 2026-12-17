@@ -7,7 +7,7 @@
  * side by side, review status and validation issues.
  */
 import React, { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { getContentSet, validateRegistry } from '../src/content/registry';
 import {
   BELT_ORDER,
@@ -19,9 +19,25 @@ import {
 } from '../src/content/curriculumReport';
 import { MOCK_LESSONS } from '../src/data/mockLessons';
 import type { Belt } from '../src/domain/content/types';
-import { colors, radii, spacing, typography } from '../src/theme/tokens';
+import { colors } from '../src/theme/tokens';
 
 const beltLabel = (belt: Belt) => colors.belts[belt].label;
+
+/** Same value as `ink-muted` in tailwind.config.js (inline because a placeholder colour is a prop). */
+const INK_MUTED = '#6B665C';
+
+/** Chips and the search box are at least 44dp tall, like every other control. */
+const CHIP_STYLE = { minHeight: 44 } as const;
+const SEARCH_STYLE = { minHeight: 44 } as const;
+
+// Class names shared across the page (dojo style: thin lines, no shadows).
+const ROW = 'mb-2 gap-1 rounded-md border border-line bg-panel p-3';
+const PAIR = 'flex-row gap-3';
+const HALF = 'flex-1';
+const TERM = 'font-body-semibold text-body text-ink';
+const BODY = 'font-body text-body-sm text-ink';
+const META = 'font-body text-body-sm text-ink-muted';
+const SECTION_TITLE = 'mb-2 mt-6 font-heading text-h2 text-ink';
 
 function Chip({ label, selected, onPress, testID }: { label: string; selected: boolean; onPress: () => void; testID: string }) {
   return (
@@ -30,20 +46,21 @@ function Chip({ label, selected, onPress, testID }: { label: string; selected: b
       testID={testID}
       accessibilityRole="button"
       accessibilityState={{ selected }}
-      style={[styles.chip, selected && styles.chipSelected]}
+      className={`justify-center rounded-sm border border-ink px-3 ${selected ? 'bg-ink' : 'bg-transparent active:bg-line'}`}
+      style={CHIP_STYLE}
     >
-      <Text style={[styles.chipText, selected && styles.chipTextSelected]}>{label}</Text>
+      <Text className={`font-body-semibold text-body-sm ${selected ? 'text-paper' : 'text-ink'}`}>{label}</Text>
     </Pressable>
   );
 }
 
 function Stat({ label, value, testID }: { label: string; value: number; testID: string }) {
   return (
-    <View style={styles.stat}>
-      <Text style={styles.statValue} testID={testID}>
+    <View className="min-w-[88px] rounded-md border border-line bg-panel p-2">
+      <Text className="font-heading text-h3 text-ink" testID={testID}>
         {value}
       </Text>
-      <Text style={styles.statLabel}>{label}</Text>
+      <Text className={META}>{label}</Text>
     </View>
   );
 }
@@ -51,29 +68,29 @@ function Stat({ label, value, testID }: { label: string; value: number; testID: 
 function WordRow({ word }: { word: CurriculumWordRow }) {
   const id = `curriculum-word-${word.id}`;
   return (
-    <View style={styles.row} testID={id}>
-      <View style={styles.pair}>
-        <View style={styles.half}>
-          <Text style={styles.langTag}>EN</Text>
-          <Text style={styles.term} testID={`${id}-en`}>
+    <View className={ROW} testID={id}>
+      <View className={PAIR}>
+        <View className={HALF}>
+          <Text className="font-body-semibold text-body-sm text-ink-muted">EN</Text>
+          <Text className={TERM} testID={`${id}-en`}>
             {word.en}
           </Text>
         </View>
-        <View style={styles.half}>
-          <Text style={styles.langTag}>PT</Text>
-          <Text style={styles.term} testID={`${id}-pt`}>
+        <View className={HALF}>
+          <Text className="font-body-semibold text-body-sm text-ink-muted">PT</Text>
+          <Text className={TERM} testID={`${id}-pt`}>
             {word.pt}
           </Text>
         </View>
       </View>
       {word.explanationPt ? (
-        <Text style={styles.explanation} testID={`${id}-explanation`}>
+        <Text className="font-body text-body-sm text-ink-muted" testID={`${id}-explanation`}>
           {word.explanationPt}
         </Text>
       ) : (
-        <Text style={styles.warning}>No Portuguese explanation</Text>
+        <Text className="font-body-semibold text-body-sm text-vermilion">No Portuguese explanation</Text>
       )}
-      <Text style={styles.meta}>
+      <Text className={META}>
         {word.id} · {word.cefr} · {word.reviewable ? 'flashcard' : 'not a flashcard'} ·{' '}
         <Text testID={`${id}-status`}>{word.status}</Text>
         {word.reviewer ? ` by ${word.reviewer}` : ''}
@@ -95,15 +112,19 @@ export default function CurriculumScreen() {
   const shown = filterCurriculumItems(allWords, filters);
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.content} testID="curriculum-screen">
-      <Text style={styles.title} accessibilityRole="header">
+    <ScrollView
+      className="flex-1 bg-paper"
+      contentContainerClassName="w-full max-w-[1100px] self-center p-4 pb-12"
+      testID="curriculum-screen"
+    >
+      <Text className="font-heading text-h1 text-ink" accessibilityRole="header">
         Curriculum review
       </Text>
-      <Text style={styles.subtitle}>
+      <Text className="mb-3 mt-1 font-body text-body-sm text-ink-muted">
         Everything in the content registry. Editor tool: not part of the learner app.
       </Text>
 
-      <View style={styles.stats}>
+      <View className="mb-3 flex-row flex-wrap gap-2">
         <Stat label="words" value={report.totals.words} testID="curriculum-total-words" />
         <Stat label="lessons" value={report.totals.lessons} testID="curriculum-total-lessons" />
         <Stat label="exercises" value={report.totals.exercises} testID="curriculum-total-exercises" />
@@ -114,16 +135,16 @@ export default function CurriculumScreen() {
         <Stat label="issues" value={report.totals.issues} testID="curriculum-total-issues" />
       </View>
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Validation
       </Text>
       {report.issues.length === 0 ? (
-        <Text style={styles.ok} testID="curriculum-no-issues">
+        <Text className="font-body-semibold text-body-sm text-success" testID="curriculum-no-issues">
           No validation issues.
         </Text>
       ) : (
         report.issues.map((issue, index) => (
-          <Text key={index} style={styles.issue} testID={`curriculum-issue-${index}`}>
+          <Text key={index} className="mb-1 font-body-semibold text-body-sm text-vermilion" testID={`curriculum-issue-${index}`}>
             {issue.code}
             {' in '}
             {issue.contentId}
@@ -133,10 +154,10 @@ export default function CurriculumScreen() {
         ))
       )}
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Words
       </Text>
-      <View style={styles.chips}>
+      <View className="mb-2 flex-row flex-wrap gap-2">
         <Chip label="All belts" selected={!filters.belt} onPress={() => setFilters({ ...filters, belt: undefined })} testID="curriculum-filter-belt-all" />
         {BELT_ORDER.filter((b) => presentBelts.includes(b)).map((belt) => (
           <Chip
@@ -148,15 +169,16 @@ export default function CurriculumScreen() {
           />
         ))}
       </View>
-      <View style={styles.chips}>
+      <View className="mb-2 flex-row flex-wrap gap-2">
         <Chip label="Any status" selected={!filters.status} onPress={() => setFilters({ ...filters, status: undefined })} testID="curriculum-filter-status-all" />
         <Chip label="Draft" selected={filters.status === 'draft'} onPress={() => setFilters({ ...filters, status: 'draft' })} testID="curriculum-filter-status-draft" />
         <Chip label="Reviewed" selected={filters.status === 'reviewed'} onPress={() => setFilters({ ...filters, status: 'reviewed' })} testID="curriculum-filter-status-reviewed" />
       </View>
       <TextInput
-        style={styles.search}
+        className="mb-2 rounded-sm border border-line bg-panel px-3 font-body text-body text-ink"
+        style={SEARCH_STYLE}
         placeholder="Search ID, English or Portuguese"
-        placeholderTextColor={colors.textMuted}
+        placeholderTextColor={INK_MUTED}
         value={filters.query ?? ''}
         onChangeText={(query) => setFilters({ ...filters, query })}
         accessibilityLabel="Search words"
@@ -164,18 +186,18 @@ export default function CurriculumScreen() {
         autoCorrect={false}
         testID="curriculum-search"
       />
-      <Text style={styles.meta}>
+      <Text className={META}>
         Showing <Text testID="curriculum-shown-count">{shown.length}</Text> of {allWords.length} words
       </Text>
 
       {shown.length === 0 ? (
-        <Text style={styles.empty} testID="curriculum-no-matches">
+        <Text className={META} testID="curriculum-no-matches">
           No words match these filters.
         </Text>
       ) : (
         BELT_ORDER.filter((belt) => shown.some((w) => w.belt === belt)).map((belt) => (
-          <View key={belt} style={styles.beltSection}>
-            <Text style={styles.beltHeading} testID={`curriculum-belt-heading-${belt}`} accessibilityRole="header">
+          <View key={belt} className="mt-3">
+            <Text className="mb-2 font-heading text-h3 text-ink" testID={`curriculum-belt-heading-${belt}`} accessibilityRole="header">
               {beltLabel(belt)}
             </Text>
             {shown
@@ -187,21 +209,21 @@ export default function CurriculumScreen() {
         ))
       )}
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Lessons
       </Text>
       {report.belts.flatMap((section) =>
         section.lessons.map((lesson) => (
-          <View key={lesson.id} style={styles.row} testID={`curriculum-lesson-${lesson.id}`}>
-            <View style={styles.pair}>
-              <Text style={[styles.term, styles.half]} testID={`curriculum-lesson-${lesson.id}-title-en`}>
+          <View key={lesson.id} className={ROW} testID={`curriculum-lesson-${lesson.id}`}>
+            <View className={PAIR}>
+              <Text className={`${TERM} ${HALF}`} testID={`curriculum-lesson-${lesson.id}-title-en`}>
                 {lesson.title?.en ?? lesson.id}
               </Text>
-              <Text style={[styles.term, styles.half]} testID={`curriculum-lesson-${lesson.id}-title-pt`}>
+              <Text className={`${TERM} ${HALF}`} testID={`curriculum-lesson-${lesson.id}-title-pt`}>
                 {lesson.title?.pt ?? lesson.id}
               </Text>
             </View>
-            <Text style={styles.meta}>
+            <Text className={META}>
               {lesson.id} · {beltLabel(section.belt)} · words: {lesson.itemIds.join(', ')} · exercises:{' '}
               {lesson.exerciseIds.join(', ')}
             </Text>
@@ -209,94 +231,94 @@ export default function CurriculumScreen() {
         ))
       )}
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Exercises
       </Text>
       {report.exercises.map((exercise) => {
         const id = `curriculum-exercise-${exercise.id}`;
         return (
-          <View key={exercise.id} style={styles.row} testID="curriculum-exercise-row">
-            <View style={styles.pair}>
-              <Text style={[styles.body, styles.half]} testID={`${id}-prompt-en`}>
+          <View key={exercise.id} className={ROW} testID="curriculum-exercise-row">
+            <View className={PAIR}>
+              <Text className={`${BODY} ${HALF}`} testID={`${id}-prompt-en`}>
                 {exercise.prompt.en}
               </Text>
-              <Text style={[styles.body, styles.half]} testID={`${id}-prompt-pt`}>
+              <Text className={`${BODY} ${HALF}`} testID={`${id}-prompt-pt`}>
                 {exercise.prompt.pt}
               </Text>
             </View>
-            <Text style={styles.meta}>
+            <Text className={META}>
               {exercise.id} · {exercise.type} · answer: {exercise.answer.en} | {exercise.answer.pt}
             </Text>
           </View>
         );
       })}
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Stories
       </Text>
       {report.stories.length === 0 ? (
-        <Text style={styles.empty} testID="curriculum-stories-empty">
+        <Text className={META} testID="curriculum-stories-empty">
           None yet.
         </Text>
       ) : (
         report.stories.map((story) => (
-          <View key={story.id} style={styles.row} testID={`curriculum-story-${story.id}`}>
-            <View style={styles.pair}>
-              <Text style={[styles.term, styles.half]}>{story.title.en}</Text>
-              <Text style={[styles.term, styles.half]}>{story.title.pt}</Text>
+          <View key={story.id} className={ROW} testID={`curriculum-story-${story.id}`}>
+            <View className={PAIR}>
+              <Text className={`${TERM} ${HALF}`}>{story.title.en}</Text>
+              <Text className={`${TERM} ${HALF}`}>{story.title.pt}</Text>
             </View>
             {story.pages.map((page) => (
-              <View key={page.id} style={styles.pair}>
-                <Text style={[styles.body, styles.half]}>
+              <View key={page.id} className={PAIR}>
+                <Text className={`${BODY} ${HALF}`}>
                   {page.tokens
                     .map((t) => t.text)
                     .join(' ')
                     .replace(/\s+([.,!?;:])/g, '$1')}
                 </Text>
-                <Text style={[styles.body, styles.half]}>{page.pt}</Text>
+                <Text className={`${BODY} ${HALF}`}>{page.pt}</Text>
               </View>
             ))}
-            <Text style={styles.meta}>
+            <Text className={META}>
               {story.id} · {beltLabel(story.belt)} · {story.review.status}
             </Text>
           </View>
         ))
       )}
 
-      <Text style={styles.sectionTitle} accessibilityRole="header">
+      <Text className={SECTION_TITLE} accessibilityRole="header">
         Adventures
       </Text>
       {report.scenarios.length === 0 ? (
-        <Text style={styles.empty} testID="curriculum-scenarios-empty">
+        <Text className={META} testID="curriculum-scenarios-empty">
           None yet.
         </Text>
       ) : (
         report.scenarios.map((scenario) => (
-          <View key={scenario.id} style={styles.row} testID={`curriculum-scenario-${scenario.id}`}>
-            <View style={styles.pair}>
-              <Text style={[styles.term, styles.half]}>{scenario.title.en}</Text>
-              <Text style={[styles.term, styles.half]}>{scenario.title.pt}</Text>
+          <View key={scenario.id} className={ROW} testID={`curriculum-scenario-${scenario.id}`}>
+            <View className={PAIR}>
+              <Text className={`${TERM} ${HALF}`}>{scenario.title.en}</Text>
+              <Text className={`${TERM} ${HALF}`}>{scenario.title.pt}</Text>
             </View>
             {Object.entries(scenario.nodes).map(([nodeId, node]) => (
-              <View key={nodeId} style={styles.node}>
-                <View style={styles.pair}>
-                  <Text style={[styles.body, styles.half]}>
+              <View key={nodeId} className="mt-1 gap-1">
+                <View className={PAIR}>
+                  <Text className={`${BODY} ${HALF}`}>
                     {nodeId}: {node.narrative.en}
                   </Text>
-                  <Text style={[styles.body, styles.half]}>{node.narrative.pt}</Text>
+                  <Text className={`${BODY} ${HALF}`}>{node.narrative.pt}</Text>
                 </View>
                 {node.choices.map((choice) => (
-                  <View key={choice.id} style={styles.pair} testID={`curriculum-choice-${scenario.id}-${choice.id}`}>
-                    <Text style={[styles.meta, styles.half]}>
+                  <View key={choice.id} className={PAIR} testID={`curriculum-choice-${scenario.id}-${choice.id}`}>
+                    <Text className={`${META} ${HALF}`}>
                       → {choice.text} (to {choice.nextNodeId}) · feedback: {choice.feedback.en}
                     </Text>
-                    <Text style={[styles.meta, styles.half]}>{choice.feedback.pt}</Text>
+                    <Text className={`${META} ${HALF}`}>{choice.feedback.pt}</Text>
                   </View>
                 ))}
-                {node.ending ? <Text style={styles.meta}>ending: {node.ending}</Text> : null}
+                {node.ending ? <Text className={META}>ending: {node.ending}</Text> : null}
               </View>
             ))}
-            <Text style={styles.meta}>
+            <Text className={META}>
               {scenario.id} · {beltLabel(scenario.belt)} · {scenario.review.status}
             </Text>
           </View>
@@ -305,79 +327,3 @@ export default function CurriculumScreen() {
     </ScrollView>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: colors.background },
-  content: { padding: spacing.lg, paddingBottom: spacing.xl * 2, maxWidth: 1100, width: '100%', alignSelf: 'center' },
-  title: { color: colors.textPrimary, fontSize: typography.fontSize.xl, fontWeight: typography.fontWeight.bold },
-  subtitle: { color: colors.textSecondary, fontSize: typography.fontSize.sm, marginTop: spacing.xs, marginBottom: spacing.md },
-  stats: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginBottom: spacing.md },
-  stat: {
-    minWidth: 88,
-    padding: spacing.sm,
-    borderRadius: radii.md,
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-  },
-  statValue: { color: colors.textPrimary, fontSize: typography.fontSize.lg, fontWeight: typography.fontWeight.bold },
-  statLabel: { color: colors.textSecondary, fontSize: typography.fontSize.xs },
-  sectionTitle: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.lg,
-    fontWeight: typography.fontWeight.semibold,
-    marginTop: spacing.xl,
-    marginBottom: spacing.sm,
-  },
-  ok: { color: colors.success, fontSize: typography.fontSize.sm },
-  issue: { color: colors.error, fontSize: typography.fontSize.sm, marginBottom: spacing.xs },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginBottom: spacing.sm },
-  chip: {
-    minHeight: 36,
-    justifyContent: 'center',
-    paddingHorizontal: spacing.md,
-    borderRadius: radii.lg,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-    backgroundColor: colors.surface,
-  },
-  chipSelected: { borderColor: colors.primary, backgroundColor: colors.surfaceHover },
-  chipText: { color: colors.textSecondary, fontSize: typography.fontSize.sm },
-  chipTextSelected: { color: colors.textPrimary },
-  search: {
-    minHeight: 44,
-    paddingHorizontal: spacing.md,
-    borderRadius: radii.md,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-    backgroundColor: colors.surface,
-    color: colors.textPrimary,
-    marginBottom: spacing.sm,
-  },
-  beltSection: { marginTop: spacing.md },
-  beltHeading: {
-    color: colors.textPrimary,
-    fontSize: typography.fontSize.md,
-    fontWeight: typography.fontWeight.semibold,
-    marginBottom: spacing.sm,
-  },
-  row: {
-    padding: spacing.md,
-    marginBottom: spacing.sm,
-    borderRadius: radii.md,
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.surfaceBorder,
-    gap: spacing.xs,
-  },
-  pair: { flexDirection: 'row', gap: spacing.md },
-  half: { flex: 1 },
-  node: { marginTop: spacing.xs, gap: spacing.xs },
-  langTag: { color: colors.textMuted, fontSize: typography.fontSize.xs, fontWeight: typography.fontWeight.bold },
-  term: { color: colors.textPrimary, fontSize: typography.fontSize.md, fontWeight: typography.fontWeight.medium },
-  body: { color: colors.textPrimary, fontSize: typography.fontSize.sm },
-  explanation: { color: colors.textSecondary, fontSize: typography.fontSize.sm },
-  warning: { color: colors.warning, fontSize: typography.fontSize.sm },
-  meta: { color: colors.textMuted, fontSize: typography.fontSize.xs },
-  empty: { color: colors.textSecondary, fontSize: typography.fontSize.sm },
-});
