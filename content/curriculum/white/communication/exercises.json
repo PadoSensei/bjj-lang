@@ -29,6 +29,9 @@
       "vocab-white-i-dont-understand",
       "vocab-white-wait",
       "vocab-white-it-hurts"
+    ],
+    "canDoIds": [
+      "pre-a1.help.01"
     ]
   },
   {
@@ -61,6 +64,9 @@
       "vocab-white-ok",
       "vocab-white-tired",
       "vocab-white-help"
+    ],
+    "canDoIds": [
+      "a1.feel.01"
     ]
   },
   {
@@ -93,6 +99,9 @@
       "vocab-white-wait",
       "vocab-white-help",
       "vocab-white-tired"
+    ],
+    "canDoIds": [
+      "pre-a1.help.01"
     ]
   },
   {
@@ -125,6 +134,9 @@
       "vocab-white-we",
       "vocab-white-you",
       "vocab-white-ok"
+    ],
+    "canDoIds": [
+      "a1.grammar.01"
     ]
   }
 ]

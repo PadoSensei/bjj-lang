@@ -29,6 +29,9 @@
       "vocab-white-student",
       "vocab-white-teacher",
       "vocab-white-partner"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
     ]
   },
   {
@@ -61,6 +64,9 @@
       "vocab-white-go",
       "vocab-1-2-1",
       "vocab-white-again"
+    ],
+    "canDoIds": [
+      "pre-a1.command.01"
     ]
   },
   {
@@ -93,6 +99,9 @@
       "vocab-white-hello",
       "vocab-white-goodbye",
       "vocab-white-please"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.01"
     ]
   },
   {
@@ -125,6 +134,9 @@
       "vocab-white-well-done",
       "vocab-white-good",
       "vocab-white-thank-you"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.01"
     ]
   }
 ]

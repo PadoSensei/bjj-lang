@@ -29,6 +29,9 @@
       "vocab-white-time",
       "vocab-white-start",
       "vocab-white-again"
+    ],
+    "canDoIds": [
+      "pre-a1.command.01"
     ]
   },
   {
@@ -61,6 +64,9 @@
       "vocab-white-ten",
       "vocab-white-six",
       "vocab-white-eight"
+    ],
+    "canDoIds": [
+      "pre-a1.number.01"
     ]
   },
   {
@@ -93,6 +99,9 @@
       "vocab-white-six",
       "vocab-white-nine",
       "vocab-white-seven"
+    ],
+    "canDoIds": [
+      "pre-a1.number.01"
     ]
   },
   {
@@ -125,6 +134,9 @@
       "vocab-white-start",
       "vocab-white-finish",
       "vocab-white-time"
+    ],
+    "canDoIds": [
+      "pre-a1.command.01"
     ]
   }
 ]
