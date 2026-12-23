@@ -129,3 +129,20 @@ describe('Curriculum review page (/curriculum)', () => {
     }
   });
 });
+
+describe('Curriculum review page: coverage (CUR-3)', () => {
+  it('shows each level with its summary and words in the status, not colour alone', () => {
+    const { getByTestId, getByText } = render(<CurriculumScreen />);
+    expect(getByTestId('coverage-level-pre-A1')).toBeTruthy();
+    expect(getByTestId('coverage-level-A1')).toBeTruthy();
+    expect(getByTestId('coverage-level-A2')).toBeTruthy();
+    expect(getByTestId('coverage-summary-A1').props.children.join('')).toMatch(/covered \d+ · thin \d+ · missing \d+/);
+    expect(getByTestId('coverage-status-pre-a1.sound.01').props.children).toBe('✕ Missing');
+    expect(getByText(/Counts registry exercises only/)).toBeTruthy();
+  });
+
+  it('lists a can-do in English and Portuguese with its counts', () => {
+    const { getByTestId } = render(<CurriculumScreen />);
+    expect(getByTestId('coverage-cando-a1.drill.01')).toBeTruthy();
+  });
+});

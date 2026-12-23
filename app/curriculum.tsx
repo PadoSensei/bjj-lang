@@ -17,6 +17,8 @@ import {
   filterCurriculumItems,
   lessonTitlesFromLegacy,
 } from '../src/content/curriculumReport';
+import { buildCoverage, type CanDoCoverage, type CoverageStatus } from '../src/content/coverage';
+import { loadTargets } from '../src/content/targets';
 import { MOCK_LESSONS } from '../src/data/mockLessons';
 import type { Belt } from '../src/domain/content/types';
 import { colors } from '../src/theme/tokens';
@@ -65,6 +67,26 @@ function Stat({ label, value, testID }: { label: string; value: number; testID: 
   );
 }
 
+/** Status is told by a mark and a word, never by colour alone. */
+const STATUS_LABEL: Record<CoverageStatus, string> = { covered: '✓ Covered', thin: '~ Thin', missing: '✕ Missing' };
+
+function CanDoRow({ row }: { row: CanDoCoverage }) {
+  const id = `coverage-cando-${row.id}`;
+  return (
+    <View className={ROW} testID={id}>
+      <View className={PAIR}>
+        <Text className={`${TERM} ${HALF}`}>{row.text.en}</Text>
+        <Text className={`${TERM} ${HALF}`}>{row.text.pt}</Text>
+      </View>
+      <Text className={META}>
+        {row.id} · <Text testID={`coverage-status-${row.id}`}>{STATUS_LABEL[row.status]}</Text> · items {row.items}/
+        {row.required.minItems} · exercises {row.exercises}/{row.required.minExercises} · types {row.exerciseTypes}/
+        {row.required.minExerciseTypes}
+      </Text>
+    </View>
+  );
+}
+
 function WordRow({ word }: { word: CurriculumWordRow }) {
   const id = `curriculum-word-${word.id}`;
   return (
@@ -105,6 +127,7 @@ export default function CurriculumScreen() {
     () => buildCurriculumReport(getContentSet(), validateRegistry(), lessonTitlesFromLegacy(MOCK_LESSONS)),
     []
   );
+  const coverage = useMemo(() => buildCoverage(loadTargets(), getContentSet()), []);
   const [filters, setFilters] = useState<CurriculumFilters>({});
 
   const presentBelts = report.belts.map((section) => section.belt);
@@ -153,6 +176,28 @@ export default function CurriculumScreen() {
           </Text>
         ))
       )}
+
+      <Text className={SECTION_TITLE} accessibilityRole="header">
+        Coverage
+      </Text>
+      <Text className={META} testID="coverage-note">
+        Targets: {coverage.status}. Counts registry exercises only (multiple choice and recall); games, stories and
+        adventures are not counted yet, and older lesson exercises list no words.
+      </Text>
+      {coverage.levels.map((level) => (
+        <View key={level.level} className="mt-3" testID={`coverage-level-${level.level}`}>
+          <Text className="mb-1 font-heading text-h3 text-ink" accessibilityRole="header">
+            {level.level} ({level.belt})
+          </Text>
+          <Text className={`${META} mb-2`} testID={`coverage-summary-${level.level}`}>
+            {level.items} of {level.plannedItems} planned words · covered {level.covered} · thin {level.thin} · missing{' '}
+            {level.missing}
+          </Text>
+          {level.canDos.map((row) => (
+            <CanDoRow key={row.id} row={row} />
+          ))}
+        </View>
+      ))}
 
       <Text className={SECTION_TITLE} accessibilityRole="header">
         Words
