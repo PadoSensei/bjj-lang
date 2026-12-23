@@ -385,3 +385,79 @@ Check especially: the spelling hints in Portuguese for the vowel pairs (ship/she
 - [ ] **ex-white-sounds-r2**: Correr → Escreva "run".
 - [ ] **ex-white-sounds-r3**: Quente → Escreva "hot": começa com "h".
 - [ ] **ex-white-sounds-r4**: Isto → Escreva "this": começa com "th".
+
+## Grammar and feelings (`white-grammar`)
+
+Check especially: that "I am" is explained as both "sou" and "estou"; the a / an rule (sound, not letter); "I am thirsty" (not "I have"); and the plural "belts". Note for CUR-10: the word `vocab-white-belt` already exists here, so the gym pack should reuse it.
+
+### Words
+
+- [ ] **I am** → **Eu sou / Eu estou**  
+  Explanation: Com "I" use sempre "am". Serve para "sou" e "estou".  
+  Example: I am a student. → Eu sou aluno.
+- [ ] **You are** → **Você é / Você está**  
+  Explanation: Com "you" use "are".  
+  Example: You are ready. → Você está pronto.
+- [ ] **I have** → **Eu tenho**  
+  Explanation: Use para dizer o que você tem. Com "I" é "have".  
+  Example: I have a belt. → Eu tenho uma faixa.
+- [ ] **Fine** → **Bem**  
+  Explanation: Use para dizer que você está bem.  
+  Example: I am fine. → Eu estou bem.
+- [ ] **Happy** → **Feliz**  
+  Explanation: Use para dizer que você está contente.  
+  Example: I am happy. → Eu estou feliz.
+- [ ] **Thirsty** → **Com sede**  
+  Explanation: Em inglês você "é" com sede: "I am thirsty". Não use "have".  
+  Example: I am thirsty. → Eu estou com sede.
+- [ ] **A / An** → **Um / Uma**  
+  Explanation: Use "a" antes de som de consoante (a belt). Use "an" antes de som de vogal (an arm).  
+  Example: I have an arm. → Eu tenho um braço.
+- [ ] **The** → **O / A**  
+  Explanation: Use para uma coisa que os dois já conhecem.  
+  Example: The belt is white. → A faixa é branca.
+- [ ] **Not** → **Não**  
+  Explanation: Coloque depois de "am", "is" ou "are" para negar.  
+  Example: I am not tired. → Eu não estou cansado.
+- [ ] **Belt** → **Faixa**  
+  Explanation: A faixa que mostra o seu nível no Jiu-Jitsu.  
+  Example: I have a belt. → Eu tenho uma faixa.
+- [ ] **Belts** → **Faixas**  
+  Explanation: Para mais de uma faixa, coloque "s" no fim.  
+  Example: Two belts. → Duas faixas.
+
+### Story: Como eu me sinto (How I feel)
+
+- [ ] p1: I am a student. I am happy.  →  Eu sou aluno. Eu estou feliz.
+- [ ] p2: I have a belt. The belt is white.  →  Eu tenho uma faixa. A faixa é branca.
+- [ ] p3: I have an arm. It hurts.  →  Eu tenho um braço. Dói.
+- [ ] p4: I am not tired. I am fine.  →  Eu não estou cansado. Eu estou bem.
+- [ ] p5: You are thirsty. Two belts.  →  Você está com sede. Duas faixas.
+
+### Adventure: Como eu me sinto
+
+- [ ] **feel**: The teacher asks: how are you? → O professor pergunta: como você está?
+  - Choice "I am fine." → feedback: Muito bem! "I am fine" quer dizer "estou bem".
+  - Choice "I have fine." → feedback: Ops! Para como você está, use "I am", não "I have".
+- [ ] **belt**: Teacher: do you have a belt? → Professor: você tem uma faixa?
+  - Choice "I have a belt." → feedback: Certo! "Belt" pede "a".
+  - Choice "I have an belt." → feedback: Ops! "Belt" começa com consoante: use "a".
+- [ ] **thirst**: Class is hard. You want water. → A aula é difícil. Você quer água.
+  - Choice "I am thirsty." → feedback: Muito bem! Em inglês você "é" com sede.
+  - Choice "I have thirsty." → feedback: Ops! Não use "have" para sede. Use "I am thirsty".
+- [ ] **good-end**: Good grammar! OSS! → Boa gramática! OSS!
+
+### Exercises
+
+- [ ] **ex-white-grammar-v1**: Complete: ___ a student. → Com "I" use "am".
+- [ ] **ex-white-grammar-v2**: Complete: You ___ ready. → Com "you" use "are".
+- [ ] **ex-white-grammar-v3**: Complete: I ___ a belt. → Com "I" use "have" para dizer o que você tem.
+- [ ] **ex-white-grammar-r1**: Eu tenho → Escreva "I have".
+- [ ] **ex-white-grammar-v4**: Qual palavra quer dizer "feliz"? → "Happy" quer dizer feliz.
+- [ ] **ex-white-grammar-v5**: Qual frase quer dizer "Estou com sede"? → Em inglês você "é" com sede: "I am thirsty".
+- [ ] **ex-white-grammar-r2**: Estou bem → Escreva "I am fine".
+- [ ] **ex-white-grammar-v6**: Complete: I have ___ belt. → "Belt" começa com som de consoante: use "a".
+- [ ] **ex-white-grammar-v7**: Complete: I have ___ arm. → "Arm" começa com som de vogal: use "an".
+- [ ] **ex-white-grammar-v8**: Qual é o plural de "belt"? → Para mais de um, coloque "s": "belts".
+- [ ] **ex-white-grammar-v9**: Complete: I am ___ tired. → Coloque "not" depois de "am" para dizer não.
+- [ ] **ex-white-grammar-r3**: Faixas → Escreva "belts", com "s" no fim.
