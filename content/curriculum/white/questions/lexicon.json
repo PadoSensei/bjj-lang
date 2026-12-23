@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-what",
+      "termEn": "What",
+      "termPt": "O que / Qual",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar sobre uma coisa."
+      },
+      "exampleEn": "What is this?",
+      "examplePt": "O que é isto?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-who",
+      "termEn": "Who",
+      "termPt": "Quem",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar sobre uma pessoa."
+      },
+      "exampleEn": "Who is the teacher?",
+      "examplePt": "Quem é o professor?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-where",
+      "termEn": "Where",
+      "termPt": "Onde",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar o lugar."
+      },
+      "exampleEn": "Where is the mat?",
+      "examplePt": "Onde está o tatame?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-when",
+      "termEn": "When",
+      "termPt": "Quando",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar o momento."
+      },
+      "exampleEn": "When is class?",
+      "examplePt": "Quando é a aula?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-how",
+      "termEn": "How",
+      "termPt": "Como",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar como algo está ou como fazer."
+      },
+      "exampleEn": "How are you?",
+      "examplePt": "Como você está?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-repeat",
+      "termEn": "Repeat",
+      "termPt": "Repetir",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir que a pessoa diga de novo."
+      },
+      "exampleEn": "Repeat, please.",
+      "examplePt": "Repita, por favor.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-slowly",
+      "termEn": "Slowly",
+      "termPt": "Devagar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir que a pessoa fale mais devagar."
+      },
+      "exampleEn": "Slowly, please.",
+      "examplePt": "Devagar, por favor.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-mean",
+      "termEn": "Mean",
+      "termPt": "Significar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "\"What does it mean?\" quer dizer \"O que isso significa?\"."
+      },
+      "exampleEn": "What does this mean?",
+      "examplePt": "O que isto significa?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-word",
+      "termEn": "Word",
+      "termPt": "Palavra",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma palavra da língua inglesa."
+      },
+      "exampleEn": "I know this word.",
+      "examplePt": "Eu conheço esta palavra.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
