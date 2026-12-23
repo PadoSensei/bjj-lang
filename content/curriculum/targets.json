@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "status": "draft",
+  "note": "Draft for owner review (CUR-1, #122). Counts and word targets are planning numbers chosen by the owner, not an official standard. Wording follows the CEFR Companion Volume level descriptors; the owner approves the final list.",
+  "defaults": {
+    "minItems": 3,
+    "minExercises": 2,
+    "minExerciseTypes": 2
+  },
+  "levels": [
+    {
+      "level": "pre-A1",
+      "belt": "white",
+      "maxWordsPerSentence": 6,
+      "plannedItems": 60,
+      "grammarCeiling": "Imperatives, I am / my name is, yes/no answers.",
+      "canDos": [
+        {
+          "id": "pre-a1.sound.01",
+          "topic": "sound",
+          "text": {
+            "en": "Hear and say the vowel sounds that differ from Portuguese (ship / sheep).",
+            "pt": "Ouvir e dizer as vogais que diferem do português (ship / sheep)."
+          }
+        },
+        {
+          "id": "pre-a1.sound.02",
+          "topic": "sound",
+          "text": {
+            "en": "Hear and say th, and the English r and h.",
+            "pt": "Ouvir e dizer th e os sons de r e h do inglês."
+          }
+        },
+        {
+          "id": "pre-a1.greet.01",
+          "topic": "greetings",
+          "text": {
+            "en": "Say hello and goodbye to the professor and teammates.",
+            "pt": "Dizer olá e tchau ao professor e aos colegas."
+          }
+        },
+        {
+          "id": "pre-a1.greet.02",
+          "topic": "greetings",
+          "text": {
+            "en": "Say OSS and know when to use it.",
+            "pt": "Dizer OSS e saber quando usar."
+          }
+        },
+        {
+          "id": "pre-a1.name.01",
+          "topic": "people",
+          "text": {
+            "en": "Say my name and ask someone's name.",
+            "pt": "Dizer meu nome e perguntar o nome de alguém."
+          }
+        },
+        {
+          "id": "pre-a1.polite.01",
+          "topic": "politeness",
+          "text": {
+            "en": "Say please, thank you, sorry and excuse me.",
+            "pt": "Dizer please, thank you, sorry e excuse me."
+          }
+        },
+        {
+          "id": "pre-a1.number.01",
+          "topic": "numbers",
+          "text": {
+            "en": "Count from one to twenty.",
+            "pt": "Contar de um a vinte."
+          }
+        },
+        {
+          "id": "pre-a1.body.01",
+          "topic": "body",
+          "text": {
+            "en": "Name eight body parts used in drills.",
+            "pt": "Nomear oito partes do corpo usadas nos treinos."
+          }
+        },
+        {
+          "id": "pre-a1.command.01",
+          "topic": "commands",
+          "text": {
+            "en": "Understand stop, tap, again, slow and go.",
+            "pt": "Entender stop, tap, again, slow e go."
+          }
+        },
+        {
+          "id": "pre-a1.help.01",
+          "topic": "help",
+          "text": {
+            "en": "Say I don't understand and ask for help.",
+            "pt": "Dizer I don't understand e pedir ajuda."
+          }
+        },
+        {
+          "id": "pre-a1.yesno.01",
+          "topic": "answers",
+          "text": {
+            "en": "Answer yes or no to a simple question.",
+            "pt": "Responder yes ou no a uma pergunta simples."
+          }
+        },
+        {
+          "id": "pre-a1.gym.01",
+          "topic": "gym",
+          "text": {
+            "en": "Name six things in the academy (mat, gi, belt, door, bag, water).",
+            "pt": "Nomear seis coisas na academia (mat, gi, belt, door, bag, water)."
+          }
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "belt": "white",
+      "maxWordsPerSentence": 6,
+      "plannedItems": 200,
+      "grammarCeiling": "Present simple, imperatives, be and have, can for requests, a/an/the, plurals, simple negatives, question words.",
+      "canDos": [
+        {
+          "id": "a1.intro.01",
+          "topic": "people",
+          "text": {
+            "en": "Introduce myself: name, where I am from, I am a student.",
+            "pt": "Apresentar-me: nome, de onde sou, sou aluno."
+          }
+        },
+        {
+          "id": "a1.intro.02",
+          "topic": "people",
+          "text": {
+            "en": "Say how long I have trained.",
+            "pt": "Dizer há quanto tempo treino."
+          }
+        },
+        {
+          "id": "a1.ask.01",
+          "topic": "questions",
+          "text": {
+            "en": "Ask basic questions with what, who, where, when and how.",
+            "pt": "Fazer perguntas básicas com what, who, where, when e how."
+          }
+        },
+        {
+          "id": "a1.ask.02",
+          "topic": "questions",
+          "text": {
+            "en": "Ask someone to repeat or to speak slowly.",
+            "pt": "Pedir para repetir ou falar devagar."
+          }
+        },
+        {
+          "id": "a1.ask.03",
+          "topic": "questions",
+          "text": {
+            "en": "Ask what a word means.",
+            "pt": "Perguntar o que uma palavra significa."
+          }
+        },
+        {
+          "id": "a1.number.01",
+          "topic": "numbers",
+          "text": {
+            "en": "Use numbers up to one hundred.",
+            "pt": "Usar números até cem."
+          }
+        },
+        {
+          "id": "a1.time.01",
+          "topic": "time",
+          "text": {
+            "en": "Say and understand days, months and class times.",
+            "pt": "Dizer e entender dias, meses e horários de aula."
+          }
+        },
+        {
+          "id": "a1.time.02",
+          "topic": "time",
+          "text": {
+            "en": "Read a class timetable.",
+            "pt": "Ler a grade de horários das aulas."
+          }
+        },
+        {
+          "id": "a1.gym.01",
+          "topic": "gym",
+          "text": {
+            "en": "Find things and places in the academy.",
+            "pt": "Encontrar coisas e lugares na academia."
+          }
+        },
+        {
+          "id": "a1.gym.02",
+          "topic": "gym",
+          "text": {
+            "en": "Ask about membership and prices.",
+            "pt": "Perguntar sobre matrícula e preços."
+          }
+        },
+        {
+          "id": "a1.drill.01",
+          "topic": "drills",
+          "text": {
+            "en": "Follow short drill instructions (switch partner, one more).",
+            "pt": "Seguir instruções curtas de treino (switch partner, one more)."
+          }
+        },
+        {
+          "id": "a1.drill.02",
+          "topic": "drills",
+          "text": {
+            "en": "Name the main positions and basic techniques.",
+            "pt": "Nomear as principais posições e técnicas básicas."
+          }
+        },
+        {
+          "id": "a1.body.02",
+          "topic": "body",
+          "text": {
+            "en": "Say where it hurts.",
+            "pt": "Dizer onde dói."
+          }
+        },
+        {
+          "id": "a1.grammar.01",
+          "topic": "grammar",
+          "text": {
+            "en": "Use be and have in short present sentences.",
+            "pt": "Usar be e have em frases curtas no presente."
+          }
+        },
+        {
+          "id": "a1.grammar.02",
+          "topic": "grammar",
+          "text": {
+            "en": "Use present simple (go, do, want) and can for requests.",
+            "pt": "Usar o presente simples (go, do, want) e can para pedidos."
+          }
+        },
+        {
+          "id": "a1.grammar.03",
+          "topic": "grammar",
+          "text": {
+            "en": "Use a, an, the, plural nouns and negatives.",
+            "pt": "Usar a, an, the, plurais e negativas."
+          }
+        },
+        {
+          "id": "a1.feel.01",
+          "topic": "feelings",
+          "text": {
+            "en": "Say how I feel (tired, fine, hurt).",
+            "pt": "Dizer como me sinto (tired, fine, hurt)."
+          }
+        },
+        {
+          "id": "a1.polite.02",
+          "topic": "politeness",
+          "text": {
+            "en": "Make polite requests (can you, please).",
+            "pt": "Fazer pedidos educados (can you, please)."
+          }
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "belt": "blue",
+      "maxWordsPerSentence": 12,
+      "plannedItems": 250,
+      "grammarCeiling": "Adds past simple, going to, can / can't, comparatives, because / but / so, simple advice (you should).",
+      "canDos": [
+        {
+          "id": "a2.past.01",
+          "topic": "past",
+          "text": {
+            "en": "Say what I trained yesterday or last week.",
+            "pt": "Dizer o que treinei ontem ou na semana passada."
+          }
+        },
+        {
+          "id": "a2.past.02",
+          "topic": "past",
+          "text": {
+            "en": "Tell a short event in order (first, then, after that).",
+            "pt": "Contar um evento curto em ordem (first, then, after that)."
+          }
+        },
+        {
+          "id": "a2.future.01",
+          "topic": "future",
+          "text": {
+            "en": "Say my plans with going to.",
+            "pt": "Dizer meus planos com going to."
+          }
+        },
+        {
+          "id": "a2.explain.01",
+          "topic": "technique",
+          "text": {
+            "en": "Describe a movement in three steps.",
+            "pt": "Descrever um movimento em três passos."
+          }
+        },
+        {
+          "id": "a2.feedback.01",
+          "topic": "technique",
+          "text": {
+            "en": "Understand and answer a correction from the professor.",
+            "pt": "Entender e responder a uma correção do professor."
+          }
+        },
+        {
+          "id": "a2.compare.01",
+          "topic": "grammar",
+          "text": {
+            "en": "Compare positions or people (stronger, faster, better than).",
+            "pt": "Comparar posições ou pessoas (stronger, faster, better than)."
+          }
+        },
+        {
+          "id": "a2.reason.01",
+          "topic": "grammar",
+          "text": {
+            "en": "Give a simple reason with because, but and so.",
+            "pt": "Dar um motivo simples com because, but e so."
+          }
+        },
+        {
+          "id": "a2.health.01",
+          "topic": "health",
+          "text": {
+            "en": "Describe an injury and when it started.",
+            "pt": "Descrever uma lesão e quando começou."
+          }
+        },
+        {
+          "id": "a2.health.02",
+          "topic": "health",
+          "text": {
+            "en": "Talk to a physio or doctor at a basic level.",
+            "pt": "Conversar com fisioterapeuta ou médico em nível básico."
+          }
+        },
+        {
+          "id": "a2.comp.01",
+          "topic": "competition",
+          "text": {
+            "en": "Understand competition basics: weight class, rules, result.",
+            "pt": "Entender o básico de competição: categoria de peso, regras, resultado."
+          }
+        },
+        {
+          "id": "a2.social.01",
+          "topic": "social",
+          "text": {
+            "en": "Chat at open mat about preferences and routines.",
+            "pt": "Conversar no open mat sobre preferências e rotinas."
+          }
+        },
+        {
+          "id": "a2.sparring.01",
+          "topic": "social",
+          "text": {
+            "en": "Negotiate a roll (want to roll? slow down, one more round).",
+            "pt": "Negociar um treino (want to roll? slow down, one more round)."
+          }
+        },
+        {
+          "id": "a2.advice.01",
+          "topic": "grammar",
+          "text": {
+            "en": "Understand and give simple advice (you should, you need to).",
+            "pt": "Entender e dar conselhos simples (you should, you need to)."
+          }
+        }
+      ]
+    }
+  ]
+}
