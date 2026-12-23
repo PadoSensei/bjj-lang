@@ -1,0 +1,162 @@
+{
+  "id": "story-white-sounds",
+  "belt": "white",
+  "title": {
+    "en": "Sounds in class",
+    "pt": "Sons na aula"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Eu vejo uma ovelha.",
+      "tokens": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "see"
+        },
+        {
+          "text": "a"
+        },
+        {
+          "text": "sheep",
+          "itemId": "vocab-white-sheep"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Eu sento. Este é o meu assento.",
+      "tokens": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "sit",
+          "itemId": "vocab-white-sit"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "This",
+          "itemId": "vocab-white-this"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "my"
+        },
+        {
+          "text": "seat",
+          "itemId": "vocab-white-seat"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Eu acho que sim. Isso está certo.",
+      "tokens": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "think",
+          "itemId": "vocab-white-think"
+        },
+        {
+          "text": "so"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "That"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "right",
+          "itemId": "vocab-white-right"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Está quente. Eu corro.",
+      "tokens": [
+        {
+          "text": "It"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "hot",
+          "itemId": "vocab-white-hot"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I"
+        },
+        {
+          "text": "run",
+          "itemId": "vocab-white-run"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "O navio está na piscina.",
+      "tokens": [
+        {
+          "text": "The"
+        },
+        {
+          "text": "ship",
+          "itemId": "vocab-white-ship"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "in"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "pool",
+          "itemId": "vocab-white-pool"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-sounds-v1",
+    "ex-white-sounds-v2"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

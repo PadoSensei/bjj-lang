@@ -1,0 +1,165 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-ship",
+      "termEn": "Ship",
+      "termPt": "Navio",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O som é curto e relaxado, como um \"i\" rápido. Não é \"chip\"."
+      },
+      "exampleEn": "The ship is big.",
+      "examplePt": "O navio é grande.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sheep",
+      "termEn": "Sheep",
+      "termPt": "Ovelha",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O som é longo, como um \"i\" esticado: \"iii\"."
+      },
+      "exampleEn": "I see a sheep.",
+      "examplePt": "Eu vejo uma ovelha.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sit",
+      "termEn": "Sit",
+      "termPt": "Sentar",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O som é curto e relaxado, como um \"i\" rápido."
+      },
+      "exampleEn": "I sit here.",
+      "examplePt": "Eu sento aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-seat",
+      "termEn": "Seat",
+      "termPt": "Assento",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O som é longo, como um \"i\" esticado: \"iii\"."
+      },
+      "exampleEn": "This is my seat.",
+      "examplePt": "Este é o meu assento.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-pool",
+      "termEn": "Pool",
+      "termPt": "Piscina",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O som \"oo\" é longo, com os lábios bem redondos."
+      },
+      "exampleEn": "The pool is cold.",
+      "examplePt": "A piscina é fria.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-think",
+      "termEn": "Think",
+      "termPt": "Pensar",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Coloque a ponta da língua entre os dentes e sopre. Não é \"t\" nem \"f\"."
+      },
+      "exampleEn": "I think so.",
+      "examplePt": "Eu acho que sim.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-this",
+      "termEn": "This",
+      "termPt": "Isto / Este",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Comece com a língua entre os dentes e use a voz (o \"th\" vibrado)."
+      },
+      "exampleEn": "This is my mat.",
+      "examplePt": "Este é o meu tatame.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-right",
+      "termEn": "Right",
+      "termPt": "Certo",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O \"r\" inglês: a língua não toca o céu da boca. Não é o \"r\" de \"rato\"."
+      },
+      "exampleEn": "That is right.",
+      "examplePt": "Isso está certo.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-run",
+      "termEn": "Run",
+      "termPt": "Correr",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Comece com o \"r\" inglês, com os lábios um pouco redondos."
+      },
+      "exampleEn": "I run fast.",
+      "examplePt": "Eu corro rápido.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-hot",
+      "termEn": "Hot",
+      "termPt": "Quente",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O \"h\" inglês é um sopro suave. Em português o \"h\" não tem som."
+      },
+      "exampleEn": "It is hot.",
+      "examplePt": "Está quente.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}

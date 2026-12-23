@@ -314,3 +314,74 @@ Words to check with extra care: Vai (Go), Obrigado/Obrigada, Eu sou aluna, Tempo
 
 - [ ] sb-communication-1: Como se diz "Eu estou cansado" em inglês?  Answer: I am tired
 - [ ] mp-communication-1: Ligue cada frase à sua tradução.  Pairs: I don't understand = Não entendo; Help = Ajuda; Wait = Espera; Tired = Cansado; OK = Tudo bem; It hurts = Dói; You = Você; We = Nós
+
+## Sounds (`white-sounds`)
+
+Check especially: the spelling hints in Portuguese for the vowel pairs (ship/sheep, sit/seat, pull/pool), th, English r and h. These explanations only describe sounds in writing; there is no audio yet, so a reviewer who can say them aloud should confirm the descriptions are right and not misleading.
+
+### Words
+
+- [ ] **Ship** → **Navio**  
+  Explanation: O som é curto e relaxado, como um "i" rápido. Não é "chip".  
+  Example: The ship is big. → O navio é grande.
+- [ ] **Sheep** → **Ovelha**  
+  Explanation: O som é longo, como um "i" esticado: "iii".  
+  Example: I see a sheep. → Eu vejo uma ovelha.
+- [ ] **Sit** → **Sentar**  
+  Explanation: O som é curto e relaxado, como um "i" rápido.  
+  Example: I sit here. → Eu sento aqui.
+- [ ] **Seat** → **Assento**  
+  Explanation: O som é longo, como um "i" esticado: "iii".  
+  Example: This is my seat. → Este é o meu assento.
+- [ ] **Pool** → **Piscina**  
+  Explanation: O som "oo" é longo, com os lábios bem redondos.  
+  Example: The pool is cold. → A piscina é fria.
+- [ ] **Think** → **Pensar**  
+  Explanation: Coloque a ponta da língua entre os dentes e sopre. Não é "t" nem "f".  
+  Example: I think so. → Eu acho que sim.
+- [ ] **This** → **Isto / Este**  
+  Explanation: Comece com a língua entre os dentes e use a voz (o "th" vibrado).  
+  Example: This is my mat. → Este é o meu tatame.
+- [ ] **Right** → **Certo**  
+  Explanation: O "r" inglês: a língua não toca o céu da boca. Não é o "r" de "rato".  
+  Example: That is right. → Isso está certo.
+- [ ] **Run** → **Correr**  
+  Explanation: Comece com o "r" inglês, com os lábios um pouco redondos.  
+  Example: I run fast. → Eu corro rápido.
+- [ ] **Hot** → **Quente**  
+  Explanation: O "h" inglês é um sopro suave. Em português o "h" não tem som.  
+  Example: It is hot. → Está quente.
+
+### Story: Sons na aula (Sounds in class)
+
+- [ ] p1: I see a sheep.  →  Eu vejo uma ovelha.
+- [ ] p2: I sit. This is my seat.  →  Eu sento. Este é o meu assento.
+- [ ] p3: I think so. That is right.  →  Eu acho que sim. Isso está certo.
+- [ ] p4: It is hot. I run.  →  Está quente. Eu corro.
+- [ ] p5: The ship is in the pool.  →  O navio está na piscina.
+
+### Adventure: Sons na aula
+
+- [ ] **animal**: The teacher points at a sheep. Which word? → O professor aponta para uma ovelha. Qual palavra?
+  - Choice "Sheep" → feedback: Muito bem! "Sheep" tem o som longo "ee".
+  - Choice "Ship" → feedback: Ops! "Ship" é navio. Ovelha é "sheep".
+- [ ] **seat**: Now find the place to sit. → Agora ache o lugar para sentar.
+  - Choice "Seat" → feedback: Certo! "Seat" é o assento.
+  - Choice "Pool" → feedback: Ops! "Pool" é piscina. O assento é "seat".
+- [ ] **hot**: You run. Now you are hot. → Você corre. Agora você está com calor.
+  - Choice "I am hot." → feedback: Muito bem! "Hot" começa com o sopro do "h".
+  - Choice "I am right." → feedback: Ops! "Right" é certo. Calor é "hot".
+- [ ] **good-end**: Good sounds! OSS! → Bons sons! OSS!
+
+### Exercises
+
+- [ ] **ex-white-sounds-v1**: Qual palavra tem o som longo "iii"? → "Sheep" tem "ee": som longo. "Ship" e "sit" têm "i": som curto.
+- [ ] **ex-white-sounds-v2**: Qual palavra quer dizer "assento"? → "Seat" é o assento. "Sit" é o verbo sentar.
+- [ ] **ex-white-sounds-r1**: Ovelha → Escreva "sheep", com "ee" e "sh".
+- [ ] **ex-white-sounds-v3**: Qual palavra quer dizer "piscina"? → "Pool" tem "oo": som longo. "Pull" tem som curto.
+- [ ] **ex-white-sounds-v4**: Qual palavra começa com o som "th"? → "Think" começa com "th": língua entre os dentes.
+- [ ] **ex-white-sounds-v5**: Qual palavra começa com o som de "h" soprado? → "Hand" começa com um sopro: "h". Em português o "h" é mudo.
+- [ ] **ex-white-sounds-v6**: Qual palavra quer dizer "certo"? → "Right" começa com o "r" inglês.
+- [ ] **ex-white-sounds-r2**: Correr → Escreva "run".
+- [ ] **ex-white-sounds-r3**: Quente → Escreva "hot": começa com "h".
+- [ ] **ex-white-sounds-r4**: Isto → Escreva "this": começa com "th".

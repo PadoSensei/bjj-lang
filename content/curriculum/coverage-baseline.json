@@ -2,8 +2,6 @@
   "note": "Can-dos allowed to be below their coverage minimums while the White Belt packs are written (CUR-6 to CUR-13). Ratchet: remove an id as soon as it is covered; the gate test fails if a listed id is already covered, or an unlisted pre-A1/A1 can-do drops below target. Delete this file when empty. A2 is report-only until CUR-18.",
   "allowBelowTarget": {
     "pre-A1": [
-      "pre-a1.sound.01",
-      "pre-a1.sound.02",
       "pre-a1.greet.01",
       "pre-a1.greet.02",
       "pre-a1.name.01",

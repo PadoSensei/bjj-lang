@@ -1,0 +1,293 @@
+[
+  {
+    "id": "ex-white-sounds-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra tem o som longo \"iii\"?",
+      "en": "Which word has the long \"eee\" sound?"
+    },
+    "options": [
+      {
+        "pt": "Ship",
+        "en": "Ship"
+      },
+      {
+        "pt": "Sheep",
+        "en": "Sheep"
+      },
+      {
+        "pt": "Sit",
+        "en": "Sit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Sheep\" tem \"ee\": som longo. \"Ship\" e \"sit\" têm \"i\": som curto.",
+      "en": "\"Sheep\" has \"ee\": a long sound. \"Ship\" and \"sit\" have \"i\": a short sound."
+    },
+    "itemIds": [
+      "vocab-white-ship",
+      "vocab-white-sheep",
+      "vocab-white-sit"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.01"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"assento\"?",
+      "en": "Which word means \"assento\"?"
+    },
+    "options": [
+      {
+        "pt": "Sit",
+        "en": "Sit"
+      },
+      {
+        "pt": "Seat",
+        "en": "Seat"
+      },
+      {
+        "pt": "Ship",
+        "en": "Ship"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Seat\" é o assento. \"Sit\" é o verbo sentar.",
+      "en": "\"Seat\" is the chair. \"Sit\" is the verb."
+    },
+    "itemIds": [
+      "vocab-white-seat",
+      "vocab-white-sit",
+      "vocab-white-ship"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.01"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Ovelha",
+      "en": "Sheep"
+    },
+    "targetAnswer": {
+      "pt": "Ovelha",
+      "en": "Sheep"
+    },
+    "explanation": {
+      "pt": "Escreva \"sheep\", com \"ee\" e \"sh\".",
+      "en": "Write \"sheep\", with \"ee\" and \"sh\"."
+    },
+    "itemIds": [
+      "vocab-white-sheep"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.01"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"piscina\"?",
+      "en": "Which word means \"piscina\"?"
+    },
+    "options": [
+      {
+        "pt": "Pull",
+        "en": "Pull"
+      },
+      {
+        "pt": "Pool",
+        "en": "Pool"
+      },
+      {
+        "pt": "Pill",
+        "en": "Pill"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Pool\" tem \"oo\": som longo. \"Pull\" tem som curto.",
+      "en": "\"Pool\" has \"oo\": a long sound. \"Pull\" is short."
+    },
+    "itemIds": [
+      "vocab-white-pool",
+      "vocab-white-pull"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.01"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra começa com o som \"th\"?",
+      "en": "Which word starts with the \"th\" sound?"
+    },
+    "options": [
+      {
+        "pt": "Think",
+        "en": "Think"
+      },
+      {
+        "pt": "Sink",
+        "en": "Sink"
+      },
+      {
+        "pt": "Pink",
+        "en": "Pink"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Think\" começa com \"th\": língua entre os dentes.",
+      "en": "\"Think\" starts with \"th\": tongue between the teeth."
+    },
+    "itemIds": [
+      "vocab-white-think"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra começa com o som de \"h\" soprado?",
+      "en": "Which word starts with the breathy \"h\" sound?"
+    },
+    "options": [
+      {
+        "pt": "And",
+        "en": "And"
+      },
+      {
+        "pt": "Hand",
+        "en": "Hand"
+      },
+      {
+        "pt": "Ant",
+        "en": "Ant"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Hand\" começa com um sopro: \"h\". Em português o \"h\" é mudo.",
+      "en": "\"Hand\" starts with a breath: \"h\". In Portuguese the \"h\" is silent."
+    },
+    "itemIds": [
+      "vocab-white-hand"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"certo\"?",
+      "en": "Which word means \"certo\"?"
+    },
+    "options": [
+      {
+        "pt": "Light",
+        "en": "Light"
+      },
+      {
+        "pt": "Right",
+        "en": "Right"
+      },
+      {
+        "pt": "Night",
+        "en": "Night"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "pt": "\"Right\" começa com o \"r\" inglês.",
+      "en": "\"Right\" starts with the English \"r\"."
+    },
+    "itemIds": [
+      "vocab-white-right"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Correr",
+      "en": "Run"
+    },
+    "targetAnswer": {
+      "pt": "Correr",
+      "en": "Run"
+    },
+    "explanation": {
+      "pt": "Escreva \"run\".",
+      "en": "Write \"run\"."
+    },
+    "itemIds": [
+      "vocab-white-run"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Quente",
+      "en": "Hot"
+    },
+    "targetAnswer": {
+      "pt": "Quente",
+      "en": "Hot"
+    },
+    "explanation": {
+      "pt": "Escreva \"hot\": começa com \"h\".",
+      "en": "Write \"hot\": it starts with \"h\"."
+    },
+    "itemIds": [
+      "vocab-white-hot"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  },
+  {
+    "id": "ex-white-sounds-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Isto",
+      "en": "This"
+    },
+    "targetAnswer": {
+      "pt": "Isto",
+      "en": "This"
+    },
+    "explanation": {
+      "pt": "Escreva \"this\": começa com \"th\".",
+      "en": "Write \"this\": it starts with \"th\"."
+    },
+    "itemIds": [
+      "vocab-white-this"
+    ],
+    "canDoIds": [
+      "pre-a1.sound.02"
+    ]
+  }
+]
