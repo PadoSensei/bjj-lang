@@ -1,0 +1,123 @@
+{
+  "id": "scn-white-grammar",
+  "belt": "white",
+  "title": {
+    "en": "How I feel",
+    "pt": "Como eu me sinto"
+  },
+  "startNodeId": "feel",
+  "nodes": {
+    "feel": {
+      "narrative": {
+        "en": "The teacher asks: how are you?",
+        "pt": "O professor pergunta: como você está?"
+      },
+      "choices": [
+        {
+          "id": "fine",
+          "text": "I am fine.",
+          "itemIds": [
+            "vocab-white-i-am",
+            "vocab-white-fine"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"I am fine\" quer dizer \"estou bem\".",
+            "en": "Well done! \"I am fine\" means you feel good."
+          },
+          "nextNodeId": "belt"
+        },
+        {
+          "id": "have-fine",
+          "text": "I have fine.",
+          "itemIds": [
+            "vocab-white-i-have"
+          ],
+          "feedback": {
+            "pt": "Ops! Para como você está, use \"I am\", não \"I have\".",
+            "en": "Oops! For how you feel, use \"I am\", not \"I have\"."
+          },
+          "nextNodeId": "feel"
+        }
+      ]
+    },
+    "belt": {
+      "narrative": {
+        "en": "Teacher: do you have a belt?",
+        "pt": "Professor: você tem uma faixa?"
+      },
+      "choices": [
+        {
+          "id": "have",
+          "text": "I have a belt.",
+          "itemIds": [
+            "vocab-white-i-have",
+            "vocab-white-a-an",
+            "vocab-white-belt"
+          ],
+          "feedback": {
+            "pt": "Certo! \"Belt\" pede \"a\".",
+            "en": "Right! \"Belt\" takes \"a\"."
+          },
+          "nextNodeId": "thirst"
+        },
+        {
+          "id": "an",
+          "text": "I have an belt.",
+          "itemIds": [
+            "vocab-white-a-an"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Belt\" começa com consoante: use \"a\".",
+            "en": "Oops! \"Belt\" starts with a consonant: use \"a\"."
+          },
+          "nextNodeId": "belt"
+        }
+      ]
+    },
+    "thirst": {
+      "narrative": {
+        "en": "Class is hard. You want water.",
+        "pt": "A aula é difícil. Você quer água."
+      },
+      "choices": [
+        {
+          "id": "thirsty",
+          "text": "I am thirsty.",
+          "itemIds": [
+            "vocab-white-i-am",
+            "vocab-white-thirsty"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Em inglês você \"é\" com sede.",
+            "en": "Well done! In English you \"are\" thirsty."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "have-thirsty",
+          "text": "I have thirsty.",
+          "itemIds": [
+            "vocab-white-i-have",
+            "vocab-white-thirsty"
+          ],
+          "feedback": {
+            "pt": "Ops! Não use \"have\" para sede. Use \"I am thirsty\".",
+            "en": "Oops! Do not use \"have\" for thirst. Use \"I am thirsty\"."
+          },
+          "nextNodeId": "thirst"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Good grammar! OSS!",
+        "pt": "Boa gramática! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

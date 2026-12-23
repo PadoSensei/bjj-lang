@@ -1,0 +1,172 @@
+{
+  "id": "story-white-grammar",
+  "belt": "white",
+  "title": {
+    "en": "How I feel",
+    "pt": "Como eu me sinto"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Eu sou aluno. Eu estou feliz.",
+      "tokens": [
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "a"
+        },
+        {
+          "text": "student"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "happy",
+          "itemId": "vocab-white-happy"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Eu tenho uma faixa. A faixa é branca.",
+      "tokens": [
+        {
+          "text": "I have",
+          "itemId": "vocab-white-i-have"
+        },
+        {
+          "text": "a",
+          "itemId": "vocab-white-a-an"
+        },
+        {
+          "text": "belt",
+          "itemId": "vocab-white-belt"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "The",
+          "itemId": "vocab-white-the"
+        },
+        {
+          "text": "belt",
+          "itemId": "vocab-white-belt"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "white"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Eu tenho um braço. Dói.",
+      "tokens": [
+        {
+          "text": "I have",
+          "itemId": "vocab-white-i-have"
+        },
+        {
+          "text": "an",
+          "itemId": "vocab-white-a-an"
+        },
+        {
+          "text": "arm",
+          "itemId": "vocab-white-arm"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "It hurts",
+          "itemId": "vocab-white-it-hurts"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Eu não estou cansado. Eu estou bem.",
+      "tokens": [
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "not",
+          "itemId": "vocab-white-not"
+        },
+        {
+          "text": "tired",
+          "itemId": "vocab-white-tired"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "fine",
+          "itemId": "vocab-white-fine"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Você está com sede. Duas faixas.",
+      "tokens": [
+        {
+          "text": "You are",
+          "itemId": "vocab-white-you-are"
+        },
+        {
+          "text": "thirsty",
+          "itemId": "vocab-white-thirsty"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Two"
+        },
+        {
+          "text": "belts",
+          "itemId": "vocab-white-belts"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-grammar-v1",
+    "ex-white-grammar-v4"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

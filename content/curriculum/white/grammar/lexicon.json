@@ -1,0 +1,181 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-i-am",
+      "termEn": "I am",
+      "termPt": "Eu sou / Eu estou",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Com \"I\" use sempre \"am\". Serve para \"sou\" e \"estou\"."
+      },
+      "exampleEn": "I am a student.",
+      "examplePt": "Eu sou aluno.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-you-are",
+      "termEn": "You are",
+      "termPt": "Você é / Você está",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Com \"you\" use \"are\"."
+      },
+      "exampleEn": "You are ready.",
+      "examplePt": "Você está pronto.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-i-have",
+      "termEn": "I have",
+      "termPt": "Eu tenho",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer o que você tem. Com \"I\" é \"have\"."
+      },
+      "exampleEn": "I have a belt.",
+      "examplePt": "Eu tenho uma faixa.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-fine",
+      "termEn": "Fine",
+      "termPt": "Bem",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer que você está bem."
+      },
+      "exampleEn": "I am fine.",
+      "examplePt": "Eu estou bem.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-happy",
+      "termEn": "Happy",
+      "termPt": "Feliz",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer que você está contente."
+      },
+      "exampleEn": "I am happy.",
+      "examplePt": "Eu estou feliz.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-thirsty",
+      "termEn": "Thirsty",
+      "termPt": "Com sede",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Em inglês você \"é\" com sede: \"I am thirsty\". Não use \"have\"."
+      },
+      "exampleEn": "I am thirsty.",
+      "examplePt": "Eu estou com sede.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-a-an",
+      "termEn": "A / An",
+      "termPt": "Um / Uma",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use \"a\" antes de som de consoante (a belt). Use \"an\" antes de som de vogal (an arm)."
+      },
+      "exampleEn": "I have an arm.",
+      "examplePt": "Eu tenho um braço.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-the",
+      "termEn": "The",
+      "termPt": "O / A",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para uma coisa que os dois já conhecem."
+      },
+      "exampleEn": "The belt is white.",
+      "examplePt": "A faixa é branca.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-not",
+      "termEn": "Not",
+      "termPt": "Não",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Coloque depois de \"am\", \"is\" ou \"are\" para negar."
+      },
+      "exampleEn": "I am not tired.",
+      "examplePt": "Eu não estou cansado.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-belt",
+      "termEn": "Belt",
+      "termPt": "Faixa",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A faixa que mostra o seu nível no Jiu-Jitsu."
+      },
+      "exampleEn": "I have a belt.",
+      "examplePt": "Eu tenho uma faixa.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-belts",
+      "termEn": "Belts",
+      "termPt": "Faixas",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Para mais de uma faixa, coloque \"s\" no fim."
+      },
+      "exampleEn": "Two belts.",
+      "examplePt": "Duas faixas.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}

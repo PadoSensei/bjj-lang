@@ -1,0 +1,372 @@
+[
+  {
+    "id": "ex-white-grammar-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: ___ a student.",
+      "en": "Complete: ___ a student."
+    },
+    "options": [
+      {
+        "pt": "I am",
+        "en": "I am"
+      },
+      {
+        "pt": "I is",
+        "en": "I is"
+      },
+      {
+        "pt": "I are",
+        "en": "I are"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Com \"I\" use \"am\".",
+      "en": "With \"I\" use \"am\"."
+    },
+    "itemIds": [
+      "vocab-white-i-am"
+    ],
+    "canDoIds": [
+      "a1.grammar.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: You ___ ready.",
+      "en": "Complete: You ___ ready."
+    },
+    "options": [
+      {
+        "pt": "am",
+        "en": "am"
+      },
+      {
+        "pt": "is",
+        "en": "is"
+      },
+      {
+        "pt": "are",
+        "en": "are"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "pt": "Com \"you\" use \"are\".",
+      "en": "With \"you\" use \"are\"."
+    },
+    "itemIds": [
+      "vocab-white-you-are"
+    ],
+    "canDoIds": [
+      "a1.grammar.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I ___ a belt.",
+      "en": "Complete: I ___ a belt."
+    },
+    "options": [
+      {
+        "pt": "have",
+        "en": "have"
+      },
+      {
+        "pt": "has",
+        "en": "has"
+      },
+      {
+        "pt": "am",
+        "en": "am"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Com \"I\" use \"have\" para dizer o que você tem.",
+      "en": "With \"I\" use \"have\" for what you own."
+    },
+    "itemIds": [
+      "vocab-white-i-have",
+      "vocab-white-belt"
+    ],
+    "canDoIds": [
+      "a1.grammar.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Eu tenho",
+      "en": "I have"
+    },
+    "targetAnswer": {
+      "pt": "Eu tenho",
+      "en": "I have"
+    },
+    "explanation": {
+      "pt": "Escreva \"I have\".",
+      "en": "Write \"I have\"."
+    },
+    "itemIds": [
+      "vocab-white-i-have"
+    ],
+    "canDoIds": [
+      "a1.grammar.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"feliz\"?",
+      "en": "Which word means \"feliz\"?"
+    },
+    "options": [
+      {
+        "pt": "Happy",
+        "en": "Happy"
+      },
+      {
+        "pt": "Hungry",
+        "en": "Hungry"
+      },
+      {
+        "pt": "Hurt",
+        "en": "Hurt"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Happy\" quer dizer feliz.",
+      "en": "\"Happy\" means feliz."
+    },
+    "itemIds": [
+      "vocab-white-happy"
+    ],
+    "canDoIds": [
+      "a1.feel.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual frase quer dizer \"Estou com sede\"?",
+      "en": "Which sentence means \"Estou com sede\"?"
+    },
+    "options": [
+      {
+        "pt": "I am thirsty",
+        "en": "I am thirsty"
+      },
+      {
+        "pt": "I have thirsty",
+        "en": "I have thirsty"
+      },
+      {
+        "pt": "I am tired",
+        "en": "I am tired"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Em inglês você \"é\" com sede: \"I am thirsty\".",
+      "en": "In English you \"are\" thirsty: \"I am thirsty\"."
+    },
+    "itemIds": [
+      "vocab-white-thirsty",
+      "vocab-white-i-am"
+    ],
+    "canDoIds": [
+      "a1.feel.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Estou bem",
+      "en": "I am fine"
+    },
+    "targetAnswer": {
+      "pt": "Estou bem",
+      "en": "I am fine"
+    },
+    "explanation": {
+      "pt": "Escreva \"I am fine\".",
+      "en": "Write \"I am fine\"."
+    },
+    "itemIds": [
+      "vocab-white-fine",
+      "vocab-white-i-am"
+    ],
+    "canDoIds": [
+      "a1.feel.01"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I have ___ belt.",
+      "en": "Complete: I have ___ belt."
+    },
+    "options": [
+      {
+        "pt": "a",
+        "en": "a"
+      },
+      {
+        "pt": "an",
+        "en": "an"
+      },
+      {
+        "pt": "is",
+        "en": "is"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Belt\" começa com som de consoante: use \"a\".",
+      "en": "\"Belt\" starts with a consonant sound: use \"a\"."
+    },
+    "itemIds": [
+      "vocab-white-a-an",
+      "vocab-white-belt"
+    ],
+    "canDoIds": [
+      "a1.grammar.03"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v7",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I have ___ arm.",
+      "en": "Complete: I have ___ arm."
+    },
+    "options": [
+      {
+        "pt": "an",
+        "en": "an"
+      },
+      {
+        "pt": "a",
+        "en": "a"
+      },
+      {
+        "pt": "is",
+        "en": "is"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Arm\" começa com som de vogal: use \"an\".",
+      "en": "\"Arm\" starts with a vowel sound: use \"an\"."
+    },
+    "itemIds": [
+      "vocab-white-a-an",
+      "vocab-white-arm"
+    ],
+    "canDoIds": [
+      "a1.grammar.03"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v8",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual é o plural de \"belt\"?",
+      "en": "What is the plural of \"belt\"?"
+    },
+    "options": [
+      {
+        "pt": "Belts",
+        "en": "Belts"
+      },
+      {
+        "pt": "Belt",
+        "en": "Belt"
+      },
+      {
+        "pt": "Belties",
+        "en": "Belties"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Para mais de um, coloque \"s\": \"belts\".",
+      "en": "For more than one, add \"s\": \"belts\"."
+    },
+    "itemIds": [
+      "vocab-white-belt",
+      "vocab-white-belts"
+    ],
+    "canDoIds": [
+      "a1.grammar.03"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-v9",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I am ___ tired.",
+      "en": "Complete: I am ___ tired."
+    },
+    "options": [
+      {
+        "pt": "not",
+        "en": "not"
+      },
+      {
+        "pt": "no",
+        "en": "no"
+      },
+      {
+        "pt": "don't",
+        "en": "don't"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Coloque \"not\" depois de \"am\" para dizer não.",
+      "en": "Put \"not\" after \"am\" to say no."
+    },
+    "itemIds": [
+      "vocab-white-not",
+      "vocab-white-tired"
+    ],
+    "canDoIds": [
+      "a1.grammar.03"
+    ]
+  },
+  {
+    "id": "ex-white-grammar-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Faixas",
+      "en": "Belts"
+    },
+    "targetAnswer": {
+      "pt": "Faixas",
+      "en": "Belts"
+    },
+    "explanation": {
+      "pt": "Escreva \"belts\", com \"s\" no fim.",
+      "en": "Write \"belts\", with \"s\" at the end."
+    },
+    "itemIds": [
+      "vocab-white-belts"
+    ],
+    "canDoIds": [
+      "a1.grammar.03"
+    ]
+  }
+]

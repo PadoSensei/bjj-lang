@@ -53,6 +53,11 @@ import whiteSoundsExercises from '../../content/curriculum/white/sounds/exercise
 import whiteSoundsStory from '../../content/curriculum/white/sounds/story.json';
 import whiteSoundsScenario from '../../content/curriculum/white/sounds/scenario.json';
 
+import whiteGrammarLexicon from '../../content/curriculum/white/grammar/lexicon.json';
+import whiteGrammarExercises from '../../content/curriculum/white/grammar/exercises.json';
+import whiteGrammarStory from '../../content/curriculum/white/grammar/story.json';
+import whiteGrammarScenario from '../../content/curriculum/white/grammar/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -124,6 +129,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteSoundsExercises,
     story: whiteSoundsStory,
     scenario: whiteSoundsScenario,
+  }),
+  loadPack('white-grammar', 'white/grammar', {
+    lexicon: whiteGrammarLexicon,
+    exercises: whiteGrammarExercises,
+    story: whiteGrammarStory,
+    scenario: whiteGrammarScenario,
   }),
 ];
 
