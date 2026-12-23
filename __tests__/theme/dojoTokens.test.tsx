@@ -34,10 +34,13 @@ describe('dojo theme tokens (UI-3)', () => {
     expect(Object.keys(extend.fontSize).sort()).toEqual(['body', 'body-lg', 'body-sm', 'h1', 'h2', 'h3']);
   });
 
-  it('keeps the existing screens on src/theme/tokens.ts untouched', () => {
+  it('keeps only layout and belt constants in src/theme/tokens.ts', () => {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const { colors } = require('../../src/theme/tokens');
-    expect(colors.background).toBe('#0F172A');
+    const tokens = require('../../src/theme/tokens');
+    expect(Object.keys(tokens.colors)).toEqual(['belts']);
+    expect(tokens.spacing.lg).toBe(16);
+    expect(tokens.radii).toBeUndefined();
+    expect(tokens.typography).toBeUndefined();
   });
 });
 
