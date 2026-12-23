@@ -140,7 +140,10 @@
       "explanation": {
         "pt": "Entendi expressa que a instrução técnica foi compreendida.",
         "en": "Entendi signals that you understand or got the coach's explanation."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.help.01"
+      ]
     },
     {
       "id": "ex-1-3-recall1",
@@ -156,7 +159,10 @@
       "explanation": {
         "pt": "Três é o terceiro número da contagem de repetições.",
         "en": "Three is the third number when counting drill repetitions."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.number.01"
+      ]
     },
     {
       "id": "ex-1-3-mc2",
@@ -187,7 +193,10 @@
       "explanation": {
         "pt": "Pronto significa que você está preparado para lutar.",
         "en": "Pronto means ready to begin training or sparring."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.command.01"
+      ]
     },
     {
       "id": "ex-1-3-recall2",
@@ -203,7 +212,10 @@
       "explanation": {
         "pt": "Usado para confirmar prontidão antes do início da luta.",
         "en": "Used to confirm readiness before sparring starts."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.command.01"
+      ]
     }
   ]
 }

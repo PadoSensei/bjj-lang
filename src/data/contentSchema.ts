@@ -54,6 +54,7 @@ export const MultipleChoiceExerciseSchema = z
     correctIndex: z.number().int().min(0),
     explanation: LocalizedTextSchema.optional(),
     itemIds: z.array(z.string().min(1)).optional(),
+    canDoIds: z.array(z.string().min(1)).optional(),
   })
   .refine((exercise) => exercise.correctIndex < exercise.options.length, {
     message: 'correctIndex must point at one of the options',
@@ -68,6 +69,7 @@ export const TranslationRecallExerciseSchema = z.object({
   hint: LocalizedTextSchema.optional(),
   explanation: LocalizedTextSchema.optional(),
   itemIds: z.array(z.string().min(1)).optional(),
+  canDoIds: z.array(z.string().min(1)).optional(),
 });
 
 // A plain union (not discriminatedUnion) so the multiple-choice refinement can apply.

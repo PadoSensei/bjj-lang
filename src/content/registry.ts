@@ -20,6 +20,7 @@ import {
   Story,
 } from '../domain/content/types';
 import { ContentIndex, ContentIssue, ContentSet, validateAll } from '../domain/content/validate';
+import { loadTargets } from './targets';
 
 const lexicalItems = new Map<string, LexicalItem>();
 const exercises = new Map<string, Exercise>();
@@ -134,9 +135,12 @@ export const listAllContentIds = (): string[] => [
 ];
 
 /** How validators look content up in this registry. */
+const canDoIds = new Set(loadTargets().levels.flatMap((level) => level.canDos.map((canDo) => canDo.id)));
+
 export const contentIndex: ContentIndex = {
   getItemBelt: (id) => lexicalItems.get(id)?.belt,
   hasExercise: (id) => exercises.has(id),
+  hasCanDo: (id) => canDoIds.has(id),
 };
 
 /** Everything in the registry, in the shape the validators take. */

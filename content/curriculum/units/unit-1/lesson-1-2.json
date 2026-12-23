@@ -74,7 +74,10 @@
       "explanation": {
         "pt": "Parou! / Break! significa parar o treino na hora.",
         "en": "Parou! / Break! instructs everyone to halt immediately."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.command.01"
+      ]
     },
     {
       "id": "ex-1-2-recall1",
@@ -90,7 +93,10 @@
       "explanation": {
         "pt": "Usado para rotacionar parceiros de treino.",
         "en": "Used to instruct athletes to switch partners."
-      }
+      },
+      "canDoIds": [
+        "a1.drill.01"
+      ]
     }
   ]
 }

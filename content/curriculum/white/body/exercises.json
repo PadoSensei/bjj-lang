@@ -29,6 +29,9 @@
       "vocab-white-back",
       "vocab-white-neck",
       "vocab-white-leg"
+    ],
+    "canDoIds": [
+      "a1.body.02"
     ]
   },
   {
@@ -61,6 +64,9 @@
       "vocab-white-hand",
       "vocab-white-arm",
       "vocab-white-hip"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
     ]
   },
   {
@@ -93,6 +99,9 @@
       "vocab-white-leg",
       "vocab-white-hip",
       "vocab-white-arm"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
     ]
   },
   {
@@ -125,6 +134,9 @@
       "vocab-white-back",
       "vocab-white-neck",
       "vocab-white-hand"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
     ]
   }
 ]

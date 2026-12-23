@@ -29,6 +29,9 @@
       "vocab-white-guard",
       "vocab-white-mount",
       "vocab-white-side-control"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
     ]
   },
   {
@@ -61,6 +64,9 @@
       "vocab-white-push",
       "vocab-white-pull",
       "vocab-white-hold"
+    ],
+    "canDoIds": [
+      "a1.drill.01"
     ]
   },
   {
@@ -93,6 +99,9 @@
       "vocab-white-breathe",
       "vocab-white-push",
       "vocab-white-move"
+    ],
+    "canDoIds": [
+      "a1.drill.01"
     ]
   },
   {
@@ -125,6 +134,9 @@
       "vocab-white-pull",
       "vocab-white-move",
       "vocab-white-hold"
+    ],
+    "canDoIds": [
+      "a1.drill.01"
     ]
   }
 ]

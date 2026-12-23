@@ -15,7 +15,8 @@ export type ContentIssueCode =
   | 'belt-ceiling'
   | 'duplicate-id'
   | 'sentence-too-long'
-  | 'missing-support-pt';
+  | 'missing-support-pt'
+  | 'unknown-can-do';
 
 export interface ContentIssue {
   code: ContentIssueCode;
@@ -29,6 +30,8 @@ export interface ContentIndex {
   /** Belt of a lexical item, or undefined if the item does not exist. */
   getItemBelt(itemId: string): Belt | undefined;
   hasExercise(exerciseId: string): boolean;
+  /** Whether a can-do id exists in content/curriculum/targets.json. Skipped when not provided. */
+  hasCanDo?(canDoId: string): boolean;
 }
 
 const BELT_RANK: Record<Belt, number> = { white: 0, blue: 1, purple: 2, brown: 3, black: 4 };
@@ -107,7 +110,14 @@ export function validateLexicalItem(item: LexicalItem): ContentIssue[] {
 
 /** An exercise may only list words that exist. Legacy exercises list none. */
 export function validateExercise(exercise: Exercise, index: ContentIndex): ContentIssue[] {
-  return danglingItems(exercise.id, exercise.itemIds ?? [], index, 'Exercise');
+  const unknownCanDos = (exercise.canDoIds ?? [])
+    .filter((id) => index.hasCanDo !== undefined && !index.hasCanDo(id))
+    .map((id) => ({
+      code: 'unknown-can-do' as const,
+      contentId: exercise.id,
+      message: `Exercise lists can-do ${id}, which is not in content/curriculum/targets.json.`,
+    }));
+  return [...danglingItems(exercise.id, exercise.itemIds ?? [], index, 'Exercise'), ...unknownCanDos];
 }
 
 export function validateLesson(lesson: ContentLesson, index: ContentIndex): ContentIssue[] {

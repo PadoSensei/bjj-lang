@@ -74,7 +74,10 @@
       "explanation": {
         "pt": "OSS é a saudação tradicional de respeito no Jiu-Jitsu.",
         "en": "OSS is the traditional greeting of respect in BJJ."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.greet.02"
+      ]
     },
     {
       "id": "ex-1-1-recall1",
@@ -90,7 +93,10 @@
       "explanation": {
         "pt": "Usado para pedir permissão ao entrar no tatame.",
         "en": "Used to ask permission when stepping onto the mat."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.polite.01"
+      ]
     },
     {
       "id": "ex-1-1-mc2",
@@ -121,7 +127,10 @@
       "explanation": {
         "pt": "Cumprimentar indica a ação de saudar o parceiro antes do treino.",
         "en": "Cumprimentar / Bowing signals mutual respect before starting."
-      }
+      },
+      "canDoIds": [
+        "pre-a1.greet.01"
+      ]
     }
   ]
 }

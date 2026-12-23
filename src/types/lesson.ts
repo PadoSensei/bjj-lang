@@ -24,6 +24,8 @@ export interface BaseExercise {
   explanation?: LocalizedText;
   /** Lexical item IDs this exercise practises (ADR-008). Optional for legacy lessons. */
   itemIds?: string[];
+  /** Can-do ids this exercise serves (content/curriculum/targets.json). Optional. */
+  canDoIds?: string[];
 }
 
 export interface MultipleChoiceExercise extends BaseExercise {
