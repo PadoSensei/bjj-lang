@@ -1,0 +1,119 @@
+{
+  "id": "scn-white-sounds",
+  "belt": "white",
+  "title": {
+    "en": "Sounds in class",
+    "pt": "Sons na aula"
+  },
+  "startNodeId": "animal",
+  "nodes": {
+    "animal": {
+      "narrative": {
+        "en": "The teacher points at a sheep. Which word?",
+        "pt": "O professor aponta para uma ovelha. Qual palavra?"
+      },
+      "choices": [
+        {
+          "id": "sheep",
+          "text": "Sheep",
+          "itemIds": [
+            "vocab-white-sheep"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Sheep\" tem o som longo \"ee\".",
+            "en": "Well done! \"Sheep\" has the long \"ee\"."
+          },
+          "nextNodeId": "seat"
+        },
+        {
+          "id": "ship",
+          "text": "Ship",
+          "itemIds": [
+            "vocab-white-ship"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Ship\" é navio. Ovelha é \"sheep\".",
+            "en": "Oops! \"Ship\" is a boat. \"Sheep\" is the animal."
+          },
+          "nextNodeId": "animal"
+        }
+      ]
+    },
+    "seat": {
+      "narrative": {
+        "en": "Now find the place to sit.",
+        "pt": "Agora ache o lugar para sentar."
+      },
+      "choices": [
+        {
+          "id": "seat",
+          "text": "Seat",
+          "itemIds": [
+            "vocab-white-seat"
+          ],
+          "feedback": {
+            "pt": "Certo! \"Seat\" é o assento.",
+            "en": "Right! \"Seat\" is the chair."
+          },
+          "nextNodeId": "hot"
+        },
+        {
+          "id": "pool",
+          "text": "Pool",
+          "itemIds": [
+            "vocab-white-pool"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Pool\" é piscina. O assento é \"seat\".",
+            "en": "Oops! \"Pool\" is for swimming. The chair is \"seat\"."
+          },
+          "nextNodeId": "seat"
+        }
+      ]
+    },
+    "hot": {
+      "narrative": {
+        "en": "You run. Now you are hot.",
+        "pt": "Você corre. Agora você está com calor."
+      },
+      "choices": [
+        {
+          "id": "hot",
+          "text": "I am hot.",
+          "itemIds": [
+            "vocab-white-hot",
+            "vocab-white-run"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Hot\" começa com o sopro do \"h\".",
+            "en": "Well done! \"Hot\" starts with the \"h\" breath."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "right",
+          "text": "I am right.",
+          "itemIds": [
+            "vocab-white-right"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Right\" é certo. Calor é \"hot\".",
+            "en": "Oops! \"Right\" means correct. Warm is \"hot\"."
+          },
+          "nextNodeId": "hot"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Good sounds! OSS!",
+        "pt": "Bons sons! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}
