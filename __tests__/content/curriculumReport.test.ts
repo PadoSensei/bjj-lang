@@ -12,10 +12,10 @@ const report = () => buildCurriculumReport(getContentSet(), validateRegistry(), 
 describe('buildCurriculumReport (curriculum review page)', () => {
   it('counts everything in the registry', () => {
     expect(report().totals).toEqual({
-      // 46 lesson words + 42 new White Belt words (4 first-class, 8 greetings, 8 numbers, 6 body, 8 actions, 8 communication, 10 sounds, 11 grammar, 9 questions, 32 time, 17 academy, 27 basics); 22 + 126 exercises; 12 stories and 12 adventures
+      // 46 lesson words + 42 new White Belt words (4 first-class, 8 greetings, 8 numbers, 6 body, 8 actions, 8 communication, 10 sounds, 11 grammar, 9 questions, 32 time, 17 academy, 27 basics); 22 + 144 exercises; 12 stories and 12 adventures
       words: 194,
       lessons: 7,
-      exercises: 148,
+      exercises: 166,
       stories: 12,
       scenarios: 12,
       reviewed: 4,
@@ -74,7 +74,7 @@ describe('buildCurriculumReport (curriculum review page)', () => {
 
   it('describes exercises with their prompt and answer in both languages', () => {
     const exercises = report().exercises;
-    expect(exercises).toHaveLength(148);
+    expect(exercises).toHaveLength(166);
     const mc = MOCK_LESSONS['lesson-1-1'].exercises.find((e) => e.type === 'multiple-choice')!;
     const row = exercises.find((e) => e.id === mc.id)!;
     expect(row.type).toBe('multiple-choice');

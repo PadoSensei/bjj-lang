@@ -137,5 +137,164 @@
     "canDoIds": [
       "pre-a1.number.01"
     ]
+  },
+  {
+    "id": "ex-white-first-class-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Cumprimento de respeito",
+      "en": "OSS"
+    },
+    "targetAnswer": {
+      "pt": "Cumprimento de respeito",
+      "en": "OSS"
+    },
+    "explanation": {
+      "pt": "Escreva \"OSS\".",
+      "en": "Write \"OSS\"."
+    },
+    "itemIds": [
+      "vocab-1-1-1"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.02"
+    ]
+  },
+  {
+    "id": "ex-white-first-class-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Quando você diz OSS?",
+      "en": "When do you say OSS?"
+    },
+    "options": [
+      {
+        "pt": "Ao cumprimentar o professor e o parceiro",
+        "en": "Ao cumprimentar o professor e o parceiro"
+      },
+      {
+        "pt": "Ao pagar a mensalidade",
+        "en": "Ao pagar a mensalidade"
+      },
+      {
+        "pt": "Ao sair do banheiro",
+        "en": "Ao sair do banheiro"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"OSS\" é um cumprimento de respeito no tatame.",
+      "en": "\"OSS\" is a respectful greeting on the mat."
+    },
+    "itemIds": [
+      "vocab-1-1-1",
+      "vocab-white-teacher",
+      "vocab-white-partner"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.02"
+    ]
+  },
+  {
+    "id": "ex-white-first-class-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Meu nome é Ana",
+      "en": "My name is Ana"
+    },
+    "targetAnswer": {
+      "pt": "Meu nome é Ana",
+      "en": "My name is Ana"
+    },
+    "explanation": {
+      "pt": "Escreva \"My name is Ana\".",
+      "en": "Write \"My name is Ana\"."
+    },
+    "itemIds": [
+      "vocab-white-my-name-is",
+      "vocab-white-name"
+    ],
+    "canDoIds": [
+      "pre-a1.name.01"
+    ]
+  },
+  {
+    "id": "ex-white-first-class-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pergunta o nome de alguém?",
+      "en": "How do you ask someone's name?"
+    },
+    "options": [
+      {
+        "pt": "What is your name?",
+        "en": "What is your name?"
+      },
+      {
+        "pt": "Who is your name?",
+        "en": "Who is your name?"
+      },
+      {
+        "pt": "Where is your name?",
+        "en": "Where is your name?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"What is your name?\".",
+      "en": "Use \"What is your name?\"."
+    },
+    "itemIds": [
+      "vocab-white-what",
+      "vocab-white-name",
+      "vocab-white-you"
+    ],
+    "canDoIds": [
+      "pre-a1.name.01"
+    ]
+  },
+  {
+    "id": "ex-white-first-class-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Sim",
+      "en": "Yes"
+    },
+    "targetAnswer": {
+      "pt": "Sim",
+      "en": "Yes"
+    },
+    "explanation": {
+      "pt": "Escreva \"Yes\".",
+      "en": "Write \"Yes\"."
+    },
+    "itemIds": [
+      "vocab-1-3-6"
+    ],
+    "canDoIds": [
+      "pre-a1.yesno.01"
+    ]
+  },
+  {
+    "id": "ex-white-first-class-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Não",
+      "en": "No"
+    },
+    "targetAnswer": {
+      "pt": "Não",
+      "en": "No"
+    },
+    "explanation": {
+      "pt": "Escreva \"No\".",
+      "en": "Write \"No\"."
+    },
+    "itemIds": [
+      "vocab-1-3-7"
+    ],
+    "canDoIds": [
+      "pre-a1.yesno.01"
+    ]
   }
 ]

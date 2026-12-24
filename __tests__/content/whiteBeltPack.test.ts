@@ -78,8 +78,8 @@ describe('White Belt "My first class" pack', () => {
     expect(story.comprehensionExerciseIds.every((id) => getExercise(id))).toBe(true);
   });
 
-  it('has 2 vocabulary and 2 comprehension exercises, each listing the words it practises', () => {
-    expect(pack.exercises).toHaveLength(4);
+  it('has 2 vocabulary and 2 comprehension exercises plus 6 top-up exercises (CUR-12), each listing the words it practises', () => {
+    expect(pack.exercises).toHaveLength(4 + 6);
     const comprehension = new Set(getStory('story-white-first-class')!.comprehensionExerciseIds);
     expect(pack.exercises.filter((e) => comprehension.has(e.id))).toHaveLength(2);
     for (const exercise of pack.exercises) expect(exercise.itemIds?.length).toBeGreaterThan(0);

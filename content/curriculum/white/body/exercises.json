@@ -138,5 +138,93 @@
     "canDoIds": [
       "pre-a1.body.01"
     ]
+  },
+  {
+    "id": "ex-white-body-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Perna",
+      "en": "Leg"
+    },
+    "targetAnswer": {
+      "pt": "Perna",
+      "en": "Leg"
+    },
+    "explanation": {
+      "pt": "Escreva \"leg\".",
+      "en": "Write \"leg\"."
+    },
+    "itemIds": [
+      "vocab-white-leg"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
+    ]
+  },
+  {
+    "id": "ex-white-body-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Quadril",
+      "en": "Hip"
+    },
+    "targetAnswer": {
+      "pt": "Quadril",
+      "en": "Hip"
+    },
+    "explanation": {
+      "pt": "Escreva \"hip\".",
+      "en": "Write \"hip\"."
+    },
+    "itemIds": [
+      "vocab-white-hip"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
+    ]
+  },
+  {
+    "id": "ex-white-body-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Cabeça",
+      "en": "Head"
+    },
+    "targetAnswer": {
+      "pt": "Cabeça",
+      "en": "Head"
+    },
+    "explanation": {
+      "pt": "Escreva \"head\".",
+      "en": "Write \"head\"."
+    },
+    "itemIds": [
+      "vocab-white-head"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
+    ]
+  },
+  {
+    "id": "ex-white-body-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Joelho",
+      "en": "Knee"
+    },
+    "targetAnswer": {
+      "pt": "Joelho",
+      "en": "Knee"
+    },
+    "explanation": {
+      "pt": "Escreva \"knee\".",
+      "en": "Write \"knee\"."
+    },
+    "itemIds": [
+      "vocab-white-knee"
+    ],
+    "canDoIds": [
+      "pre-a1.body.01"
+    ]
   }
 ]
