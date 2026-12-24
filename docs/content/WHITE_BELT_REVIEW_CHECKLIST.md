@@ -776,3 +776,147 @@ Check especially: that "toilet" is the right word for a gym (not "restroom" or "
 - [ ] **ex-white-academy-v12**: Qual palavra quer dizer "aula experimental"? → "Trial" quer dizer teste. Cuidado: "trail" é trilha.
 - [ ] **ex-white-academy-r4**: Pagar → Escreva "pay".
 - [ ] **ex-white-academy-r5**: Quanto custa? → Escreva "How much is it?".
+
+## Introductions, techniques, injuries and requests (`white-basics`)
+
+Check especially: "for" for how long (not "from"); "My knee hurts"; the third-person "s" (she wants); "can" + plain verb; and the technique names (armbar, choke, sweep, takedown, escape), which students may already know in English. This pack has no pronunciation hints.
+
+### Words
+
+- [ ] **Name** → **Nome**  
+  Explanation: Seu nome. "My name is..." quer dizer "Meu nome é...".  
+  Example: My name is Ana. → Meu nome é Ana.
+- [ ] **From** → **De**  
+  Explanation: Use para dizer de onde você é: "I am from Brazil".  
+  Example: I am from Brazil. → Eu sou do Brasil.
+- [ ] **Brazil** → **Brasil**  
+  Explanation: Em inglês se escreve com "z": Brazil.  
+  Example: I am from Brazil. → Eu sou do Brasil.
+- [ ] **Nice to meet you** → **Prazer em conhecer você**  
+  Explanation: Diga quando conhece alguém.  
+  Example: Nice to meet you. → Prazer em conhecer você.
+- [ ] **Year** → **Ano**  
+  Explanation: Doze meses.  
+  Example: I train for a year. → Eu treino há um ano.
+- [ ] **Week** → **Semana**  
+  Explanation: Sete dias. Cuidado: "weak" quer dizer fraco.  
+  Example: I train every week. → Eu treino toda semana.
+- [ ] **For** → **Há / Por**  
+  Explanation: Para dizer há quanto tempo: "for two years". Em inglês não se usa "from".  
+  Example: I train for a year. → Eu treino há um ano.
+- [ ] **Train** → **Treinar**  
+  Explanation: Praticar Jiu-Jitsu.  
+  Example: I train here. → Eu treino aqui.
+- [ ] **Armbar** → **Chave de braço**  
+  Explanation: Uma finalização no braço.  
+  Example: I know the armbar. → Eu conheço a chave de braço.
+- [ ] **Choke** → **Estrangulamento**  
+  Explanation: Uma finalização no pescoço.  
+  Example: I know the choke. → Eu conheço o estrangulamento.
+- [ ] **Sweep** → **Raspagem**  
+  Explanation: Virar a posição para ficar por cima.  
+  Example: I know the sweep. → Eu conheço a raspagem.
+- [ ] **Takedown** → **Queda**  
+  Explanation: Derrubar o parceiro no chão.  
+  Example: I do a takedown. → Eu faço uma queda.
+- [ ] **Escape** → **Fuga**  
+  Explanation: Sair de uma posição ruim.  
+  Example: I do an escape. → Eu faço uma fuga.
+- [ ] **My** → **Meu / Minha**  
+  Explanation: Mostra que algo é seu: "my knee".  
+  Example: My knee hurts. → Meu joelho dói.
+- [ ] **Knee** → **Joelho**  
+  Explanation: A parte do meio da perna.  
+  Example: My knee hurts. → Meu joelho dói.
+- [ ] **Shoulder** → **Ombro**  
+  Explanation: A parte de cima do braço.  
+  Example: My shoulder hurts. → Meu ombro dói.
+- [ ] **Elbow** → **Cotovelo**  
+  Explanation: A parte do meio do braço.  
+  Example: My elbow hurts. → Meu cotovelo dói.
+- [ ] **Ankle** → **Tornozelo**  
+  Explanation: A parte do pé junto à perna.  
+  Example: My ankle hurts. → Meu tornozelo dói.
+- [ ] **Head** → **Cabeça**  
+  Explanation: A parte de cima do corpo.  
+  Example: My head hurts. → Minha cabeça dói.
+- [ ] **Want** → **Querer**  
+  Explanation: Use para dizer o que você quer. Com "I" é "want".  
+  Example: I want water. → Eu quero água.
+- [ ] **Do** → **Fazer**  
+  Explanation: Use "do" nas perguntas: "Do you train?".  
+  Example: Do you train today? → Você treina hoje?
+- [ ] **Can** → **Poder**  
+  Explanation: Use para dizer que consegue ou pode: "I can train". Depois de "can", o verbo não muda.  
+  Example: I can train. → Eu posso treinar.
+- [ ] **She** → **Ela**  
+  Explanation: Use para uma mulher. Com "she" o verbo ganha "s": "she wants".  
+  Example: She wants water. → Ela quer água.
+- [ ] **Can you** → **Você pode**  
+  Explanation: Use para pedir algo com educação: "Can you help?".  
+  Example: Can you help? → Você pode ajudar?
+- [ ] **Sorry** → **Desculpe**  
+  Explanation: Use para pedir desculpa.  
+  Example: Sorry, teacher. → Desculpe, professor.
+- [ ] **Excuse me** → **Com licença**  
+  Explanation: Use para chamar a atenção ou passar.  
+  Example: Excuse me, teacher. → Com licença, professor.
+- [ ] **Sure** → **Claro**  
+  Explanation: Use para dizer que sim com educação.  
+  Example: Sure! → Claro!
+
+### Story: Conheça a Ana (Meet Ana)
+
+- [ ] p1: My name is Ana. I am from Brazil.  →  Meu nome é Ana. Eu sou do Brasil.
+- [ ] p2: I am a student. I train for a year.  →  Eu sou aluna. Eu treino há um ano.
+- [ ] p3: My knee hurts. My shoulder hurts.  →  Meu joelho dói. Meu ombro dói.
+- [ ] p4: I want water. Can you help?  →  Eu quero água. Você pode ajudar?
+- [ ] p5: Armbar. Sweep. Escape. OSS!  →  Chave de braço. Raspagem. Fuga. OSS!
+
+### Adventure: Conheça a Ana
+
+- [ ] **name**: A new partner says hello. Say your name. → Um parceiro novo diz oi. Diga o seu nome.
+  - Choice "My name is Ana." → feedback: Muito bem! Assim você diz o seu nome.
+  - Choice "I name Ana." → feedback: Ops! Diga "My name is Ana".
+- [ ] **from**: He asks: where are you from? → Ele pergunta: de onde você é?
+  - Choice "I am from Brazil." → feedback: Certo! Use "from" para dizer de onde você é.
+  - Choice "I am for Brazil." → feedback: Ops! Use "from", não "for".
+- [ ] **rest**: You want to rest. Ask politely. → Você quer descansar. Peça com educação.
+  - Choice "Can you wait, please?" → feedback: Muito bem! "Can you...?" e "please" são educados.
+  - Choice "You wait!" → feedback: Ops! Sem "can you" e "please", o pedido soa seco.
+- [ ] **good-end**: Nice to meet you! OSS! → Prazer em conhecer! OSS!
+
+### Exercises
+
+- [ ] **ex-white-basics-v1**: Complete: My ___ is Ana. → "My name is..." apresenta o seu nome.
+- [ ] **ex-white-basics-v2**: Como se diz "Eu sou do Brasil"? → Use "from" para dizer de onde você é.
+- [ ] **ex-white-basics-v3**: Qual frase quer dizer "Eu sou aluno"? → Use "I am a student".
+- [ ] **ex-white-basics-r1**: Prazer em conhecer você → Escreva "Nice to meet you".
+- [ ] **ex-white-basics-r2**: Brasil → Escreva "Brazil", com "z".
+- [ ] **ex-white-basics-v4**: Complete: I train ___ two years. → Para "há quanto tempo", use "for".
+- [ ] **ex-white-basics-v5**: Qual palavra quer dizer "semana"? → "Week" é semana. "Weak" é fraco.
+- [ ] **ex-white-basics-v6**: Como se diz "Eu treino há três meses"? → Use "for" e "months" (mais de um).
+- [ ] **ex-white-basics-r3**: Ano → Escreva "year".
+- [ ] **ex-white-basics-r4**: Treinar → Escreva "train".
+- [ ] **ex-white-basics-v7**: Qual palavra quer dizer "raspagem"? → "Sweep" é raspagem.
+- [ ] **ex-white-basics-v8**: Qual palavra quer dizer "queda" (derrubar)? → "Takedown" é derrubar o parceiro.
+- [ ] **ex-white-basics-v9**: Qual palavra quer dizer "chave de braço"? → "Armbar" é a chave de braço.
+- [ ] **ex-white-basics-v10**: Você está em cima, sentado no peito do parceiro. Qual posição? → "Mount" é a montada.
+- [ ] **ex-white-basics-r5**: Fuga → Escreva "escape".
+- [ ] **ex-white-basics-r6**: Estrangulamento → Escreva "choke".
+- [ ] **ex-white-basics-v11**: Qual frase quer dizer "Meu joelho dói"? → Use "My + parte do corpo + hurts".
+- [ ] **ex-white-basics-v12**: Qual palavra quer dizer "ombro"? → "Shoulder" é ombro.
+- [ ] **ex-white-basics-v13**: Qual palavra quer dizer "cotovelo"? → "Elbow" é cotovelo.
+- [ ] **ex-white-basics-v14**: Complete: ___ ankle hurts. → Use "my" antes da parte do corpo.
+- [ ] **ex-white-basics-r7**: Cabeça → Escreva "head".
+- [ ] **ex-white-basics-v15**: Complete: I ___ water. → Com "I", o verbo não muda.
+- [ ] **ex-white-basics-v16**: Complete: She ___ water. → Com "she", o verbo ganha "s".
+- [ ] **ex-white-basics-v17**: Complete: I ___ to class. → Com "I", use "go".
+- [ ] **ex-white-basics-v18**: Complete: ___ you train today? → Em perguntas com "you", use "Do".
+- [ ] **ex-white-basics-v19**: Qual frase usa "can" para dizer "Eu posso treinar"? → Depois de "can", use o verbo simples.
+- [ ] **ex-white-basics-r8**: Eu quero água → Escreva "I want water".
+- [ ] **ex-white-basics-v20**: Como se pede "Você pode repetir?" com educação? → "Can you...?" e "please" tornam o pedido educado.
+- [ ] **ex-white-basics-v21**: Alguém pede ajuda. Qual resposta é educada? → "Sure" quer dizer claro.
+- [ ] **ex-white-basics-v22**: Qual palavra quer dizer "desculpe"? → "Sorry" é desculpe.
+- [ ] **ex-white-basics-r9**: Com licença → Escreva "Excuse me".
+- [ ] **ex-white-basics-r10**: Você pode ajudar? → Escreva "Can you help?".

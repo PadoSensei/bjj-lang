@@ -10,13 +10,6 @@
       "pre-a1.help.01",
       "pre-a1.yesno.01"
     ],
-    "A1": [
-      "a1.intro.01",
-      "a1.intro.02",
-      "a1.drill.02",
-      "a1.body.02",
-      "a1.grammar.02",
-      "a1.polite.02"
-    ]
+    "A1": []
   }
 }

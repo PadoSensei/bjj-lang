@@ -1,0 +1,437 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-name",
+      "termEn": "Name",
+      "termPt": "Nome",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Seu nome. \"My name is...\" quer dizer \"Meu nome é...\"."
+      },
+      "exampleEn": "My name is Ana.",
+      "examplePt": "Meu nome é Ana.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-from",
+      "termEn": "From",
+      "termPt": "De",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer de onde você é: \"I am from Brazil\"."
+      },
+      "exampleEn": "I am from Brazil.",
+      "examplePt": "Eu sou do Brasil.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-brazil",
+      "termEn": "Brazil",
+      "termPt": "Brasil",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Em inglês se escreve com \"z\": Brazil."
+      },
+      "exampleEn": "I am from Brazil.",
+      "examplePt": "Eu sou do Brasil.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-nice-to-meet-you",
+      "termEn": "Nice to meet you",
+      "termPt": "Prazer em conhecer você",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Diga quando conhece alguém."
+      },
+      "exampleEn": "Nice to meet you.",
+      "examplePt": "Prazer em conhecer você.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-year",
+      "termEn": "Year",
+      "termPt": "Ano",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Doze meses."
+      },
+      "exampleEn": "I train for a year.",
+      "examplePt": "Eu treino há um ano.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-week",
+      "termEn": "Week",
+      "termPt": "Semana",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Sete dias. Cuidado: \"weak\" quer dizer fraco."
+      },
+      "exampleEn": "I train every week.",
+      "examplePt": "Eu treino toda semana.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-for",
+      "termEn": "For",
+      "termPt": "Há / Por",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Para dizer há quanto tempo: \"for two years\". Em inglês não se usa \"from\"."
+      },
+      "exampleEn": "I train for a year.",
+      "examplePt": "Eu treino há um ano.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-train",
+      "termEn": "Train",
+      "termPt": "Treinar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Praticar Jiu-Jitsu."
+      },
+      "exampleEn": "I train here.",
+      "examplePt": "Eu treino aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-armbar",
+      "termEn": "Armbar",
+      "termPt": "Chave de braço",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma finalização no braço."
+      },
+      "exampleEn": "I know the armbar.",
+      "examplePt": "Eu conheço a chave de braço.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-choke",
+      "termEn": "Choke",
+      "termPt": "Estrangulamento",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma finalização no pescoço."
+      },
+      "exampleEn": "I know the choke.",
+      "examplePt": "Eu conheço o estrangulamento.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sweep",
+      "termEn": "Sweep",
+      "termPt": "Raspagem",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Virar a posição para ficar por cima."
+      },
+      "exampleEn": "I know the sweep.",
+      "examplePt": "Eu conheço a raspagem.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-takedown",
+      "termEn": "Takedown",
+      "termPt": "Queda",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Derrubar o parceiro no chão."
+      },
+      "exampleEn": "I do a takedown.",
+      "examplePt": "Eu faço uma queda.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-escape",
+      "termEn": "Escape",
+      "termPt": "Fuga",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Sair de uma posição ruim."
+      },
+      "exampleEn": "I do an escape.",
+      "examplePt": "Eu faço uma fuga.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-my",
+      "termEn": "My",
+      "termPt": "Meu / Minha",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Mostra que algo é seu: \"my knee\"."
+      },
+      "exampleEn": "My knee hurts.",
+      "examplePt": "Meu joelho dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-knee",
+      "termEn": "Knee",
+      "termPt": "Joelho",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte do meio da perna."
+      },
+      "exampleEn": "My knee hurts.",
+      "examplePt": "Meu joelho dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-shoulder",
+      "termEn": "Shoulder",
+      "termPt": "Ombro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte de cima do braço."
+      },
+      "exampleEn": "My shoulder hurts.",
+      "examplePt": "Meu ombro dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-elbow",
+      "termEn": "Elbow",
+      "termPt": "Cotovelo",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte do meio do braço."
+      },
+      "exampleEn": "My elbow hurts.",
+      "examplePt": "Meu cotovelo dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-ankle",
+      "termEn": "Ankle",
+      "termPt": "Tornozelo",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte do pé junto à perna."
+      },
+      "exampleEn": "My ankle hurts.",
+      "examplePt": "Meu tornozelo dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-head",
+      "termEn": "Head",
+      "termPt": "Cabeça",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A parte de cima do corpo."
+      },
+      "exampleEn": "My head hurts.",
+      "examplePt": "Minha cabeça dói.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-want",
+      "termEn": "Want",
+      "termPt": "Querer",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer o que você quer. Com \"I\" é \"want\"."
+      },
+      "exampleEn": "I want water.",
+      "examplePt": "Eu quero água.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-do",
+      "termEn": "Do",
+      "termPt": "Fazer",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use \"do\" nas perguntas: \"Do you train?\"."
+      },
+      "exampleEn": "Do you train today?",
+      "examplePt": "Você treina hoje?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-can",
+      "termEn": "Can",
+      "termPt": "Poder",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer que consegue ou pode: \"I can train\". Depois de \"can\", o verbo não muda."
+      },
+      "exampleEn": "I can train.",
+      "examplePt": "Eu posso treinar.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-she",
+      "termEn": "She",
+      "termPt": "Ela",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para uma mulher. Com \"she\" o verbo ganha \"s\": \"she wants\"."
+      },
+      "exampleEn": "She wants water.",
+      "examplePt": "Ela quer água.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-can-you",
+      "termEn": "Can you",
+      "termPt": "Você pode",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir algo com educação: \"Can you help?\"."
+      },
+      "exampleEn": "Can you help?",
+      "examplePt": "Você pode ajudar?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sorry",
+      "termEn": "Sorry",
+      "termPt": "Desculpe",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para pedir desculpa."
+      },
+      "exampleEn": "Sorry, teacher.",
+      "examplePt": "Desculpe, professor.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-excuse-me",
+      "termEn": "Excuse me",
+      "termPt": "Com licença",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para chamar a atenção ou passar."
+      },
+      "exampleEn": "Excuse me, teacher.",
+      "examplePt": "Com licença, professor.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sure",
+      "termEn": "Sure",
+      "termPt": "Claro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para dizer que sim com educação."
+      },
+      "exampleEn": "Sure!",
+      "examplePt": "Claro!",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}

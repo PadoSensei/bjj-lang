@@ -1,0 +1,190 @@
+{
+  "id": "story-white-basics",
+  "belt": "white",
+  "title": {
+    "en": "Meet Ana",
+    "pt": "Conheça a Ana"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Meu nome é Ana. Eu sou do Brasil.",
+      "tokens": [
+        {
+          "text": "My name is",
+          "itemId": "vocab-white-my-name-is"
+        },
+        {
+          "text": "Ana"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "from",
+          "itemId": "vocab-white-from"
+        },
+        {
+          "text": "Brazil",
+          "itemId": "vocab-white-brazil"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Eu sou aluna. Eu treino há um ano.",
+      "tokens": [
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "a",
+          "itemId": "vocab-white-a-an"
+        },
+        {
+          "text": "student",
+          "itemId": "vocab-white-student"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I"
+        },
+        {
+          "text": "train",
+          "itemId": "vocab-white-train"
+        },
+        {
+          "text": "for",
+          "itemId": "vocab-white-for"
+        },
+        {
+          "text": "a"
+        },
+        {
+          "text": "year",
+          "itemId": "vocab-white-year"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Meu joelho dói. Meu ombro dói.",
+      "tokens": [
+        {
+          "text": "My",
+          "itemId": "vocab-white-my"
+        },
+        {
+          "text": "knee",
+          "itemId": "vocab-white-knee"
+        },
+        {
+          "text": "hurts",
+          "itemId": "vocab-white-it-hurts"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "My",
+          "itemId": "vocab-white-my"
+        },
+        {
+          "text": "shoulder",
+          "itemId": "vocab-white-shoulder"
+        },
+        {
+          "text": "hurts",
+          "itemId": "vocab-white-it-hurts"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Eu quero água. Você pode ajudar?",
+      "tokens": [
+        {
+          "text": "I"
+        },
+        {
+          "text": "want",
+          "itemId": "vocab-white-want"
+        },
+        {
+          "text": "water",
+          "itemId": "vocab-white-water"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Can you",
+          "itemId": "vocab-white-can-you"
+        },
+        {
+          "text": "help",
+          "itemId": "vocab-white-help"
+        },
+        {
+          "text": "?"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Chave de braço. Raspagem. Fuga. OSS!",
+      "tokens": [
+        {
+          "text": "Armbar",
+          "itemId": "vocab-white-armbar"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Sweep",
+          "itemId": "vocab-white-sweep"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Escape",
+          "itemId": "vocab-white-escape"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "OSS"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-basics-v2",
+    "ex-white-basics-v11"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}
