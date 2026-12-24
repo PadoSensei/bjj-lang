@@ -1,0 +1,124 @@
+{
+  "id": "scn-white-basics",
+  "belt": "white",
+  "title": {
+    "en": "Meet Ana",
+    "pt": "Conheça a Ana"
+  },
+  "startNodeId": "name",
+  "nodes": {
+    "name": {
+      "narrative": {
+        "en": "A new partner says hello. Say your name.",
+        "pt": "Um parceiro novo diz oi. Diga o seu nome."
+      },
+      "choices": [
+        {
+          "id": "name",
+          "text": "My name is Ana.",
+          "itemIds": [
+            "vocab-white-my-name-is"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Assim você diz o seu nome.",
+            "en": "Well done! That is how you say your name."
+          },
+          "nextNodeId": "from"
+        },
+        {
+          "id": "wrong",
+          "text": "I name Ana.",
+          "itemIds": [
+            "vocab-white-name"
+          ],
+          "feedback": {
+            "pt": "Ops! Diga \"My name is Ana\".",
+            "en": "Oops! Say \"My name is Ana\"."
+          },
+          "nextNodeId": "name"
+        }
+      ]
+    },
+    "from": {
+      "narrative": {
+        "en": "He asks: where are you from?",
+        "pt": "Ele pergunta: de onde você é?"
+      },
+      "choices": [
+        {
+          "id": "brazil",
+          "text": "I am from Brazil.",
+          "itemIds": [
+            "vocab-white-i-am",
+            "vocab-white-from",
+            "vocab-white-brazil"
+          ],
+          "feedback": {
+            "pt": "Certo! Use \"from\" para dizer de onde você é.",
+            "en": "Right! Use \"from\" for where you are from."
+          },
+          "nextNodeId": "rest"
+        },
+        {
+          "id": "for",
+          "text": "I am for Brazil.",
+          "itemIds": [
+            "vocab-white-for",
+            "vocab-white-brazil"
+          ],
+          "feedback": {
+            "pt": "Ops! Use \"from\", não \"for\".",
+            "en": "Oops! Use \"from\", not \"for\"."
+          },
+          "nextNodeId": "from"
+        }
+      ]
+    },
+    "rest": {
+      "narrative": {
+        "en": "You want to rest. Ask politely.",
+        "pt": "Você quer descansar. Peça com educação."
+      },
+      "choices": [
+        {
+          "id": "polite",
+          "text": "Can you wait, please?",
+          "itemIds": [
+            "vocab-white-can-you",
+            "vocab-white-wait",
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Can you...?\" e \"please\" são educados.",
+            "en": "Well done! \"Can you...?\" and \"please\" are polite."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "rude",
+          "text": "You wait!",
+          "itemIds": [
+            "vocab-white-you",
+            "vocab-white-wait"
+          ],
+          "feedback": {
+            "pt": "Ops! Sem \"can you\" e \"please\", o pedido soa seco.",
+            "en": "Oops! Without \"can you\" and \"please\", it sounds rude."
+          },
+          "nextNodeId": "rest"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Nice to meet you! OSS!",
+        "pt": "Prazer em conhecer! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

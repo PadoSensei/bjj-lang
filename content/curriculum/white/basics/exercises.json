@@ -1,0 +1,973 @@
+[
+  {
+    "id": "ex-white-basics-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: My ___ is Ana.",
+      "en": "Complete: My ___ is Ana."
+    },
+    "options": [
+      {
+        "pt": "name",
+        "en": "name"
+      },
+      {
+        "pt": "from",
+        "en": "from"
+      },
+      {
+        "pt": "gi",
+        "en": "gi"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"My name is...\" apresenta o seu nome.",
+      "en": "\"My name is...\" gives your name."
+    },
+    "itemIds": [
+      "vocab-white-my-name-is",
+      "vocab-white-name"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"Eu sou do Brasil\"?",
+      "en": "How do you say \"Eu sou do Brasil\"?"
+    },
+    "options": [
+      {
+        "pt": "I am from Brazil.",
+        "en": "I am from Brazil."
+      },
+      {
+        "pt": "I am for Brazil.",
+        "en": "I am for Brazil."
+      },
+      {
+        "pt": "I have Brazil.",
+        "en": "I have Brazil."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"from\" para dizer de onde você é.",
+      "en": "Use \"from\" for where you are from."
+    },
+    "itemIds": [
+      "vocab-white-i-am",
+      "vocab-white-from",
+      "vocab-white-brazil"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual frase quer dizer \"Eu sou aluno\"?",
+      "en": "Which sentence means \"Eu sou aluno\"?"
+    },
+    "options": [
+      {
+        "pt": "I am a student.",
+        "en": "I am a student."
+      },
+      {
+        "pt": "I have a student.",
+        "en": "I have a student."
+      },
+      {
+        "pt": "I am student the.",
+        "en": "I am student the."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"I am a student\".",
+      "en": "Use \"I am a student\"."
+    },
+    "itemIds": [
+      "vocab-white-i-am",
+      "vocab-white-student",
+      "vocab-white-a-an"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Prazer em conhecer você",
+      "en": "Nice to meet you"
+    },
+    "targetAnswer": {
+      "pt": "Prazer em conhecer você",
+      "en": "Nice to meet you"
+    },
+    "explanation": {
+      "pt": "Escreva \"Nice to meet you\".",
+      "en": "Write \"Nice to meet you\"."
+    },
+    "itemIds": [
+      "vocab-white-nice-to-meet-you"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Brasil",
+      "en": "Brazil"
+    },
+    "targetAnswer": {
+      "pt": "Brasil",
+      "en": "Brazil"
+    },
+    "explanation": {
+      "pt": "Escreva \"Brazil\", com \"z\".",
+      "en": "Write \"Brazil\", with \"z\"."
+    },
+    "itemIds": [
+      "vocab-white-brazil"
+    ],
+    "canDoIds": [
+      "a1.intro.01"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I train ___ two years.",
+      "en": "Complete: I train ___ two years."
+    },
+    "options": [
+      {
+        "pt": "for",
+        "en": "for"
+      },
+      {
+        "pt": "from",
+        "en": "from"
+      },
+      {
+        "pt": "at",
+        "en": "at"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Para \"há quanto tempo\", use \"for\".",
+      "en": "For how long, use \"for\"."
+    },
+    "itemIds": [
+      "vocab-white-for",
+      "vocab-white-train"
+    ],
+    "canDoIds": [
+      "a1.intro.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"semana\"?",
+      "en": "Which word means \"semana\"?"
+    },
+    "options": [
+      {
+        "pt": "Week",
+        "en": "Week"
+      },
+      {
+        "pt": "Weak",
+        "en": "Weak"
+      },
+      {
+        "pt": "Wake",
+        "en": "Wake"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Week\" é semana. \"Weak\" é fraco.",
+      "en": "\"Week\" is semana. \"Weak\" is fraco."
+    },
+    "itemIds": [
+      "vocab-white-week"
+    ],
+    "canDoIds": [
+      "a1.intro.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se diz \"Eu treino há três meses\"?",
+      "en": "How do you say \"Eu treino há três meses\"?"
+    },
+    "options": [
+      {
+        "pt": "I train for three months.",
+        "en": "I train for three months."
+      },
+      {
+        "pt": "I train from three months.",
+        "en": "I train from three months."
+      },
+      {
+        "pt": "I train three month.",
+        "en": "I train three month."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"for\" e \"months\" (mais de um).",
+      "en": "Use \"for\" and \"months\" (more than one)."
+    },
+    "itemIds": [
+      "vocab-white-train",
+      "vocab-white-for",
+      "vocab-white-month"
+    ],
+    "canDoIds": [
+      "a1.intro.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Ano",
+      "en": "Year"
+    },
+    "targetAnswer": {
+      "pt": "Ano",
+      "en": "Year"
+    },
+    "explanation": {
+      "pt": "Escreva \"year\".",
+      "en": "Write \"year\"."
+    },
+    "itemIds": [
+      "vocab-white-year"
+    ],
+    "canDoIds": [
+      "a1.intro.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Treinar",
+      "en": "Train"
+    },
+    "targetAnswer": {
+      "pt": "Treinar",
+      "en": "Train"
+    },
+    "explanation": {
+      "pt": "Escreva \"train\".",
+      "en": "Write \"train\"."
+    },
+    "itemIds": [
+      "vocab-white-train"
+    ],
+    "canDoIds": [
+      "a1.intro.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v7",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"raspagem\"?",
+      "en": "Which word means \"raspagem\"?"
+    },
+    "options": [
+      {
+        "pt": "Sweep",
+        "en": "Sweep"
+      },
+      {
+        "pt": "Sleep",
+        "en": "Sleep"
+      },
+      {
+        "pt": "Swim",
+        "en": "Swim"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Sweep\" é raspagem.",
+      "en": "\"Sweep\" is raspagem."
+    },
+    "itemIds": [
+      "vocab-white-sweep"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v8",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"queda\" (derrubar)?",
+      "en": "Which word means \"queda\" (to take down)?"
+    },
+    "options": [
+      {
+        "pt": "Takedown",
+        "en": "Takedown"
+      },
+      {
+        "pt": "Takeout",
+        "en": "Takeout"
+      },
+      {
+        "pt": "Takeoff",
+        "en": "Takeoff"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Takedown\" é derrubar o parceiro.",
+      "en": "\"Takedown\" is to bring a partner down."
+    },
+    "itemIds": [
+      "vocab-white-takedown"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v9",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"chave de braço\"?",
+      "en": "Which word means \"chave de braço\"?"
+    },
+    "options": [
+      {
+        "pt": "Armbar",
+        "en": "Armbar"
+      },
+      {
+        "pt": "Armband",
+        "en": "Armband"
+      },
+      {
+        "pt": "Armchair",
+        "en": "Armchair"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Armbar\" é a chave de braço.",
+      "en": "\"Armbar\" is the arm lock."
+    },
+    "itemIds": [
+      "vocab-white-armbar"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v10",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Você está em cima, sentado no peito do parceiro. Qual posição?",
+      "en": "You are on top, sitting on your partner's chest. Which position?"
+    },
+    "options": [
+      {
+        "pt": "Mount",
+        "en": "Mount"
+      },
+      {
+        "pt": "Guard",
+        "en": "Guard"
+      },
+      {
+        "pt": "Back",
+        "en": "Back"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Mount\" é a montada.",
+      "en": "\"Mount\" is the mounted position."
+    },
+    "itemIds": [
+      "vocab-white-mount",
+      "vocab-white-guard"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r5",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Fuga",
+      "en": "Escape"
+    },
+    "targetAnswer": {
+      "pt": "Fuga",
+      "en": "Escape"
+    },
+    "explanation": {
+      "pt": "Escreva \"escape\".",
+      "en": "Write \"escape\"."
+    },
+    "itemIds": [
+      "vocab-white-escape"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r6",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Estrangulamento",
+      "en": "Choke"
+    },
+    "targetAnswer": {
+      "pt": "Estrangulamento",
+      "en": "Choke"
+    },
+    "explanation": {
+      "pt": "Escreva \"choke\".",
+      "en": "Write \"choke\"."
+    },
+    "itemIds": [
+      "vocab-white-choke"
+    ],
+    "canDoIds": [
+      "a1.drill.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v11",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual frase quer dizer \"Meu joelho dói\"?",
+      "en": "Which sentence means \"Meu joelho dói\"?"
+    },
+    "options": [
+      {
+        "pt": "My knee hurts.",
+        "en": "My knee hurts."
+      },
+      {
+        "pt": "Knee my hurts.",
+        "en": "Knee my hurts."
+      },
+      {
+        "pt": "My knee is hurts.",
+        "en": "My knee is hurts."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"My + parte do corpo + hurts\".",
+      "en": "Use \"My + body part + hurts\"."
+    },
+    "itemIds": [
+      "vocab-white-my",
+      "vocab-white-knee",
+      "vocab-white-it-hurts"
+    ],
+    "canDoIds": [
+      "a1.body.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v12",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"ombro\"?",
+      "en": "Which word means \"ombro\"?"
+    },
+    "options": [
+      {
+        "pt": "Shoulder",
+        "en": "Shoulder"
+      },
+      {
+        "pt": "Elbow",
+        "en": "Elbow"
+      },
+      {
+        "pt": "Ankle",
+        "en": "Ankle"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Shoulder\" é ombro.",
+      "en": "\"Shoulder\" is ombro."
+    },
+    "itemIds": [
+      "vocab-white-shoulder",
+      "vocab-white-elbow",
+      "vocab-white-ankle"
+    ],
+    "canDoIds": [
+      "a1.body.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v13",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"cotovelo\"?",
+      "en": "Which word means \"cotovelo\"?"
+    },
+    "options": [
+      {
+        "pt": "Elbow",
+        "en": "Elbow"
+      },
+      {
+        "pt": "Knee",
+        "en": "Knee"
+      },
+      {
+        "pt": "Neck",
+        "en": "Neck"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Elbow\" é cotovelo.",
+      "en": "\"Elbow\" is cotovelo."
+    },
+    "itemIds": [
+      "vocab-white-elbow",
+      "vocab-white-knee"
+    ],
+    "canDoIds": [
+      "a1.body.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v14",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: ___ ankle hurts.",
+      "en": "Complete: ___ ankle hurts."
+    },
+    "options": [
+      {
+        "pt": "My",
+        "en": "My"
+      },
+      {
+        "pt": "Me",
+        "en": "Me"
+      },
+      {
+        "pt": "I",
+        "en": "I"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Use \"my\" antes da parte do corpo.",
+      "en": "Use \"my\" before a body part."
+    },
+    "itemIds": [
+      "vocab-white-my",
+      "vocab-white-ankle"
+    ],
+    "canDoIds": [
+      "a1.body.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r7",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Cabeça",
+      "en": "Head"
+    },
+    "targetAnswer": {
+      "pt": "Cabeça",
+      "en": "Head"
+    },
+    "explanation": {
+      "pt": "Escreva \"head\".",
+      "en": "Write \"head\"."
+    },
+    "itemIds": [
+      "vocab-white-head"
+    ],
+    "canDoIds": [
+      "a1.body.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v15",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I ___ water.",
+      "en": "Complete: I ___ water."
+    },
+    "options": [
+      {
+        "pt": "want",
+        "en": "want"
+      },
+      {
+        "pt": "wants",
+        "en": "wants"
+      },
+      {
+        "pt": "wanting",
+        "en": "wanting"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Com \"I\", o verbo não muda.",
+      "en": "With \"I\", the verb does not change."
+    },
+    "itemIds": [
+      "vocab-white-want",
+      "vocab-white-water"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v16",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: She ___ water.",
+      "en": "Complete: She ___ water."
+    },
+    "options": [
+      {
+        "pt": "wants",
+        "en": "wants"
+      },
+      {
+        "pt": "want",
+        "en": "want"
+      },
+      {
+        "pt": "wanting",
+        "en": "wanting"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Com \"she\", o verbo ganha \"s\".",
+      "en": "With \"she\", the verb gets \"s\"."
+    },
+    "itemIds": [
+      "vocab-white-she",
+      "vocab-white-want"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v17",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: I ___ to class.",
+      "en": "Complete: I ___ to class."
+    },
+    "options": [
+      {
+        "pt": "go",
+        "en": "go"
+      },
+      {
+        "pt": "goes",
+        "en": "goes"
+      },
+      {
+        "pt": "going",
+        "en": "going"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Com \"I\", use \"go\".",
+      "en": "With \"I\", use \"go\"."
+    },
+    "itemIds": [
+      "vocab-white-go",
+      "vocab-white-class"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v18",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: ___ you train today?",
+      "en": "Complete: ___ you train today?"
+    },
+    "options": [
+      {
+        "pt": "Do",
+        "en": "Do"
+      },
+      {
+        "pt": "Does",
+        "en": "Does"
+      },
+      {
+        "pt": "Are",
+        "en": "Are"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Em perguntas com \"you\", use \"Do\".",
+      "en": "In questions with \"you\", use \"Do\"."
+    },
+    "itemIds": [
+      "vocab-white-do",
+      "vocab-white-train",
+      "vocab-white-today"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v19",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual frase usa \"can\" para dizer \"Eu posso treinar\"?",
+      "en": "Which sentence uses \"can\" for \"Eu posso treinar\"?"
+    },
+    "options": [
+      {
+        "pt": "I can train.",
+        "en": "I can train."
+      },
+      {
+        "pt": "I can to train.",
+        "en": "I can to train."
+      },
+      {
+        "pt": "I cans train.",
+        "en": "I cans train."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Depois de \"can\", use o verbo simples.",
+      "en": "After \"can\", use the plain verb."
+    },
+    "itemIds": [
+      "vocab-white-can",
+      "vocab-white-train"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r8",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Eu quero água",
+      "en": "I want water"
+    },
+    "targetAnswer": {
+      "pt": "Eu quero água",
+      "en": "I want water"
+    },
+    "explanation": {
+      "pt": "Escreva \"I want water\".",
+      "en": "Write \"I want water\"."
+    },
+    "itemIds": [
+      "vocab-white-want",
+      "vocab-white-water"
+    ],
+    "canDoIds": [
+      "a1.grammar.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v20",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pede \"Você pode repetir?\" com educação?",
+      "en": "How do you politely ask \"Você pode repetir?\"?"
+    },
+    "options": [
+      {
+        "pt": "Can you repeat, please?",
+        "en": "Can you repeat, please?"
+      },
+      {
+        "pt": "You can repeat?",
+        "en": "You can repeat?"
+      },
+      {
+        "pt": "Do you repeat?",
+        "en": "Do you repeat?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Can you...?\" e \"please\" tornam o pedido educado.",
+      "en": "\"Can you...?\" and \"please\" make it polite."
+    },
+    "itemIds": [
+      "vocab-white-can-you",
+      "vocab-white-repeat",
+      "vocab-white-please"
+    ],
+    "canDoIds": [
+      "a1.polite.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v21",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Alguém pede ajuda. Qual resposta é educada?",
+      "en": "Someone asks for help. Which answer is polite?"
+    },
+    "options": [
+      {
+        "pt": "Sure!",
+        "en": "Sure!"
+      },
+      {
+        "pt": "Never!",
+        "en": "Never!"
+      },
+      {
+        "pt": "Later!",
+        "en": "Later!"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Sure\" quer dizer claro.",
+      "en": "\"Sure\" means claro."
+    },
+    "itemIds": [
+      "vocab-white-sure"
+    ],
+    "canDoIds": [
+      "a1.polite.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-v22",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"desculpe\"?",
+      "en": "Which word means \"desculpe\"?"
+    },
+    "options": [
+      {
+        "pt": "Sorry",
+        "en": "Sorry"
+      },
+      {
+        "pt": "Sorrow",
+        "en": "Sorrow"
+      },
+      {
+        "pt": "Sure",
+        "en": "Sure"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Sorry\" é desculpe.",
+      "en": "\"Sorry\" is desculpe."
+    },
+    "itemIds": [
+      "vocab-white-sorry"
+    ],
+    "canDoIds": [
+      "a1.polite.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r9",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Com licença",
+      "en": "Excuse me"
+    },
+    "targetAnswer": {
+      "pt": "Com licença",
+      "en": "Excuse me"
+    },
+    "explanation": {
+      "pt": "Escreva \"Excuse me\".",
+      "en": "Write \"Excuse me\"."
+    },
+    "itemIds": [
+      "vocab-white-excuse-me"
+    ],
+    "canDoIds": [
+      "a1.polite.02"
+    ]
+  },
+  {
+    "id": "ex-white-basics-r10",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Você pode ajudar?",
+      "en": "Can you help?"
+    },
+    "targetAnswer": {
+      "pt": "Você pode ajudar?",
+      "en": "Can you help?"
+    },
+    "explanation": {
+      "pt": "Escreva \"Can you help?\".",
+      "en": "Write \"Can you help?\"."
+    },
+    "itemIds": [
+      "vocab-white-can-you",
+      "vocab-white-help"
+    ],
+    "canDoIds": [
+      "a1.polite.02"
+    ]
+  }
+]

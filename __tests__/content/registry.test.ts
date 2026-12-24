@@ -70,11 +70,11 @@ describe('content registry (issue #37, ADR-008)', () => {
     });
 
     it('lists items by belt', () => {
-      expect(listByBelt('white')).toHaveLength(15 + 4 + 8 + 8 + 6 + 8 + 8 + 10 + 11 + 9 + 32 + 17); // + 4 (first-class, #41) + 8 (greetings, #77) + 8 (numbers, #78) + 6 (body, #79) + 8 (actions, #80) + 8 (communication, #81) new White Belt words
+      expect(listByBelt('white')).toHaveLength(15 + 4 + 8 + 8 + 6 + 8 + 8 + 10 + 11 + 9 + 32 + 17 + 27); // + 4 (first-class, #41) + 8 (greetings, #77) + 8 (numbers, #78) + 6 (body, #79) + 8 (actions, #80) + 8 (communication, #81) new White Belt words
       expect(listByBelt('blue')).toHaveLength(11);
       expect(listByBelt('purple')).toHaveLength(20);
       expect(listByBelt('brown')).toHaveLength(0);
-      expect(listLexicalItems()).toHaveLength(46 + 4 + 8 + 8 + 6 + 8 + 8 + 10 + 11 + 9 + 32 + 17);
+      expect(listLexicalItems()).toHaveLength(46 + 4 + 8 + 8 + 6 + 8 + 8 + 10 + 11 + 9 + 32 + 17 + 27);
     });
 
     it('uses belt names the theme understands', () => {
@@ -120,15 +120,15 @@ describe('content registry (issue #37, ADR-008)', () => {
     });
 
     it('has the White Belt pack\'s story and adventure (#41)', () => {
-      expect(listStories().map((s) => s.id)).toEqual(['story-white-first-class', 'story-white-greetings', 'story-white-numbers', 'story-white-body', 'story-white-actions', 'story-white-communication', 'story-white-sounds', 'story-white-grammar', 'story-white-questions', 'story-white-time', 'story-white-academy']);
-      expect(listScenarios().map((s) => s.id)).toEqual(['scn-white-first-class', 'scn-white-greetings', 'scn-white-numbers', 'scn-white-body', 'scn-white-actions', 'scn-white-communication', 'scn-white-sounds', 'scn-white-grammar', 'scn-white-questions', 'scn-white-time', 'scn-white-academy']);
+      expect(listStories().map((s) => s.id)).toEqual(['story-white-first-class', 'story-white-greetings', 'story-white-numbers', 'story-white-body', 'story-white-actions', 'story-white-communication', 'story-white-sounds', 'story-white-grammar', 'story-white-questions', 'story-white-time', 'story-white-academy', 'story-white-basics']);
+      expect(listScenarios().map((s) => s.id)).toEqual(['scn-white-first-class', 'scn-white-greetings', 'scn-white-numbers', 'scn-white-body', 'scn-white-actions', 'scn-white-communication', 'scn-white-sounds', 'scn-white-grammar', 'scn-white-questions', 'scn-white-time', 'scn-white-academy', 'scn-white-basics']);
     });
 
     it('never uses the same ID for two kinds of content', () => {
       const ids = listAllContentIds();
       expect(new Set(ids).size).toBe(ids.length);
-      // 46 + 121 words, 22 + 94 exercises, 7 lessons, 11 stories, 11 adventures
-      expect(ids.length).toBe(167 + 116 + 7 + 11 + 11);
+      // 46 + 148 words, 22 + 126 exercises, 7 lessons, 12 stories, 12 adventures
+      expect(ids.length).toBe(194 + 148 + 7 + 12 + 12);
     });
   });
 
