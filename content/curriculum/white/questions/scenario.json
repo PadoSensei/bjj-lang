@@ -1,0 +1,124 @@
+{
+  "id": "scn-white-questions",
+  "belt": "white",
+  "title": {
+    "en": "Ask the teacher",
+    "pt": "Pergunte ao professor"
+  },
+  "startNodeId": "new-word",
+  "nodes": {
+    "new-word": {
+      "narrative": {
+        "en": "The teacher says a new word.",
+        "pt": "O professor diz uma palavra nova."
+      },
+      "choices": [
+        {
+          "id": "mean",
+          "text": "What does it mean?",
+          "itemIds": [
+            "vocab-white-what",
+            "vocab-white-mean"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Assim você pergunta o significado.",
+            "en": "Well done! That is how you ask for a meaning."
+          },
+          "nextNodeId": "too-fast"
+        },
+        {
+          "id": "who",
+          "text": "Who does it mean?",
+          "itemIds": [
+            "vocab-white-who",
+            "vocab-white-mean"
+          ],
+          "feedback": {
+            "pt": "Ops! Para o significado, use \"What does it mean?\".",
+            "en": "Oops! For a meaning, use \"What does it mean?\"."
+          },
+          "nextNodeId": "new-word"
+        }
+      ]
+    },
+    "too-fast": {
+      "narrative": {
+        "en": "The teacher talks too fast.",
+        "pt": "O professor fala rápido demais."
+      },
+      "choices": [
+        {
+          "id": "slowly",
+          "text": "Slowly, please.",
+          "itemIds": [
+            "vocab-white-slowly",
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Certo! \"Slowly\" é devagar.",
+            "en": "Right! \"Slowly\" means devagar."
+          },
+          "nextNodeId": "repeat"
+        },
+        {
+          "id": "sorry",
+          "text": "Where, please?",
+          "itemIds": [
+            "vocab-white-where",
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Ops! Para pedir devagar, use \"Slowly, please\".",
+            "en": "Oops! To ask for slow speech, use \"Slowly, please\"."
+          },
+          "nextNodeId": "too-fast"
+        }
+      ]
+    },
+    "repeat": {
+      "narrative": {
+        "en": "You did not hear. Ask again.",
+        "pt": "Você não ouviu. Peça de novo."
+      },
+      "choices": [
+        {
+          "id": "repeat",
+          "text": "Repeat, please.",
+          "itemIds": [
+            "vocab-white-repeat",
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Você pediu para repetir.",
+            "en": "Well done! You asked for a repeat."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "when",
+          "text": "When, please?",
+          "itemIds": [
+            "vocab-white-when",
+            "vocab-white-please"
+          ],
+          "feedback": {
+            "pt": "Ops! Para repetir, use \"Repeat, please\".",
+            "en": "Oops! To ask for a repeat, use \"Repeat, please\"."
+          },
+          "nextNodeId": "repeat"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Good questions! OSS!",
+        "pt": "Boas perguntas! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

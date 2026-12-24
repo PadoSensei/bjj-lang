@@ -1,0 +1,397 @@
+[
+  {
+    "id": "ex-white-questions-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"onde\"?",
+      "en": "Which word means \"onde\"?"
+    },
+    "options": [
+      {
+        "pt": "Where",
+        "en": "Where"
+      },
+      {
+        "pt": "When",
+        "en": "When"
+      },
+      {
+        "pt": "Who",
+        "en": "Who"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Where\" pergunta o lugar.",
+      "en": "\"Where\" asks about a place."
+    },
+    "itemIds": [
+      "vocab-white-where",
+      "vocab-white-when",
+      "vocab-white-who"
+    ],
+    "canDoIds": [
+      "a1.ask.01"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: ___ is the teacher? (Quem é o professor?)",
+      "en": "Complete: ___ is the teacher?"
+    },
+    "options": [
+      {
+        "pt": "Who",
+        "en": "Who"
+      },
+      {
+        "pt": "Where",
+        "en": "Where"
+      },
+      {
+        "pt": "How",
+        "en": "How"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Who\" pergunta sobre uma pessoa.",
+      "en": "\"Who\" asks about a person."
+    },
+    "itemIds": [
+      "vocab-white-who",
+      "vocab-white-teacher"
+    ],
+    "canDoIds": [
+      "a1.ask.01"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pergunta \"Quando é a aula?\"?",
+      "en": "How do you ask \"Quando é a aula?\"?"
+    },
+    "options": [
+      {
+        "pt": "When is class?",
+        "en": "When is class?"
+      },
+      {
+        "pt": "Where is class?",
+        "en": "Where is class?"
+      },
+      {
+        "pt": "Who is class?",
+        "en": "Who is class?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"When\" pergunta o momento.",
+      "en": "\"When\" asks about time."
+    },
+    "itemIds": [
+      "vocab-white-when"
+    ],
+    "canDoIds": [
+      "a1.ask.01"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual pergunta quer dizer \"Como você está?\"?",
+      "en": "Which question means \"Como você está?\"?"
+    },
+    "options": [
+      {
+        "pt": "How are you?",
+        "en": "How are you?"
+      },
+      {
+        "pt": "Who are you?",
+        "en": "Who are you?"
+      },
+      {
+        "pt": "What are you?",
+        "en": "What are you?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"How are you?\" pergunta como a pessoa está.",
+      "en": "\"How are you?\" asks how a person feels."
+    },
+    "itemIds": [
+      "vocab-white-how",
+      "vocab-white-you-are"
+    ],
+    "canDoIds": [
+      "a1.ask.01"
+    ]
+  },
+  {
+    "id": "ex-white-questions-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "O que",
+      "en": "What"
+    },
+    "targetAnswer": {
+      "pt": "O que",
+      "en": "What"
+    },
+    "explanation": {
+      "pt": "Escreva \"what\".",
+      "en": "Write \"what\"."
+    },
+    "itemIds": [
+      "vocab-white-what"
+    ],
+    "canDoIds": [
+      "a1.ask.01"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como você pede para repetir?",
+      "en": "How do you ask someone to repeat?"
+    },
+    "options": [
+      {
+        "pt": "Repeat, please.",
+        "en": "Repeat, please."
+      },
+      {
+        "pt": "Wait, please.",
+        "en": "Wait, please."
+      },
+      {
+        "pt": "Help, please.",
+        "en": "Help, please."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Repeat\" quer dizer repetir.",
+      "en": "\"Repeat\" means say it again."
+    },
+    "itemIds": [
+      "vocab-white-repeat",
+      "vocab-white-please"
+    ],
+    "canDoIds": [
+      "a1.ask.02"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"devagar\"?",
+      "en": "Which word means \"devagar\"?"
+    },
+    "options": [
+      {
+        "pt": "Slowly",
+        "en": "Slowly"
+      },
+      {
+        "pt": "Soon",
+        "en": "Soon"
+      },
+      {
+        "pt": "Sorry",
+        "en": "Sorry"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Slowly\" quer dizer devagar.",
+      "en": "\"Slowly\" means devagar."
+    },
+    "itemIds": [
+      "vocab-white-slowly"
+    ],
+    "canDoIds": [
+      "a1.ask.02"
+    ]
+  },
+  {
+    "id": "ex-white-questions-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Devagar, por favor",
+      "en": "Slowly, please"
+    },
+    "targetAnswer": {
+      "pt": "Devagar, por favor",
+      "en": "Slowly, please"
+    },
+    "explanation": {
+      "pt": "Escreva \"Slowly, please\".",
+      "en": "Write \"Slowly, please\"."
+    },
+    "itemIds": [
+      "vocab-white-slowly",
+      "vocab-white-please"
+    ],
+    "canDoIds": [
+      "a1.ask.02"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v7",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Você não entendeu. O que você diz?",
+      "en": "You did not understand. What do you say?"
+    },
+    "options": [
+      {
+        "pt": "Again, please.",
+        "en": "Again, please."
+      },
+      {
+        "pt": "Well done.",
+        "en": "Well done."
+      },
+      {
+        "pt": "See you.",
+        "en": "See you."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Again, please\" pede para repetir.",
+      "en": "\"Again, please\" asks for a repeat."
+    },
+    "itemIds": [
+      "vocab-white-again",
+      "vocab-white-please"
+    ],
+    "canDoIds": [
+      "a1.ask.02"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v8",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pergunta o que uma palavra significa?",
+      "en": "How do you ask what a word means?"
+    },
+    "options": [
+      {
+        "pt": "What does it mean?",
+        "en": "What does it mean?"
+      },
+      {
+        "pt": "What does it eat?",
+        "en": "What does it eat?"
+      },
+      {
+        "pt": "Who does it mean?",
+        "en": "Who does it mean?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"What does it mean?\" pergunta o significado.",
+      "en": "\"What does it mean?\" asks for the meaning."
+    },
+    "itemIds": [
+      "vocab-white-what",
+      "vocab-white-mean"
+    ],
+    "canDoIds": [
+      "a1.ask.03"
+    ]
+  },
+  {
+    "id": "ex-white-questions-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Palavra",
+      "en": "Word"
+    },
+    "targetAnswer": {
+      "pt": "Palavra",
+      "en": "Word"
+    },
+    "explanation": {
+      "pt": "Escreva \"word\".",
+      "en": "Write \"word\"."
+    },
+    "itemIds": [
+      "vocab-white-word"
+    ],
+    "canDoIds": [
+      "a1.ask.03"
+    ]
+  },
+  {
+    "id": "ex-white-questions-v9",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"significar\"?",
+      "en": "Which word means \"significar\"?"
+    },
+    "options": [
+      {
+        "pt": "Mean",
+        "en": "Mean"
+      },
+      {
+        "pt": "Meet",
+        "en": "Meet"
+      },
+      {
+        "pt": "Move",
+        "en": "Move"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Mean\" quer dizer significar.",
+      "en": "\"Mean\" means significar."
+    },
+    "itemIds": [
+      "vocab-white-mean"
+    ],
+    "canDoIds": [
+      "a1.ask.03"
+    ]
+  },
+  {
+    "id": "ex-white-questions-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "O que isto significa?",
+      "en": "What does this mean?"
+    },
+    "targetAnswer": {
+      "pt": "O que isto significa?",
+      "en": "What does this mean?"
+    },
+    "explanation": {
+      "pt": "Escreva \"What does this mean?\".",
+      "en": "Write \"What does this mean?\"."
+    },
+    "itemIds": [
+      "vocab-white-what",
+      "vocab-white-this",
+      "vocab-white-mean"
+    ],
+    "canDoIds": [
+      "a1.ask.03"
+    ]
+  }
+]

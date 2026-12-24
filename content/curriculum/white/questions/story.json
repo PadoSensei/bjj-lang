@@ -1,0 +1,167 @@
+{
+  "id": "story-white-questions",
+  "belt": "white",
+  "title": {
+    "en": "Ask the teacher",
+    "pt": "Pergunte ao professor"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Quem é o professor?",
+      "tokens": [
+        {
+          "text": "Who",
+          "itemId": "vocab-white-who"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "teacher",
+          "itemId": "vocab-white-teacher"
+        },
+        {
+          "text": "?"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "Onde é a aula? Quando é a aula?",
+      "tokens": [
+        {
+          "text": "Where",
+          "itemId": "vocab-white-where"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "class"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "When",
+          "itemId": "vocab-white-when"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "class"
+        },
+        {
+          "text": "?"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Como você está? Eu estou bem.",
+      "tokens": [
+        {
+          "text": "How",
+          "itemId": "vocab-white-how"
+        },
+        {
+          "text": "are"
+        },
+        {
+          "text": "you"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "I am",
+          "itemId": "vocab-white-i-am"
+        },
+        {
+          "text": "fine",
+          "itemId": "vocab-white-fine"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "Devagar, por favor. Repita, por favor.",
+      "tokens": [
+        {
+          "text": "Slowly",
+          "itemId": "vocab-white-slowly"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "please",
+          "itemId": "vocab-white-please"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Repeat",
+          "itemId": "vocab-white-repeat"
+        },
+        {
+          "text": ","
+        },
+        {
+          "text": "please",
+          "itemId": "vocab-white-please"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "O que isto significa? Obrigado.",
+      "tokens": [
+        {
+          "text": "What",
+          "itemId": "vocab-white-what"
+        },
+        {
+          "text": "does"
+        },
+        {
+          "text": "this",
+          "itemId": "vocab-white-this"
+        },
+        {
+          "text": "mean",
+          "itemId": "vocab-white-mean"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "Thank you",
+          "itemId": "vocab-white-thank-you"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-questions-v1",
+    "ex-white-questions-v5"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

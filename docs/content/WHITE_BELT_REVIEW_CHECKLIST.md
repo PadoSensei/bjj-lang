@@ -461,3 +461,74 @@ Check especially: that "I am" is explained as both "sou" and "estou"; the a / an
 - [ ] **ex-white-grammar-v8**: Qual é o plural de "belt"? → Para mais de um, coloque "s": "belts".
 - [ ] **ex-white-grammar-v9**: Complete: I am ___ tired. → Coloque "not" depois de "am" para dizer não.
 - [ ] **ex-white-grammar-r3**: Faixas → Escreva "belts", com "s" no fim.
+
+## Questions (`white-questions`)
+
+Check especially: "What" as both "o que" and "qual"; the "What does it mean?" pattern (Portuguese speakers often say "What means?"); and that the polite requests ("Repeat, please", "Slowly, please") sound natural in a class.
+
+### Words
+
+- [ ] **What** → **O que / Qual**  
+  Explanation: Use para perguntar sobre uma coisa.  
+  Example: What is this? → O que é isto?
+- [ ] **Who** → **Quem**  
+  Explanation: Use para perguntar sobre uma pessoa.  
+  Example: Who is the teacher? → Quem é o professor?
+- [ ] **Where** → **Onde**  
+  Explanation: Use para perguntar o lugar.  
+  Example: Where is the mat? → Onde está o tatame?
+- [ ] **When** → **Quando**  
+  Explanation: Use para perguntar o momento.  
+  Example: When is class? → Quando é a aula?
+- [ ] **How** → **Como**  
+  Explanation: Use para perguntar como algo está ou como fazer.  
+  Example: How are you? → Como você está?
+- [ ] **Repeat** → **Repetir**  
+  Explanation: Use para pedir que a pessoa diga de novo.  
+  Example: Repeat, please. → Repita, por favor.
+- [ ] **Slowly** → **Devagar**  
+  Explanation: Use para pedir que a pessoa fale mais devagar.  
+  Example: Slowly, please. → Devagar, por favor.
+- [ ] **Mean** → **Significar**  
+  Explanation: "What does it mean?" quer dizer "O que isso significa?".  
+  Example: What does this mean? → O que isto significa?
+- [ ] **Word** → **Palavra**  
+  Explanation: Uma palavra da língua inglesa.  
+  Example: I know this word. → Eu conheço esta palavra.
+
+### Story: Pergunte ao professor (Ask the teacher)
+
+- [ ] p1: Who is the teacher?  →  Quem é o professor?
+- [ ] p2: Where is class? When is class?  →  Onde é a aula? Quando é a aula?
+- [ ] p3: How are you? I am fine.  →  Como você está? Eu estou bem.
+- [ ] p4: Slowly, please. Repeat, please.  →  Devagar, por favor. Repita, por favor.
+- [ ] p5: What does this mean? Thank you.  →  O que isto significa? Obrigado.
+
+### Adventure: Pergunte ao professor
+
+- [ ] **new-word**: The teacher says a new word. → O professor diz uma palavra nova.
+  - Choice "What does it mean?" → feedback: Muito bem! Assim você pergunta o significado.
+  - Choice "Who does it mean?" → feedback: Ops! Para o significado, use "What does it mean?".
+- [ ] **too-fast**: The teacher talks too fast. → O professor fala rápido demais.
+  - Choice "Slowly, please." → feedback: Certo! "Slowly" é devagar.
+  - Choice "Where, please?" → feedback: Ops! Para pedir devagar, use "Slowly, please".
+- [ ] **repeat**: You did not hear. Ask again. → Você não ouviu. Peça de novo.
+  - Choice "Repeat, please." → feedback: Muito bem! Você pediu para repetir.
+  - Choice "When, please?" → feedback: Ops! Para repetir, use "Repeat, please".
+- [ ] **good-end**: Good questions! OSS! → Boas perguntas! OSS!
+
+### Exercises
+
+- [ ] **ex-white-questions-v1**: Qual palavra quer dizer "onde"? → "Where" pergunta o lugar.
+- [ ] **ex-white-questions-v2**: Complete: ___ is the teacher? (Quem é o professor?) → "Who" pergunta sobre uma pessoa.
+- [ ] **ex-white-questions-v3**: Como se pergunta "Quando é a aula?"? → "When" pergunta o momento.
+- [ ] **ex-white-questions-v4**: Qual pergunta quer dizer "Como você está?"? → "How are you?" pergunta como a pessoa está.
+- [ ] **ex-white-questions-r1**: O que → Escreva "what".
+- [ ] **ex-white-questions-v5**: Como você pede para repetir? → "Repeat" quer dizer repetir.
+- [ ] **ex-white-questions-v6**: Qual palavra quer dizer "devagar"? → "Slowly" quer dizer devagar.
+- [ ] **ex-white-questions-r2**: Devagar, por favor → Escreva "Slowly, please".
+- [ ] **ex-white-questions-v7**: Você não entendeu. O que você diz? → "Again, please" pede para repetir.
+- [ ] **ex-white-questions-v8**: Como se pergunta o que uma palavra significa? → "What does it mean?" pergunta o significado.
+- [ ] **ex-white-questions-r3**: Palavra → Escreva "word".
+- [ ] **ex-white-questions-v9**: Qual palavra quer dizer "significar"? → "Mean" quer dizer significar.
+- [ ] **ex-white-questions-r4**: O que isto significa? → Escreva "What does this mean?".
