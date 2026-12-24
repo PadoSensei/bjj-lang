@@ -1,0 +1,515 @@
+[
+  {
+    "id": "ex-white-academy-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"tatame\"?",
+      "en": "Which word means \"tatame\"?"
+    },
+    "options": [
+      {
+        "pt": "Mat",
+        "en": "Mat"
+      },
+      {
+        "pt": "Map",
+        "en": "Map"
+      },
+      {
+        "pt": "Man",
+        "en": "Man"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Mat\" é o tatame.",
+      "en": "\"Mat\" is the training mat."
+    },
+    "itemIds": [
+      "vocab-white-mat"
+    ],
+    "canDoIds": [
+      "pre-a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"kimono\"?",
+      "en": "Which word means \"kimono\"?"
+    },
+    "options": [
+      {
+        "pt": "Gi",
+        "en": "Gi"
+      },
+      {
+        "pt": "Bag",
+        "en": "Bag"
+      },
+      {
+        "pt": "Belt",
+        "en": "Belt"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Gi\" é o kimono de Jiu-Jitsu.",
+      "en": "\"Gi\" is the Jiu-Jitsu uniform."
+    },
+    "itemIds": [
+      "vocab-white-gi",
+      "vocab-white-bag",
+      "vocab-white-belt"
+    ],
+    "canDoIds": [
+      "pre-a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"porta\"?",
+      "en": "Which word means \"porta\"?"
+    },
+    "options": [
+      {
+        "pt": "Door",
+        "en": "Door"
+      },
+      {
+        "pt": "Floor",
+        "en": "Floor"
+      },
+      {
+        "pt": "Wall",
+        "en": "Wall"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Door\" é porta.",
+      "en": "\"Door\" means porta."
+    },
+    "itemIds": [
+      "vocab-white-door"
+    ],
+    "canDoIds": [
+      "pre-a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"bolsa\"?",
+      "en": "Which word means \"bolsa\"?"
+    },
+    "options": [
+      {
+        "pt": "Bag",
+        "en": "Bag"
+      },
+      {
+        "pt": "Bad",
+        "en": "Bad"
+      },
+      {
+        "pt": "Back",
+        "en": "Back"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Bag\" é bolsa ou mochila.",
+      "en": "\"Bag\" is a bag or backpack."
+    },
+    "itemIds": [
+      "vocab-white-bag"
+    ],
+    "canDoIds": [
+      "pre-a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Água",
+      "en": "Water"
+    },
+    "targetAnswer": {
+      "pt": "Água",
+      "en": "Water"
+    },
+    "explanation": {
+      "pt": "Escreva \"water\".",
+      "en": "Write \"water\"."
+    },
+    "itemIds": [
+      "vocab-white-water"
+    ],
+    "canDoIds": [
+      "pre-a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pergunta \"Onde é o banheiro?\"?",
+      "en": "How do you ask \"Onde é o banheiro?\"?"
+    },
+    "options": [
+      {
+        "pt": "Where is the toilet?",
+        "en": "Where is the toilet?"
+      },
+      {
+        "pt": "When is the toilet?",
+        "en": "When is the toilet?"
+      },
+      {
+        "pt": "Who is the toilet?",
+        "en": "Who is the toilet?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Where\" pergunta o lugar.",
+      "en": "\"Where\" asks about a place."
+    },
+    "itemIds": [
+      "vocab-white-where",
+      "vocab-white-toilet"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"vestiário\"?",
+      "en": "Which word means \"vestiário\"?"
+    },
+    "options": [
+      {
+        "pt": "Changing room",
+        "en": "Changing room"
+      },
+      {
+        "pt": "Locker",
+        "en": "Locker"
+      },
+      {
+        "pt": "Shower",
+        "en": "Shower"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Changing room\" é o vestiário. \"Locker\" é o armário.",
+      "en": "\"Changing room\" is the place to change. \"Locker\" is the cupboard."
+    },
+    "itemIds": [
+      "vocab-white-changing-room",
+      "vocab-white-locker",
+      "vocab-white-shower"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v7",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"armário\"?",
+      "en": "Which word means \"armário\"?"
+    },
+    "options": [
+      {
+        "pt": "Locker",
+        "en": "Locker"
+      },
+      {
+        "pt": "Lock",
+        "en": "Lock"
+      },
+      {
+        "pt": "Look",
+        "en": "Look"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Locker\" é o armário.",
+      "en": "\"Locker\" is the locker."
+    },
+    "itemIds": [
+      "vocab-white-locker"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v8",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"aqui\"?",
+      "en": "Which word means \"aqui\"?"
+    },
+    "options": [
+      {
+        "pt": "Here",
+        "en": "Here"
+      },
+      {
+        "pt": "There",
+        "en": "There"
+      },
+      {
+        "pt": "Where",
+        "en": "Where"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Here\" é aqui. \"There\" é ali.",
+      "en": "\"Here\" is near. \"There\" is far."
+    },
+    "itemIds": [
+      "vocab-white-here",
+      "vocab-white-there",
+      "vocab-white-where"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Chuveiro",
+      "en": "Shower"
+    },
+    "targetAnswer": {
+      "pt": "Chuveiro",
+      "en": "Shower"
+    },
+    "explanation": {
+      "pt": "Escreva \"shower\".",
+      "en": "Write \"shower\"."
+    },
+    "itemIds": [
+      "vocab-white-shower"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Esquerda",
+      "en": "Left"
+    },
+    "targetAnswer": {
+      "pt": "Esquerda",
+      "en": "Left"
+    },
+    "explanation": {
+      "pt": "Escreva \"left\".",
+      "en": "Write \"left\"."
+    },
+    "itemIds": [
+      "vocab-white-left"
+    ],
+    "canDoIds": [
+      "a1.gym.01"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v9",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Como se pergunta o preço?",
+      "en": "How do you ask the price?"
+    },
+    "options": [
+      {
+        "pt": "How much is it?",
+        "en": "How much is it?"
+      },
+      {
+        "pt": "How many is it?",
+        "en": "How many is it?"
+      },
+      {
+        "pt": "Who is it?",
+        "en": "Who is it?"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"How much\" pergunta o preço.",
+      "en": "\"How much\" asks the price."
+    },
+    "itemIds": [
+      "vocab-white-how-much"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v10",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"plano da academia\"?",
+      "en": "Which word means \"plano da academia\"?"
+    },
+    "options": [
+      {
+        "pt": "Membership",
+        "en": "Membership"
+      },
+      {
+        "pt": "Mentor",
+        "en": "Mentor"
+      },
+      {
+        "pt": "Money",
+        "en": "Money"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Membership\" é o plano ou a matrícula.",
+      "en": "\"Membership\" is the gym plan."
+    },
+    "itemIds": [
+      "vocab-white-membership"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v11",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"preço\"?",
+      "en": "Which word means \"preço\"?"
+    },
+    "options": [
+      {
+        "pt": "Price",
+        "en": "Price"
+      },
+      {
+        "pt": "Prize",
+        "en": "Prize"
+      },
+      {
+        "pt": "Pride",
+        "en": "Pride"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Price\" é preço. \"Prize\" é prêmio.",
+      "en": "\"Price\" is cost. \"Prize\" is an award."
+    },
+    "itemIds": [
+      "vocab-white-price"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  },
+  {
+    "id": "ex-white-academy-v12",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"aula experimental\"?",
+      "en": "Which words mean \"aula experimental\"?"
+    },
+    "options": [
+      {
+        "pt": "Trial class",
+        "en": "Trial class"
+      },
+      {
+        "pt": "Trail class",
+        "en": "Trail class"
+      },
+      {
+        "pt": "Free time",
+        "en": "Free time"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Trial\" quer dizer teste. Cuidado: \"trail\" é trilha.",
+      "en": "\"Trial\" means test. \"Trail\" is a path."
+    },
+    "itemIds": [
+      "vocab-white-trial-class"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  },
+  {
+    "id": "ex-white-academy-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Pagar",
+      "en": "Pay"
+    },
+    "targetAnswer": {
+      "pt": "Pagar",
+      "en": "Pay"
+    },
+    "explanation": {
+      "pt": "Escreva \"pay\".",
+      "en": "Write \"pay\"."
+    },
+    "itemIds": [
+      "vocab-white-pay"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  },
+  {
+    "id": "ex-white-academy-r5",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Quanto custa?",
+      "en": "How much is it?"
+    },
+    "targetAnswer": {
+      "pt": "Quanto custa?",
+      "en": "How much is it?"
+    },
+    "explanation": {
+      "pt": "Escreva \"How much is it?\".",
+      "en": "Write \"How much is it?\"."
+    },
+    "itemIds": [
+      "vocab-white-how-much"
+    ],
+    "canDoIds": [
+      "a1.gym.02"
+    ]
+  }
+]

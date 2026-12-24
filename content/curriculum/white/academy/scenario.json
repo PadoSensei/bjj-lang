@@ -1,0 +1,122 @@
+{
+  "id": "scn-white-academy",
+  "belt": "white",
+  "title": {
+    "en": "At the academy",
+    "pt": "Na academia"
+  },
+  "startNodeId": "arrive",
+  "nodes": {
+    "arrive": {
+      "narrative": {
+        "en": "You arrive at the academy. Ask for the toilet.",
+        "pt": "Você chega na academia. Pergunte pelo banheiro."
+      },
+      "choices": [
+        {
+          "id": "where",
+          "text": "Where is the toilet?",
+          "itemIds": [
+            "vocab-white-where",
+            "vocab-white-toilet"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Where\" pergunta o lugar.",
+            "en": "Well done! \"Where\" asks about a place."
+          },
+          "nextNodeId": "price"
+        },
+        {
+          "id": "when",
+          "text": "When is the toilet?",
+          "itemIds": [
+            "vocab-white-when",
+            "vocab-white-toilet"
+          ],
+          "feedback": {
+            "pt": "Ops! \"When\" é quando. Para lugar, use \"Where\".",
+            "en": "Oops! \"When\" is about time. For a place use \"Where\"."
+          },
+          "nextNodeId": "arrive"
+        }
+      ]
+    },
+    "price": {
+      "narrative": {
+        "en": "You want to join. Ask the price.",
+        "pt": "Você quer entrar. Pergunte o preço."
+      },
+      "choices": [
+        {
+          "id": "much",
+          "text": "How much is it?",
+          "itemIds": [
+            "vocab-white-how-much"
+          ],
+          "feedback": {
+            "pt": "Certo! \"How much\" pergunta o preço.",
+            "en": "Right! \"How much\" asks the price."
+          },
+          "nextNodeId": "pay"
+        },
+        {
+          "id": "many",
+          "text": "How many is it?",
+          "itemIds": [
+            "vocab-white-how-much"
+          ],
+          "feedback": {
+            "pt": "Ops! Para preço, use \"How much\".",
+            "en": "Oops! For a price use \"How much\"."
+          },
+          "nextNodeId": "price"
+        }
+      ]
+    },
+    "pay": {
+      "narrative": {
+        "en": "The price is fine. Now you pay.",
+        "pt": "O preço está bom. Agora você paga."
+      },
+      "choices": [
+        {
+          "id": "pay",
+          "text": "Pay here, please.",
+          "itemIds": [
+            "vocab-white-pay",
+            "vocab-white-here"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Pay\" é pagar.",
+            "en": "Well done! \"Pay\" means pagar."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "price",
+          "text": "Price here, please.",
+          "itemIds": [
+            "vocab-white-price",
+            "vocab-white-here"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Price\" é preço. Pagar é \"pay\".",
+            "en": "Oops! \"Price\" is the cost. To pay is \"pay\"."
+          },
+          "nextNodeId": "pay"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Welcome to the academy! OSS!",
+        "pt": "Bem-vindo à academia! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

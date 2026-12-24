@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-mat",
+      "termEn": "Mat",
+      "termPt": "Tatame",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O tatame onde você treina."
+      },
+      "exampleEn": "This is the mat.",
+      "examplePt": "Este é o tatame.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-gi",
+      "termEn": "Gi",
+      "termPt": "Kimono",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O kimono de Jiu-Jitsu. Em inglês também se diz \"gi\"."
+      },
+      "exampleEn": "I have a gi.",
+      "examplePt": "Eu tenho um kimono.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-door",
+      "termEn": "Door",
+      "termPt": "Porta",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "A porta da academia."
+      },
+      "exampleEn": "The door is here.",
+      "examplePt": "A porta é aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-bag",
+      "termEn": "Bag",
+      "termPt": "Bolsa / Mochila",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Onde você leva o seu kimono."
+      },
+      "exampleEn": "The bag is there.",
+      "examplePt": "A bolsa está ali.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-water",
+      "termEn": "Water",
+      "termPt": "Água",
+      "belt": "white",
+      "cefr": "pre-A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Para beber durante a aula."
+      },
+      "exampleEn": "I need water.",
+      "examplePt": "Eu preciso de água.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-toilet",
+      "termEn": "Toilet",
+      "termPt": "Banheiro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O lugar do banheiro. Em inglês de academia, \"toilet\" é o mais comum."
+      },
+      "exampleEn": "Where is the toilet?",
+      "examplePt": "Onde é o banheiro?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-changing-room",
+      "termEn": "Changing room",
+      "termPt": "Vestiário",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O lugar para trocar de roupa."
+      },
+      "exampleEn": "The changing room is here.",
+      "examplePt": "O vestiário é aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-shower",
+      "termEn": "Shower",
+      "termPt": "Chuveiro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Onde você toma banho depois da aula."
+      },
+      "exampleEn": "The shower is there.",
+      "examplePt": "O chuveiro é ali.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-locker",
+      "termEn": "Locker",
+      "termPt": "Armário",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Onde você guarda as suas coisas."
+      },
+      "exampleEn": "The locker is on the left.",
+      "examplePt": "O armário é à esquerda.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-here",
+      "termEn": "Here",
+      "termPt": "Aqui",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Perto de você."
+      },
+      "exampleEn": "The door is here.",
+      "examplePt": "A porta é aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-there",
+      "termEn": "There",
+      "termPt": "Ali / Lá",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Longe de você."
+      },
+      "exampleEn": "The bag is there.",
+      "examplePt": "A bolsa está ali.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-left",
+      "termEn": "Left",
+      "termPt": "Esquerda",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O lado esquerdo. \"Right\" é o lado direito."
+      },
+      "exampleEn": "The locker is on the left.",
+      "examplePt": "O armário é à esquerda.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-membership",
+      "termEn": "Membership",
+      "termPt": "Plano / Matrícula",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "O plano para treinar na academia."
+      },
+      "exampleEn": "How much is the membership?",
+      "examplePt": "Quanto custa o plano?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-price",
+      "termEn": "Price",
+      "termPt": "Preço",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Quanto custa algo. Cuidado com a escrita: \"prize\" é prêmio."
+      },
+      "exampleEn": "The price is fine.",
+      "examplePt": "O preço está bom.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-how-much",
+      "termEn": "How much",
+      "termPt": "Quanto",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para perguntar o preço: \"How much is it?\"."
+      },
+      "exampleEn": "How much is it?",
+      "examplePt": "Quanto custa?",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-pay",
+      "termEn": "Pay",
+      "termPt": "Pagar",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dar dinheiro por algo."
+      },
+      "exampleEn": "I pay here.",
+      "examplePt": "Eu pago aqui.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-trial-class",
+      "termEn": "Trial class",
+      "termPt": "Aula experimental",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma aula para testar antes de entrar."
+      },
+      "exampleEn": "I want a trial class.",
+      "examplePt": "Eu quero uma aula experimental.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}
