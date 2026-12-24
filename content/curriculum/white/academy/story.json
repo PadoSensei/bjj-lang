@@ -1,0 +1,197 @@
+{
+  "id": "story-white-academy",
+  "belt": "white",
+  "title": {
+    "en": "At the academy",
+    "pt": "Na academia"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "Este é o tatame. Eu tenho um kimono.",
+      "tokens": [
+        {
+          "text": "This"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "mat",
+          "itemId": "vocab-white-mat"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "I"
+        },
+        {
+          "text": "have"
+        },
+        {
+          "text": "a"
+        },
+        {
+          "text": "gi",
+          "itemId": "vocab-white-gi"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "A porta é aqui. A bolsa está ali.",
+      "tokens": [
+        {
+          "text": "The"
+        },
+        {
+          "text": "door",
+          "itemId": "vocab-white-door"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "here",
+          "itemId": "vocab-white-here"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "The"
+        },
+        {
+          "text": "bag",
+          "itemId": "vocab-white-bag"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "there",
+          "itemId": "vocab-white-there"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Onde é o banheiro? É ali.",
+      "tokens": [
+        {
+          "text": "Where",
+          "itemId": "vocab-white-where"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "toilet",
+          "itemId": "vocab-white-toilet"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "It"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "there",
+          "itemId": "vocab-white-there"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "O armário é à esquerda.",
+      "tokens": [
+        {
+          "text": "The"
+        },
+        {
+          "text": "locker",
+          "itemId": "vocab-white-locker"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "on"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "left",
+          "itemId": "vocab-white-left"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Quanto custa o plano? Eu pago aqui.",
+      "tokens": [
+        {
+          "text": "How much",
+          "itemId": "vocab-white-how-much"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "membership",
+          "itemId": "vocab-white-membership"
+        },
+        {
+          "text": "?"
+        },
+        {
+          "text": "I"
+        },
+        {
+          "text": "pay",
+          "itemId": "vocab-white-pay"
+        },
+        {
+          "text": "here",
+          "itemId": "vocab-white-here"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-academy-v1",
+    "ex-white-academy-v5"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

@@ -19,12 +19,12 @@ describe('Curriculum review page (/curriculum)', () => {
 
   it('summarises the whole curriculum', () => {
     const { getByTestId } = render(<CurriculumScreen />);
-    expect(getByTestId('curriculum-total-words').props.children).toBe(150);
+    expect(getByTestId('curriculum-total-words').props.children).toBe(167);
     expect(getByTestId('curriculum-total-lessons').props.children).toBe(7);
-    expect(getByTestId('curriculum-total-exercises').props.children).toBe(99);
-    expect(getByTestId('curriculum-total-draft').props.children).toBe(146);
-    expect(getByTestId('curriculum-total-stories').props.children).toBe(10);
-    expect(getByTestId('curriculum-total-scenarios').props.children).toBe(10);
+    expect(getByTestId('curriculum-total-exercises').props.children).toBe(116);
+    expect(getByTestId('curriculum-total-draft').props.children).toBe(163);
+    expect(getByTestId('curriculum-total-stories').props.children).toBe(11);
+    expect(getByTestId('curriculum-total-scenarios').props.children).toBe(11);
     expect(getByTestId('curriculum-total-reviewed').props.children).toBe(4);
   });
 
@@ -55,7 +55,7 @@ describe('Curriculum review page (/curriculum)', () => {
 
     fireEvent.press(getByTestId('curriculum-filter-belt-all'));
     expect(getByTestId('curriculum-word-vocab-1-1-1')).toBeTruthy();
-    expect(getByTestId('curriculum-shown-count').props.children).toBe(150);
+    expect(getByTestId('curriculum-shown-count').props.children).toBe(167);
   });
 
   it('filters by review status', () => {
@@ -64,7 +64,7 @@ describe('Curriculum review page (/curriculum)', () => {
     expect(queryByTestId('curriculum-no-matches')).toBeNull();
     expect(getByTestId('curriculum-shown-count').props.children).toBe(4);
     fireEvent.press(getByTestId('curriculum-filter-status-all'));
-    expect(getByTestId('curriculum-shown-count').props.children).toBe(150);
+    expect(getByTestId('curriculum-shown-count').props.children).toBe(167);
   });
 
   it('searches English, Portuguese and IDs', () => {
@@ -78,7 +78,7 @@ describe('Curriculum review page (/curriculum)', () => {
     const { getByTestId, getAllByTestId } = render(<CurriculumScreen />);
     expect(getByTestId('curriculum-lesson-lesson-1-1-title-en')).toBeTruthy();
     expect(getByTestId('curriculum-lesson-lesson-1-1-title-pt')).toBeTruthy();
-    expect(getAllByTestId('curriculum-exercise-row')).toHaveLength(99);
+    expect(getAllByTestId('curriculum-exercise-row')).toHaveLength(116);
     expect(getByTestId('curriculum-exercise-ex-1-1-mc1-prompt-pt')).toBeTruthy();
   });
 
@@ -137,7 +137,7 @@ describe('Curriculum review page: coverage (CUR-3)', () => {
     expect(getByTestId('coverage-level-A1')).toBeTruthy();
     expect(getByTestId('coverage-level-A2')).toBeTruthy();
     expect(getByTestId('coverage-summary-A1').props.children.join('')).toMatch(/covered \d+ · thin \d+ · missing \d+/);
-    expect(getByTestId('coverage-status-pre-a1.gym.01').props.children).toBe('✕ Missing');
+    expect(getByTestId('coverage-status-a2.past.01').props.children).toBe('✕ Missing');
     expect(getByText(/Counts registry exercises only/)).toBeTruthy();
   });
 

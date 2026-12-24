@@ -68,6 +68,11 @@ import whiteTimeExercises from '../../content/curriculum/white/time/exercises.js
 import whiteTimeStory from '../../content/curriculum/white/time/story.json';
 import whiteTimeScenario from '../../content/curriculum/white/time/scenario.json';
 
+import whiteAcademyLexicon from '../../content/curriculum/white/academy/lexicon.json';
+import whiteAcademyExercises from '../../content/curriculum/white/academy/exercises.json';
+import whiteAcademyStory from '../../content/curriculum/white/academy/story.json';
+import whiteAcademyScenario from '../../content/curriculum/white/academy/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -157,6 +162,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteTimeExercises,
     story: whiteTimeStory,
     scenario: whiteTimeScenario,
+  }),
+  loadPack('white-academy', 'white/academy', {
+    lexicon: whiteAcademyLexicon,
+    exercises: whiteAcademyExercises,
+    story: whiteAcademyStory,
+    scenario: whiteAcademyScenario,
   }),
 ];
 

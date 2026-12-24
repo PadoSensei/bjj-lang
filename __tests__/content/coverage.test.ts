@@ -105,9 +105,9 @@ describe('coverage of the real content', () => {
     report.levels.forEach((l) => expect(l.covered + l.thin + l.missing).toBe(l.canDos.length));
   });
 
-  it('finds the academy-things can-do missing (no content yet)', () => {
-    const gym = report.levels[0].canDos.find((c) => c.id === 'pre-a1.gym.01')!;
-    expect(gym.status).toBe('missing');
+  it('finds a Blue Belt can-do missing (no content yet)', () => {
+    const row = report.levels[2].canDos.find((c) => c.id === 'a2.past.01')!;
+    expect(row.status).toBe('missing');
   });
 
   it('finds every A2 can-do missing (Blue Belt packs are not written)', () => {

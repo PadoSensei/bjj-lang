@@ -677,3 +677,102 @@ Check especially: the -ty / -teen explanations (thirty vs thirteen, fifty vs fif
 - [ ] **ex-white-time-r6**: Horário → Escreva "schedule".
 - [ ] **ex-white-time-v11**: Qual mês é "junho"? → "June" é junho. "July" é julho.
 - [ ] **ex-white-time-r7**: Março → Escreva "March".
+
+## Academy: things, places and prices (`white-academy`)
+
+Check especially: that "toilet" is the right word for a gym (not "restroom" or "bathroom"); "gi" as the usual word for the kimono; "trial class"; and "How much is it?" vs "How many". This pack has no pronunciation hints. `vocab-white-belt` (CUR-7) is reused for the six things in the academy.
+
+### Words
+
+- [ ] **Mat** → **Tatame**  
+  Explanation: O tatame onde você treina.  
+  Example: This is the mat. → Este é o tatame.
+- [ ] **Gi** → **Kimono**  
+  Explanation: O kimono de Jiu-Jitsu. Em inglês também se diz "gi".  
+  Example: I have a gi. → Eu tenho um kimono.
+- [ ] **Door** → **Porta**  
+  Explanation: A porta da academia.  
+  Example: The door is here. → A porta é aqui.
+- [ ] **Bag** → **Bolsa / Mochila**  
+  Explanation: Onde você leva o seu kimono.  
+  Example: The bag is there. → A bolsa está ali.
+- [ ] **Water** → **Água**  
+  Explanation: Para beber durante a aula.  
+  Example: I need water. → Eu preciso de água.
+- [ ] **Toilet** → **Banheiro**  
+  Explanation: O lugar do banheiro. Em inglês de academia, "toilet" é o mais comum.  
+  Example: Where is the toilet? → Onde é o banheiro?
+- [ ] **Changing room** → **Vestiário**  
+  Explanation: O lugar para trocar de roupa.  
+  Example: The changing room is here. → O vestiário é aqui.
+- [ ] **Shower** → **Chuveiro**  
+  Explanation: Onde você toma banho depois da aula.  
+  Example: The shower is there. → O chuveiro é ali.
+- [ ] **Locker** → **Armário**  
+  Explanation: Onde você guarda as suas coisas.  
+  Example: The locker is on the left. → O armário é à esquerda.
+- [ ] **Here** → **Aqui**  
+  Explanation: Perto de você.  
+  Example: The door is here. → A porta é aqui.
+- [ ] **There** → **Ali / Lá**  
+  Explanation: Longe de você.  
+  Example: The bag is there. → A bolsa está ali.
+- [ ] **Left** → **Esquerda**  
+  Explanation: O lado esquerdo. "Right" é o lado direito.  
+  Example: The locker is on the left. → O armário é à esquerda.
+- [ ] **Membership** → **Plano / Matrícula**  
+  Explanation: O plano para treinar na academia.  
+  Example: How much is the membership? → Quanto custa o plano?
+- [ ] **Price** → **Preço**  
+  Explanation: Quanto custa algo. Cuidado com a escrita: "prize" é prêmio.  
+  Example: The price is fine. → O preço está bom.
+- [ ] **How much** → **Quanto**  
+  Explanation: Use para perguntar o preço: "How much is it?".  
+  Example: How much is it? → Quanto custa?
+- [ ] **Pay** → **Pagar**  
+  Explanation: Dar dinheiro por algo.  
+  Example: I pay here. → Eu pago aqui.
+- [ ] **Trial class** → **Aula experimental**  
+  Explanation: Uma aula para testar antes de entrar.  
+  Example: I want a trial class. → Eu quero uma aula experimental.
+
+### Story: Na academia (At the academy)
+
+- [ ] p1: This is the mat. I have a gi.  →  Este é o tatame. Eu tenho um kimono.
+- [ ] p2: The door is here. The bag is there.  →  A porta é aqui. A bolsa está ali.
+- [ ] p3: Where is the toilet? It is there.  →  Onde é o banheiro? É ali.
+- [ ] p4: The locker is on the left.  →  O armário é à esquerda.
+- [ ] p5: How much is the membership? I pay here.  →  Quanto custa o plano? Eu pago aqui.
+
+### Adventure: Na academia
+
+- [ ] **arrive**: You arrive at the academy. Ask for the toilet. → Você chega na academia. Pergunte pelo banheiro.
+  - Choice "Where is the toilet?" → feedback: Muito bem! "Where" pergunta o lugar.
+  - Choice "When is the toilet?" → feedback: Ops! "When" é quando. Para lugar, use "Where".
+- [ ] **price**: You want to join. Ask the price. → Você quer entrar. Pergunte o preço.
+  - Choice "How much is it?" → feedback: Certo! "How much" pergunta o preço.
+  - Choice "How many is it?" → feedback: Ops! Para preço, use "How much".
+- [ ] **pay**: The price is fine. Now you pay. → O preço está bom. Agora você paga.
+  - Choice "Pay here, please." → feedback: Muito bem! "Pay" é pagar.
+  - Choice "Price here, please." → feedback: Ops! "Price" é preço. Pagar é "pay".
+- [ ] **good-end**: Welcome to the academy! OSS! → Bem-vindo à academia! OSS!
+
+### Exercises
+
+- [ ] **ex-white-academy-v1**: Qual palavra quer dizer "tatame"? → "Mat" é o tatame.
+- [ ] **ex-white-academy-v2**: Qual palavra quer dizer "kimono"? → "Gi" é o kimono de Jiu-Jitsu.
+- [ ] **ex-white-academy-v3**: Qual palavra quer dizer "porta"? → "Door" é porta.
+- [ ] **ex-white-academy-v4**: Qual palavra quer dizer "bolsa"? → "Bag" é bolsa ou mochila.
+- [ ] **ex-white-academy-r1**: Água → Escreva "water".
+- [ ] **ex-white-academy-v5**: Como se pergunta "Onde é o banheiro?"? → "Where" pergunta o lugar.
+- [ ] **ex-white-academy-v6**: Qual palavra quer dizer "vestiário"? → "Changing room" é o vestiário. "Locker" é o armário.
+- [ ] **ex-white-academy-v7**: Qual palavra quer dizer "armário"? → "Locker" é o armário.
+- [ ] **ex-white-academy-v8**: Qual palavra quer dizer "aqui"? → "Here" é aqui. "There" é ali.
+- [ ] **ex-white-academy-r2**: Chuveiro → Escreva "shower".
+- [ ] **ex-white-academy-r3**: Esquerda → Escreva "left".
+- [ ] **ex-white-academy-v9**: Como se pergunta o preço? → "How much" pergunta o preço.
+- [ ] **ex-white-academy-v10**: Qual palavra quer dizer "plano da academia"? → "Membership" é o plano ou a matrícula.
+- [ ] **ex-white-academy-v11**: Qual palavra quer dizer "preço"? → "Price" é preço. "Prize" é prêmio.
+- [ ] **ex-white-academy-v12**: Qual palavra quer dizer "aula experimental"? → "Trial" quer dizer teste. Cuidado: "trail" é trilha.
+- [ ] **ex-white-academy-r4**: Pagar → Escreva "pay".
+- [ ] **ex-white-academy-r5**: Quanto custa? → Escreva "How much is it?".
