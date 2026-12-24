@@ -1,0 +1,533 @@
+[
+  {
+    "id": "ex-white-time-v1",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra é o número 30?",
+      "en": "Which word is the number 30?"
+    },
+    "options": [
+      {
+        "pt": "Thirty",
+        "en": "Thirty"
+      },
+      {
+        "pt": "Thirteen",
+        "en": "Thirteen"
+      },
+      {
+        "pt": "Twenty",
+        "en": "Twenty"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"-ty\" é dezena: \"thirty\" é 30. \"Thirteen\" é 13.",
+      "en": "\"-ty\" is a tens number: \"thirty\" is 30. \"Thirteen\" is 13."
+    },
+    "itemIds": [
+      "vocab-white-thirty",
+      "vocab-white-twenty"
+    ],
+    "canDoIds": [
+      "a1.number.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v2",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra é o número 50?",
+      "en": "Which word is the number 50?"
+    },
+    "options": [
+      {
+        "pt": "Fifty",
+        "en": "Fifty"
+      },
+      {
+        "pt": "Fifteen",
+        "en": "Fifteen"
+      },
+      {
+        "pt": "Five",
+        "en": "Five"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Fifty\" é 50. \"Fifteen\" é 15.",
+      "en": "\"Fifty\" is 50. \"Fifteen\" is 15."
+    },
+    "itemIds": [
+      "vocab-white-fifty"
+    ],
+    "canDoIds": [
+      "a1.number.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: ten, twenty, ___, forty.",
+      "en": "Complete: ten, twenty, ___, forty."
+    },
+    "options": [
+      {
+        "pt": "thirty",
+        "en": "thirty"
+      },
+      {
+        "pt": "fifty",
+        "en": "fifty"
+      },
+      {
+        "pt": "three",
+        "en": "three"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Depois de \"twenty\" vem \"thirty\".",
+      "en": "After \"twenty\" comes \"thirty\"."
+    },
+    "itemIds": [
+      "vocab-white-twenty",
+      "vocab-white-thirty"
+    ],
+    "canDoIds": [
+      "a1.number.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Cem",
+      "en": "One hundred"
+    },
+    "targetAnswer": {
+      "pt": "Cem",
+      "en": "One hundred"
+    },
+    "explanation": {
+      "pt": "Escreva \"one hundred\".",
+      "en": "Write \"one hundred\"."
+    },
+    "itemIds": [
+      "vocab-white-hundred"
+    ],
+    "canDoIds": [
+      "a1.number.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Vinte",
+      "en": "Twenty"
+    },
+    "targetAnswer": {
+      "pt": "Vinte",
+      "en": "Twenty"
+    },
+    "explanation": {
+      "pt": "Escreva \"twenty\".",
+      "en": "Write \"twenty\"."
+    },
+    "itemIds": [
+      "vocab-white-twenty"
+    ],
+    "canDoIds": [
+      "a1.number.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual dia é \"segunda-feira\"?",
+      "en": "Which day is \"segunda-feira\"?"
+    },
+    "options": [
+      {
+        "pt": "Monday",
+        "en": "Monday"
+      },
+      {
+        "pt": "Sunday",
+        "en": "Sunday"
+      },
+      {
+        "pt": "Friday",
+        "en": "Friday"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Monday\" é segunda-feira.",
+      "en": "\"Monday\" is segunda-feira."
+    },
+    "itemIds": [
+      "vocab-white-monday",
+      "vocab-white-sunday",
+      "vocab-white-friday"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual dia é \"sábado\"?",
+      "en": "Which day is \"sábado\"?"
+    },
+    "options": [
+      {
+        "pt": "Saturday",
+        "en": "Saturday"
+      },
+      {
+        "pt": "Sunday",
+        "en": "Sunday"
+      },
+      {
+        "pt": "Tuesday",
+        "en": "Tuesday"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Saturday\" é sábado. \"Sunday\" é domingo.",
+      "en": "\"Saturday\" is sábado. \"Sunday\" is domingo."
+    },
+    "itemIds": [
+      "vocab-white-saturday",
+      "vocab-white-sunday",
+      "vocab-white-tuesday"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v6",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual mês é \"dezembro\"?",
+      "en": "Which month is \"dezembro\"?"
+    },
+    "options": [
+      {
+        "pt": "December",
+        "en": "December"
+      },
+      {
+        "pt": "January",
+        "en": "January"
+      },
+      {
+        "pt": "November",
+        "en": "November"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"December\" é dezembro.",
+      "en": "\"December\" is dezembro."
+    },
+    "itemIds": [
+      "vocab-white-december",
+      "vocab-white-january"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v7",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Complete: Class is ___ six o'clock.",
+      "en": "Complete: Class is ___ six o'clock."
+    },
+    "options": [
+      {
+        "pt": "at",
+        "en": "at"
+      },
+      {
+        "pt": "in",
+        "en": "in"
+      },
+      {
+        "pt": "on",
+        "en": "on"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "Antes de uma hora, use \"at\".",
+      "en": "Before a time, use \"at\"."
+    },
+    "itemIds": [
+      "vocab-white-at",
+      "vocab-white-oclock",
+      "vocab-white-class"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Hoje",
+      "en": "Today"
+    },
+    "targetAnswer": {
+      "pt": "Hoje",
+      "en": "Today"
+    },
+    "explanation": {
+      "pt": "Escreva \"today\".",
+      "en": "Write \"today\"."
+    },
+    "itemIds": [
+      "vocab-white-today"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-r4",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Amanhã",
+      "en": "Tomorrow"
+    },
+    "targetAnswer": {
+      "pt": "Amanhã",
+      "en": "Tomorrow"
+    },
+    "explanation": {
+      "pt": "Escreva \"tomorrow\".",
+      "en": "Write \"tomorrow\"."
+    },
+    "itemIds": [
+      "vocab-white-tomorrow"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-v8",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"horário das aulas\"?",
+      "en": "Which word means \"horário das aulas\"?"
+    },
+    "options": [
+      {
+        "pt": "Schedule",
+        "en": "Schedule"
+      },
+      {
+        "pt": "School",
+        "en": "School"
+      },
+      {
+        "pt": "Shoe",
+        "en": "Shoe"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Schedule\" é o horário.",
+      "en": "\"Schedule\" is the timetable."
+    },
+    "itemIds": [
+      "vocab-white-schedule"
+    ],
+    "canDoIds": [
+      "a1.time.02"
+    ]
+  },
+  {
+    "id": "ex-white-time-v9",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Horário: Monday, 7 o'clock, evening. Quando é a aula?",
+      "en": "Schedule: Monday, 7 o'clock, evening. When is class?"
+    },
+    "options": [
+      {
+        "pt": "Monday, evening",
+        "en": "Monday, evening"
+      },
+      {
+        "pt": "Monday, morning",
+        "en": "Monday, morning"
+      },
+      {
+        "pt": "Sunday, evening",
+        "en": "Sunday, evening"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "No horário: Monday (segunda), evening (noite).",
+      "en": "In the schedule: Monday, evening."
+    },
+    "itemIds": [
+      "vocab-white-monday",
+      "vocab-white-evening",
+      "vocab-white-oclock",
+      "vocab-white-class"
+    ],
+    "canDoIds": [
+      "a1.time.02"
+    ]
+  },
+  {
+    "id": "ex-white-time-v10",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"noite\" (início da noite)?",
+      "en": "Which word means the early night?"
+    },
+    "options": [
+      {
+        "pt": "Evening",
+        "en": "Evening"
+      },
+      {
+        "pt": "Morning",
+        "en": "Morning"
+      },
+      {
+        "pt": "Money",
+        "en": "Money"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Evening\" é o fim da tarde e o início da noite.",
+      "en": "\"Evening\" is late afternoon and early night."
+    },
+    "itemIds": [
+      "vocab-white-evening"
+    ],
+    "canDoIds": [
+      "a1.time.02"
+    ]
+  },
+  {
+    "id": "ex-white-time-r5",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Manhã",
+      "en": "Morning"
+    },
+    "targetAnswer": {
+      "pt": "Manhã",
+      "en": "Morning"
+    },
+    "explanation": {
+      "pt": "Escreva \"morning\".",
+      "en": "Write \"morning\"."
+    },
+    "itemIds": [
+      "vocab-white-morning"
+    ],
+    "canDoIds": [
+      "a1.time.02"
+    ]
+  },
+  {
+    "id": "ex-white-time-r6",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Horário",
+      "en": "Schedule"
+    },
+    "targetAnswer": {
+      "pt": "Horário",
+      "en": "Schedule"
+    },
+    "explanation": {
+      "pt": "Escreva \"schedule\".",
+      "en": "Write \"schedule\"."
+    },
+    "itemIds": [
+      "vocab-white-schedule"
+    ],
+    "canDoIds": [
+      "a1.time.02"
+    ]
+  },
+  {
+    "id": "ex-white-time-v11",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual mês é \"junho\"?",
+      "en": "Which month is \"junho\"?"
+    },
+    "options": [
+      {
+        "pt": "June",
+        "en": "June"
+      },
+      {
+        "pt": "July",
+        "en": "July"
+      },
+      {
+        "pt": "January",
+        "en": "January"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"June\" é junho. \"July\" é julho.",
+      "en": "\"June\" is junho. \"July\" is julho."
+    },
+    "itemIds": [
+      "vocab-white-june",
+      "vocab-white-july",
+      "vocab-white-january"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  },
+  {
+    "id": "ex-white-time-r7",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Março",
+      "en": "March"
+    },
+    "targetAnswer": {
+      "pt": "Março",
+      "en": "March"
+    },
+    "explanation": {
+      "pt": "Escreva \"March\".",
+      "en": "Write \"March\"."
+    },
+    "itemIds": [
+      "vocab-white-march"
+    ],
+    "canDoIds": [
+      "a1.time.01"
+    ]
+  }
+]

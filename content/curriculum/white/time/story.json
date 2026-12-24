@@ -1,0 +1,170 @@
+{
+  "id": "story-white-time",
+  "belt": "white",
+  "title": {
+    "en": "The class schedule",
+    "pt": "O horário das aulas"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "pt": "A aula é na segunda.",
+      "tokens": [
+        {
+          "text": "Class",
+          "itemId": "vocab-white-class"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "on"
+        },
+        {
+          "text": "Monday",
+          "itemId": "vocab-white-monday"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "pt": "A aula é às seis em ponto.",
+      "tokens": [
+        {
+          "text": "Class",
+          "itemId": "vocab-white-class"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "at",
+          "itemId": "vocab-white-at"
+        },
+        {
+          "text": "six"
+        },
+        {
+          "text": "o'clock",
+          "itemId": "vocab-white-oclock"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "pt": "Hoje é sexta. Amanhã é sábado.",
+      "tokens": [
+        {
+          "text": "Today",
+          "itemId": "vocab-white-today"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "Friday",
+          "itemId": "vocab-white-friday"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "Tomorrow",
+          "itemId": "vocab-white-tomorrow"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "Saturday",
+          "itemId": "vocab-white-saturday"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "pt": "A aula é de manhã. O horário está na parede.",
+      "tokens": [
+        {
+          "text": "Class",
+          "itemId": "vocab-white-class"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "in"
+        },
+        {
+          "text": "the"
+        },
+        {
+          "text": "morning",
+          "itemId": "vocab-white-morning"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "The"
+        },
+        {
+          "text": "schedule",
+          "itemId": "vocab-white-schedule"
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "here"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "pt": "Trinta alunos. Cem OSS!",
+      "tokens": [
+        {
+          "text": "Thirty",
+          "itemId": "vocab-white-thirty"
+        },
+        {
+          "text": "students",
+          "itemId": "vocab-white-student"
+        },
+        {
+          "text": "."
+        },
+        {
+          "text": "One hundred",
+          "itemId": "vocab-white-hundred"
+        },
+        {
+          "text": "OSS"
+        },
+        {
+          "text": "!"
+        }
+      ]
+    }
+  ],
+  "comprehensionExerciseIds": [
+    "ex-white-time-v4",
+    "ex-white-time-v7"
+  ],
+  "review": {
+    "status": "draft"
+  }
+}

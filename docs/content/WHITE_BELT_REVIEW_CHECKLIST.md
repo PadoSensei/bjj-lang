@@ -532,3 +532,148 @@ Check especially: "What" as both "o que" and "qual"; the "What does it mean?" pa
 - [ ] **ex-white-questions-r3**: Palavra → Escreva "word".
 - [ ] **ex-white-questions-v9**: Qual palavra quer dizer "significar"? → "Mean" quer dizer significar.
 - [ ] **ex-white-questions-r4**: O que isto significa? → Escreva "What does this mean?".
+
+## Numbers, days and the schedule (`white-time`)
+
+Check especially: the -ty / -teen explanations (thirty vs thirteen, fifty vs fifteen); "evening" translated as the start of the night; and "at" before a time. This pack has no pronunciation hints. All twelve months are included.
+
+### Words
+
+- [ ] **Twenty** → **Vinte**  
+  Explanation: Termina em "-ty": vinte. Não confunda com "-teen" (treze, quatorze...).  
+  Example: Twenty students. → Vinte alunos.
+- [ ] **Thirty** → **Trinta**  
+  Explanation: "Thirty" é 30. "Thirteen" é 13. Veja o final da palavra: "-ty" é dezena.  
+  Example: Thirty minutes. → Trinta minutos.
+- [ ] **Fifty** → **Cinquenta**  
+  Explanation: "Fifty" é 50. "Fifteen" é 15.  
+  Example: Fifty belts. → Cinquenta faixas.
+- [ ] **One hundred** → **Cem**  
+  Explanation: Use "one hundred" para 100.  
+  Example: One hundred OSS! → Cem OSS!
+- [ ] **Monday** → **Segunda-feira**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Class is on Monday. → A aula é na segunda.
+- [ ] **Tuesday** → **Terça-feira**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Class is on Tuesday. → A aula é na terça.
+- [ ] **Wednesday** → **Quarta-feira**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula. Atenção à escrita: Wed-nes-day.  
+  Example: Class is on Wednesday. → A aula é na quarta.
+- [ ] **Thursday** → **Quinta-feira**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Class is on Thursday. → A aula é na quinta.
+- [ ] **Friday** → **Sexta-feira**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Today is Friday. → Hoje é sexta.
+- [ ] **Saturday** → **Sábado**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Tomorrow is Saturday. → Amanhã é sábado.
+- [ ] **Sunday** → **Domingo**  
+  Explanation: Dia da semana. Em inglês, os dias começam com letra maiúscula.  
+  Example: Sunday is free. → Domingo é livre.
+- [ ] **Today** → **Hoje**  
+  Explanation: Use para falar do dia de agora.  
+  Example: Today is Friday. → Hoje é sexta.
+- [ ] **Tomorrow** → **Amanhã**  
+  Explanation: Use para falar do dia seguinte.  
+  Example: Tomorrow is Saturday. → Amanhã é sábado.
+- [ ] **Month** → **Mês**  
+  Explanation: Um mês tem de 28 a 31 dias.  
+  Example: It is a new month. → É um mês novo.
+- [ ] **January** → **Janeiro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is January. → É janeiro.
+- [ ] **February** → **Fevereiro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is February. → É fevereiro.
+- [ ] **March** → **Março**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is March. → É março.
+- [ ] **April** → **Abril**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is April. → É abril.
+- [ ] **May** → **Maio**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is May. → É maio.
+- [ ] **June** → **Junho**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is June. → É junho.
+- [ ] **July** → **Julho**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is July. → É julho.
+- [ ] **August** → **Agosto**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is August. → É agosto.
+- [ ] **September** → **Setembro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is September. → É setembro.
+- [ ] **October** → **Outubro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is October. → É outubro.
+- [ ] **November** → **Novembro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is November. → É novembro.
+- [ ] **December** → **Dezembro**  
+  Explanation: Os meses também começam com letra maiúscula.  
+  Example: It is December. → É dezembro.
+- [ ] **O'clock** → **Em ponto**  
+  Explanation: Use depois da hora cheia: "six o'clock" = seis em ponto.  
+  Example: Class is at six o'clock. → A aula é às seis em ponto.
+- [ ] **At** → **Às / Em**  
+  Explanation: Use "at" antes de uma hora: "at six".  
+  Example: Class is at six. → A aula é às seis.
+- [ ] **Morning** → **Manhã**  
+  Explanation: Use para a parte da manhã.  
+  Example: Class is in the morning. → A aula é de manhã.
+- [ ] **Evening** → **Noite (início)**  
+  Explanation: Use para o fim da tarde e o início da noite.  
+  Example: Class is in the evening. → A aula é à noite.
+- [ ] **Class** → **Aula**  
+  Explanation: Uma aula ou uma turma.  
+  Example: Class is at six. → A aula é às seis.
+- [ ] **Schedule** → **Horário**  
+  Explanation: Uma lista de dias e horários das aulas.  
+  Example: Read the schedule. → Leia o horário.
+
+### Story: O horário das aulas (The class schedule)
+
+- [ ] p1: Class is on Monday.  →  A aula é na segunda.
+- [ ] p2: Class is at six o'clock.  →  A aula é às seis em ponto.
+- [ ] p3: Today is Friday. Tomorrow is Saturday.  →  Hoje é sexta. Amanhã é sábado.
+- [ ] p4: Class is in the morning. The schedule is here.  →  A aula é de manhã. O horário está na parede.
+- [ ] p5: Thirty students. One hundred OSS!  →  Trinta alunos. Cem OSS!
+
+### Adventure: O horário das aulas
+
+- [ ] **schedule**: The schedule says Monday, six o'clock. → O horário diz segunda, seis em ponto.
+  - Choice "Monday at six o'clock." → feedback: Muito bem! Você leu o horário.
+  - Choice "Sunday at six o'clock." → feedback: Ops! O horário diz "Monday", segunda.
+- [ ] **tomorrow**: Today is Friday. When is tomorrow? → Hoje é sexta. Quando é amanhã?
+  - Choice "Tomorrow is Saturday." → feedback: Certo! Depois de sexta vem sábado.
+  - Choice "Tomorrow is Sunday." → feedback: Ops! Depois de sexta vem sábado ("Saturday").
+- [ ] **count**: Count the students. There are thirty. → Conte os alunos. São trinta.
+  - Choice "Thirty students." → feedback: Muito bem! "Thirty" é 30.
+  - Choice "Thirteen students." → feedback: Ops! "Thirteen" é 13. Trinta é "thirty".
+- [ ] **good-end**: Great schedule reading! OSS! → Ótima leitura do horário! OSS!
+
+### Exercises
+
+- [ ] **ex-white-time-v1**: Qual palavra é o número 30? → "-ty" é dezena: "thirty" é 30. "Thirteen" é 13.
+- [ ] **ex-white-time-v2**: Qual palavra é o número 50? → "Fifty" é 50. "Fifteen" é 15.
+- [ ] **ex-white-time-v3**: Complete: ten, twenty, ___, forty. → Depois de "twenty" vem "thirty".
+- [ ] **ex-white-time-r1**: Cem → Escreva "one hundred".
+- [ ] **ex-white-time-r2**: Vinte → Escreva "twenty".
+- [ ] **ex-white-time-v4**: Qual dia é "segunda-feira"? → "Monday" é segunda-feira.
+- [ ] **ex-white-time-v5**: Qual dia é "sábado"? → "Saturday" é sábado. "Sunday" é domingo.
+- [ ] **ex-white-time-v6**: Qual mês é "dezembro"? → "December" é dezembro.
+- [ ] **ex-white-time-v7**: Complete: Class is ___ six o'clock. → Antes de uma hora, use "at".
+- [ ] **ex-white-time-r3**: Hoje → Escreva "today".
+- [ ] **ex-white-time-r4**: Amanhã → Escreva "tomorrow".
+- [ ] **ex-white-time-v8**: Qual palavra quer dizer "horário das aulas"? → "Schedule" é o horário.
+- [ ] **ex-white-time-v9**: Horário: Monday, 7 o'clock, evening. Quando é a aula? → No horário: Monday (segunda), evening (noite).
+- [ ] **ex-white-time-v10**: Qual palavra quer dizer "noite" (início da noite)? → "Evening" é o fim da tarde e o início da noite.
+- [ ] **ex-white-time-r5**: Manhã → Escreva "morning".
+- [ ] **ex-white-time-r6**: Horário → Escreva "schedule".
+- [ ] **ex-white-time-v11**: Qual mês é "junho"? → "June" é junho. "July" é julho.
+- [ ] **ex-white-time-r7**: Março → Escreva "March".
