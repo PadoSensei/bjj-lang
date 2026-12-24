@@ -21,7 +21,7 @@ describe('Curriculum review page (/curriculum)', () => {
     const { getByTestId } = render(<CurriculumScreen />);
     expect(getByTestId('curriculum-total-words').props.children).toBe(194);
     expect(getByTestId('curriculum-total-lessons').props.children).toBe(7);
-    expect(getByTestId('curriculum-total-exercises').props.children).toBe(148);
+    expect(getByTestId('curriculum-total-exercises').props.children).toBe(166);
     expect(getByTestId('curriculum-total-draft').props.children).toBe(190);
     expect(getByTestId('curriculum-total-stories').props.children).toBe(12);
     expect(getByTestId('curriculum-total-scenarios').props.children).toBe(12);
@@ -78,7 +78,7 @@ describe('Curriculum review page (/curriculum)', () => {
     const { getByTestId, getAllByTestId } = render(<CurriculumScreen />);
     expect(getByTestId('curriculum-lesson-lesson-1-1-title-en')).toBeTruthy();
     expect(getByTestId('curriculum-lesson-lesson-1-1-title-pt')).toBeTruthy();
-    expect(getAllByTestId('curriculum-exercise-row')).toHaveLength(148);
+    expect(getAllByTestId('curriculum-exercise-row')).toHaveLength(166);
     expect(getByTestId('curriculum-exercise-ex-1-1-mc1-prompt-pt')).toBeTruthy();
   });
 

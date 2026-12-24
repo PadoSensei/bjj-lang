@@ -920,3 +920,26 @@ Check especially: "for" for how long (not "from"); "My knee hurts"; the third-pe
 - [ ] **ex-white-basics-v22**: Qual palavra quer dizer "desculpe"? → "Sorry" é desculpe.
 - [ ] **ex-white-basics-r9**: Com licença → Escreva "Excuse me".
 - [ ] **ex-white-basics-r10**: Você pode ajudar? → Escreva "Can you help?".
+
+## Top-up exercises (CUR-12)
+
+One translation-recall or multiple-choice exercise added to the existing greetings, first-class, body and communication packs so each thin pre-A1 can-do has two exercise types. No new words. Please check the Portuguese prompts and explanations.
+
+- [ ] **ex-white-greetings-r1** (pre-a1.greet.01): Olá → Escreva "Hello".
+- [ ] **ex-white-greetings-r2** (pre-a1.greet.01): Tchau → Escreva "Goodbye".
+- [ ] **ex-white-greetings-r3** (pre-a1.polite.01): Obrigado → Escreva "Thank you".
+- [ ] **ex-white-greetings-v3** (pre-a1.polite.01): Qual palavra quer dizer "por favor"? → "Please" é por favor.
+- [ ] **ex-white-greetings-v4** (pre-a1.polite.01): Você passa na frente de alguém. O que diz? → "Excuse me" é com licença.
+- [ ] **ex-white-greetings-v5** (pre-a1.polite.01): Você pisa no pé do parceiro. O que diz? → "Sorry" é desculpe.
+- [ ] **ex-white-first-class-r1** (pre-a1.greet.02): Cumprimento de respeito → Escreva "OSS".
+- [ ] **ex-white-first-class-v3** (pre-a1.greet.02): Quando você diz OSS? → "OSS" é um cumprimento de respeito no tatame.
+- [ ] **ex-white-first-class-r2** (pre-a1.name.01): Meu nome é Ana → Escreva "My name is Ana".
+- [ ] **ex-white-first-class-v4** (pre-a1.name.01): Como se pergunta o nome de alguém? → Use "What is your name?".
+- [ ] **ex-white-first-class-r3** (pre-a1.yesno.01): Sim → Escreva "Yes".
+- [ ] **ex-white-first-class-r4** (pre-a1.yesno.01): Não → Escreva "No".
+- [ ] **ex-white-body-r1** (pre-a1.body.01): Perna → Escreva "leg".
+- [ ] **ex-white-body-r2** (pre-a1.body.01): Quadril → Escreva "hip".
+- [ ] **ex-white-body-r3** (pre-a1.body.01): Cabeça → Escreva "head".
+- [ ] **ex-white-body-r4** (pre-a1.body.01): Joelho → Escreva "knee".
+- [ ] **ex-white-communication-r1** (pre-a1.help.01): Ajuda → Escreva "Help".
+- [ ] **ex-white-communication-r2** (pre-a1.help.01): Não entendo → Escreva "I don't understand".

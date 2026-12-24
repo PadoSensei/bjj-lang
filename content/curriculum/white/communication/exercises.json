@@ -138,5 +138,49 @@
     "canDoIds": [
       "a1.grammar.01"
     ]
+  },
+  {
+    "id": "ex-white-communication-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Ajuda",
+      "en": "Help"
+    },
+    "targetAnswer": {
+      "pt": "Ajuda",
+      "en": "Help"
+    },
+    "explanation": {
+      "pt": "Escreva \"Help\".",
+      "en": "Write \"Help\"."
+    },
+    "itemIds": [
+      "vocab-white-help"
+    ],
+    "canDoIds": [
+      "pre-a1.help.01"
+    ]
+  },
+  {
+    "id": "ex-white-communication-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Não entendo",
+      "en": "I don't understand"
+    },
+    "targetAnswer": {
+      "pt": "Não entendo",
+      "en": "I don't understand"
+    },
+    "explanation": {
+      "pt": "Escreva \"I don't understand\".",
+      "en": "Write \"I don't understand\"."
+    },
+    "itemIds": [
+      "vocab-white-i-dont-understand"
+    ],
+    "canDoIds": [
+      "pre-a1.help.01"
+    ]
   }
 ]

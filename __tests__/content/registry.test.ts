@@ -127,8 +127,8 @@ describe('content registry (issue #37, ADR-008)', () => {
     it('never uses the same ID for two kinds of content', () => {
       const ids = listAllContentIds();
       expect(new Set(ids).size).toBe(ids.length);
-      // 46 + 148 words, 22 + 126 exercises, 7 lessons, 12 stories, 12 adventures
-      expect(ids.length).toBe(194 + 148 + 7 + 12 + 12);
+      // 46 + 148 words, 22 + 144 exercises, 7 lessons, 12 stories, 12 adventures
+      expect(ids.length).toBe(194 + 166 + 7 + 12 + 12);
     });
   });
 

@@ -138,5 +138,170 @@
     "canDoIds": [
       "pre-a1.greet.01"
     ]
+  },
+  {
+    "id": "ex-white-greetings-r1",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Olá",
+      "en": "Hello"
+    },
+    "targetAnswer": {
+      "pt": "Olá",
+      "en": "Hello"
+    },
+    "explanation": {
+      "pt": "Escreva \"Hello\".",
+      "en": "Write \"Hello\"."
+    },
+    "itemIds": [
+      "vocab-white-hello"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.01"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-r2",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Tchau",
+      "en": "Goodbye"
+    },
+    "targetAnswer": {
+      "pt": "Tchau",
+      "en": "Goodbye"
+    },
+    "explanation": {
+      "pt": "Escreva \"Goodbye\".",
+      "en": "Write \"Goodbye\"."
+    },
+    "itemIds": [
+      "vocab-white-goodbye"
+    ],
+    "canDoIds": [
+      "pre-a1.greet.01"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-r3",
+    "type": "translation-recall",
+    "prompt": {
+      "pt": "Obrigado",
+      "en": "Thank you"
+    },
+    "targetAnswer": {
+      "pt": "Obrigado",
+      "en": "Thank you"
+    },
+    "explanation": {
+      "pt": "Escreva \"Thank you\".",
+      "en": "Write \"Thank you\"."
+    },
+    "itemIds": [
+      "vocab-white-thank-you"
+    ],
+    "canDoIds": [
+      "pre-a1.polite.01"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-v3",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Qual palavra quer dizer \"por favor\"?",
+      "en": "Which word means \"por favor\"?"
+    },
+    "options": [
+      {
+        "pt": "Please",
+        "en": "Please"
+      },
+      {
+        "pt": "Place",
+        "en": "Place"
+      },
+      {
+        "pt": "Plus",
+        "en": "Plus"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Please\" é por favor.",
+      "en": "\"Please\" means por favor."
+    },
+    "itemIds": [
+      "vocab-white-please"
+    ],
+    "canDoIds": [
+      "pre-a1.polite.01"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-v4",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Você passa na frente de alguém. O que diz?",
+      "en": "You walk past someone. What do you say?"
+    },
+    "options": [
+      {
+        "pt": "Excuse me",
+        "en": "Excuse me"
+      },
+      {
+        "pt": "Hello",
+        "en": "Hello"
+      },
+      {
+        "pt": "Goodbye",
+        "en": "Goodbye"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Excuse me\" é com licença.",
+      "en": "\"Excuse me\" means com licença."
+    },
+    "itemIds": [
+      "vocab-white-excuse-me"
+    ],
+    "canDoIds": [
+      "pre-a1.polite.01"
+    ]
+  },
+  {
+    "id": "ex-white-greetings-v5",
+    "type": "multiple-choice",
+    "prompt": {
+      "pt": "Você pisa no pé do parceiro. O que diz?",
+      "en": "You step on your partner's foot. What do you say?"
+    },
+    "options": [
+      {
+        "pt": "Sorry",
+        "en": "Sorry"
+      },
+      {
+        "pt": "Sure",
+        "en": "Sure"
+      },
+      {
+        "pt": "Hello",
+        "en": "Hello"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "pt": "\"Sorry\" é desculpe.",
+      "en": "\"Sorry\" means desculpe."
+    },
+    "itemIds": [
+      "vocab-white-sorry"
+    ],
+    "canDoIds": [
+      "pre-a1.polite.01"
+    ]
   }
 ]
