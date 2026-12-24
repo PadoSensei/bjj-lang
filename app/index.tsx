@@ -5,6 +5,7 @@ import { useCourse } from '../src/context/CourseContext';
 import { BeltBadge, Button, Card, ProgressBar, ScreenContainer, Stamp } from '../src/components/dojo';
 import { pt } from '../src/i18n/pt';
 import { getWhiteBeltPath, getPackProgress } from '../src/features/hub/whiteBeltPath';
+import { CHECKPOINT_LEVELS, levelToSlug } from '../src/features/checkpoint/checkpoint';
 
 /** Hard-coded destinations for the White Belt hub tiles (P2-5). */
 const HUB_TILES = [
@@ -174,6 +175,29 @@ export default function HomeScreen() {
               </Card>
             );
           })}
+        </View>
+
+        {/* Level checkpoints (CUR-12): one question for each can-do of the level. */}
+        <View className="gap-3">
+          <Text className={SECTION_TITLE} testID="hub-checkpoints-title">
+            {pt.checkpoint.sectionTitle}
+          </Text>
+          <Card className="gap-3" testID="hub-checkpoints-card">
+            <Text className="font-body text-body text-ink-muted">{pt.checkpoint.sectionIntro}</Text>
+            <View className="flex-row flex-wrap gap-2">
+              {CHECKPOINT_LEVELS.map((level) => (
+                <Button
+                  key={level}
+                  title={pt.checkpoint.start(pt.checkpoint.levelName[level] ?? level)}
+                  variant="secondary"
+                  size="sm"
+                  className="grow basis-[140px]"
+                  onPress={() => router.push(`/checkpoint/${levelToSlug(level)}` as Parameters<typeof router.push>[0])}
+                  testID={`hub-checkpoint-${levelToSlug(level)}`}
+                />
+              ))}
+            </View>
+          </Card>
         </View>
 
         {/* White Belt lessons ("Aulas") */}

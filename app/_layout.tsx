@@ -80,6 +80,14 @@ export default function RootLayout() {
           }}
         />
         <Stack.Screen
+          name="checkpoint/[level]"
+          options={{
+            // The checkpoint has its own header (close button, title, progress) on light paper.
+            headerShown: false,
+            statusBarStyle: 'dark',
+          }}
+        />
+        <Stack.Screen
           name="review"
           options={{
             // The review screen has its own header (close button, title, progress) on light paper.
