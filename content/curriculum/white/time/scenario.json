@@ -1,0 +1,126 @@
+{
+  "id": "scn-white-time",
+  "belt": "white",
+  "title": {
+    "en": "The class schedule",
+    "pt": "O horário das aulas"
+  },
+  "startNodeId": "schedule",
+  "nodes": {
+    "schedule": {
+      "narrative": {
+        "en": "The schedule says Monday, six o'clock.",
+        "pt": "O horário diz segunda, seis em ponto."
+      },
+      "choices": [
+        {
+          "id": "monday",
+          "text": "Monday at six o'clock.",
+          "itemIds": [
+            "vocab-white-monday",
+            "vocab-white-at",
+            "vocab-white-oclock"
+          ],
+          "feedback": {
+            "pt": "Muito bem! Você leu o horário.",
+            "en": "Well done! You read the schedule."
+          },
+          "nextNodeId": "tomorrow"
+        },
+        {
+          "id": "sunday",
+          "text": "Sunday at six o'clock.",
+          "itemIds": [
+            "vocab-white-sunday",
+            "vocab-white-at",
+            "vocab-white-oclock"
+          ],
+          "feedback": {
+            "pt": "Ops! O horário diz \"Monday\", segunda.",
+            "en": "Oops! The schedule says \"Monday\"."
+          },
+          "nextNodeId": "schedule"
+        }
+      ]
+    },
+    "tomorrow": {
+      "narrative": {
+        "en": "Today is Friday. When is tomorrow?",
+        "pt": "Hoje é sexta. Quando é amanhã?"
+      },
+      "choices": [
+        {
+          "id": "sat",
+          "text": "Tomorrow is Saturday.",
+          "itemIds": [
+            "vocab-white-tomorrow",
+            "vocab-white-saturday",
+            "vocab-white-friday"
+          ],
+          "feedback": {
+            "pt": "Certo! Depois de sexta vem sábado.",
+            "en": "Right! After Friday comes Saturday."
+          },
+          "nextNodeId": "count"
+        },
+        {
+          "id": "sun",
+          "text": "Tomorrow is Sunday.",
+          "itemIds": [
+            "vocab-white-tomorrow",
+            "vocab-white-sunday"
+          ],
+          "feedback": {
+            "pt": "Ops! Depois de sexta vem sábado (\"Saturday\").",
+            "en": "Oops! After Friday comes Saturday."
+          },
+          "nextNodeId": "tomorrow"
+        }
+      ]
+    },
+    "count": {
+      "narrative": {
+        "en": "Count the students. There are thirty.",
+        "pt": "Conte os alunos. São trinta."
+      },
+      "choices": [
+        {
+          "id": "thirty",
+          "text": "Thirty students.",
+          "itemIds": [
+            "vocab-white-thirty",
+            "vocab-white-student"
+          ],
+          "feedback": {
+            "pt": "Muito bem! \"Thirty\" é 30.",
+            "en": "Well done! \"Thirty\" is 30."
+          },
+          "nextNodeId": "good-end"
+        },
+        {
+          "id": "thirteen",
+          "text": "Thirteen students.",
+          "itemIds": [
+            "vocab-white-student"
+          ],
+          "feedback": {
+            "pt": "Ops! \"Thirteen\" é 13. Trinta é \"thirty\".",
+            "en": "Oops! \"Thirteen\" is 13. Thirty is \"thirty\"."
+          },
+          "nextNodeId": "count"
+        }
+      ]
+    },
+    "good-end": {
+      "narrative": {
+        "en": "Great schedule reading! OSS!",
+        "pt": "Ótima leitura do horário! OSS!"
+      },
+      "ending": "good",
+      "choices": []
+    }
+  },
+  "review": {
+    "status": "draft"
+  }
+}

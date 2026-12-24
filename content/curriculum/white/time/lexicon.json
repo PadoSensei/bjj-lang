@@ -1,0 +1,517 @@
+{
+  "items": [
+    {
+      "id": "vocab-white-twenty",
+      "termEn": "Twenty",
+      "termPt": "Vinte",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Termina em \"-ty\": vinte. Não confunda com \"-teen\" (treze, quatorze...)."
+      },
+      "exampleEn": "Twenty students.",
+      "examplePt": "Vinte alunos.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-thirty",
+      "termEn": "Thirty",
+      "termPt": "Trinta",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "\"Thirty\" é 30. \"Thirteen\" é 13. Veja o final da palavra: \"-ty\" é dezena."
+      },
+      "exampleEn": "Thirty minutes.",
+      "examplePt": "Trinta minutos.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-fifty",
+      "termEn": "Fifty",
+      "termPt": "Cinquenta",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "\"Fifty\" é 50. \"Fifteen\" é 15."
+      },
+      "exampleEn": "Fifty belts.",
+      "examplePt": "Cinquenta faixas.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-hundred",
+      "termEn": "One hundred",
+      "termPt": "Cem",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use \"one hundred\" para 100."
+      },
+      "exampleEn": "One hundred OSS!",
+      "examplePt": "Cem OSS!",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-monday",
+      "termEn": "Monday",
+      "termPt": "Segunda-feira",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Class is on Monday.",
+      "examplePt": "A aula é na segunda.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-tuesday",
+      "termEn": "Tuesday",
+      "termPt": "Terça-feira",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Class is on Tuesday.",
+      "examplePt": "A aula é na terça.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-wednesday",
+      "termEn": "Wednesday",
+      "termPt": "Quarta-feira",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula. Atenção à escrita: Wed-nes-day."
+      },
+      "exampleEn": "Class is on Wednesday.",
+      "examplePt": "A aula é na quarta.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-thursday",
+      "termEn": "Thursday",
+      "termPt": "Quinta-feira",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Class is on Thursday.",
+      "examplePt": "A aula é na quinta.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-friday",
+      "termEn": "Friday",
+      "termPt": "Sexta-feira",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Today is Friday.",
+      "examplePt": "Hoje é sexta.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-saturday",
+      "termEn": "Saturday",
+      "termPt": "Sábado",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Tomorrow is Saturday.",
+      "examplePt": "Amanhã é sábado.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-sunday",
+      "termEn": "Sunday",
+      "termPt": "Domingo",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Dia da semana. Em inglês, os dias começam com letra maiúscula."
+      },
+      "exampleEn": "Sunday is free.",
+      "examplePt": "Domingo é livre.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-today",
+      "termEn": "Today",
+      "termPt": "Hoje",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para falar do dia de agora."
+      },
+      "exampleEn": "Today is Friday.",
+      "examplePt": "Hoje é sexta.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-tomorrow",
+      "termEn": "Tomorrow",
+      "termPt": "Amanhã",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para falar do dia seguinte."
+      },
+      "exampleEn": "Tomorrow is Saturday.",
+      "examplePt": "Amanhã é sábado.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-month",
+      "termEn": "Month",
+      "termPt": "Mês",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Um mês tem de 28 a 31 dias."
+      },
+      "exampleEn": "It is a new month.",
+      "examplePt": "É um mês novo.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-january",
+      "termEn": "January",
+      "termPt": "Janeiro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is January.",
+      "examplePt": "É janeiro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-february",
+      "termEn": "February",
+      "termPt": "Fevereiro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is February.",
+      "examplePt": "É fevereiro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-march",
+      "termEn": "March",
+      "termPt": "Março",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is March.",
+      "examplePt": "É março.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-april",
+      "termEn": "April",
+      "termPt": "Abril",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is April.",
+      "examplePt": "É abril.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-may",
+      "termEn": "May",
+      "termPt": "Maio",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is May.",
+      "examplePt": "É maio.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-june",
+      "termEn": "June",
+      "termPt": "Junho",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is June.",
+      "examplePt": "É junho.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-july",
+      "termEn": "July",
+      "termPt": "Julho",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is July.",
+      "examplePt": "É julho.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-august",
+      "termEn": "August",
+      "termPt": "Agosto",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is August.",
+      "examplePt": "É agosto.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-september",
+      "termEn": "September",
+      "termPt": "Setembro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is September.",
+      "examplePt": "É setembro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-october",
+      "termEn": "October",
+      "termPt": "Outubro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is October.",
+      "examplePt": "É outubro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-november",
+      "termEn": "November",
+      "termPt": "Novembro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is November.",
+      "examplePt": "É novembro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-december",
+      "termEn": "December",
+      "termPt": "Dezembro",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Os meses também começam com letra maiúscula."
+      },
+      "exampleEn": "It is December.",
+      "examplePt": "É dezembro.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-oclock",
+      "termEn": "O'clock",
+      "termPt": "Em ponto",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use depois da hora cheia: \"six o'clock\" = seis em ponto."
+      },
+      "exampleEn": "Class is at six o'clock.",
+      "examplePt": "A aula é às seis em ponto.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-at",
+      "termEn": "At",
+      "termPt": "Às / Em",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use \"at\" antes de uma hora: \"at six\"."
+      },
+      "exampleEn": "Class is at six.",
+      "examplePt": "A aula é às seis.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-morning",
+      "termEn": "Morning",
+      "termPt": "Manhã",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para a parte da manhã."
+      },
+      "exampleEn": "Class is in the morning.",
+      "examplePt": "A aula é de manhã.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-evening",
+      "termEn": "Evening",
+      "termPt": "Noite (início)",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Use para o fim da tarde e o início da noite."
+      },
+      "exampleEn": "Class is in the evening.",
+      "examplePt": "A aula é à noite.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-class",
+      "termEn": "Class",
+      "termPt": "Aula",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma aula ou uma turma."
+      },
+      "exampleEn": "Class is at six.",
+      "examplePt": "A aula é às seis.",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "vocab-white-schedule",
+      "termEn": "Schedule",
+      "termPt": "Horário",
+      "belt": "white",
+      "cefr": "A1",
+      "reviewable": true,
+      "support": {
+        "pt": "Uma lista de dias e horários das aulas."
+      },
+      "exampleEn": "Read the schedule.",
+      "examplePt": "Leia o horário.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ],
+  "annotations": []
+}

@@ -63,6 +63,11 @@ import whiteQuestionsExercises from '../../content/curriculum/white/questions/ex
 import whiteQuestionsStory from '../../content/curriculum/white/questions/story.json';
 import whiteQuestionsScenario from '../../content/curriculum/white/questions/scenario.json';
 
+import whiteTimeLexicon from '../../content/curriculum/white/time/lexicon.json';
+import whiteTimeExercises from '../../content/curriculum/white/time/exercises.json';
+import whiteTimeStory from '../../content/curriculum/white/time/story.json';
+import whiteTimeScenario from '../../content/curriculum/white/time/scenario.json';
+
 export type ItemAnnotation = z.infer<typeof AnnotationSchema>;
 
 export interface ContentPack {
@@ -146,6 +151,12 @@ export const CONTENT_PACKS: ContentPack[] = [
     exercises: whiteQuestionsExercises,
     story: whiteQuestionsStory,
     scenario: whiteQuestionsScenario,
+  }),
+  loadPack('white-time', 'white/time', {
+    lexicon: whiteTimeLexicon,
+    exercises: whiteTimeExercises,
+    story: whiteTimeStory,
+    scenario: whiteTimeScenario,
   }),
 ];
 
